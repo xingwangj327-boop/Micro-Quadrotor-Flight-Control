@@ -38,8 +38,8 @@
 * POSSIBILITY OF SUCH DAMAGE.
 * -------------------------------------------------------------------- */
 
-#include "../CORE/arm_math.h"
-#include "../CORE/arm_common_tables.h"
+#include "arm_math.h"
+#include "arm_common_tables.h"
 #include <math.h>
 
 /**

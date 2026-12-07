@@ -1,6 +1,6 @@
 #ifndef __SPL06_H
 #define __SPL06_H
-#include "../../USER/stm32f4xx.h"
+#include "stm32f4xx.h"
 #include "i2cdev.h"
 
 /********************************************************************************	 

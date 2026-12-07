@@ -1,15 +1,15 @@
 #include "../include/exti.h"
 #include "../include/led.h"
 #include "../include/motors.h"
-#include "../../COMMON/include/debug_assert.h"
-#include "../../EXP_MODULES/include/module_mgt.h"
+#include "debug_assert.h"
+#include "module_mgt.h"
 #include "../include/ws2812.h"
 #include "../include/spi.h"
 
 
 /*FreeRTOS相关头文件*/
-#include "../../FreeRTOS/include/FreeRTOS.h"		 
-#include "../../FreeRTOS/include/task.h"
+#include "FreeRTOS.h"		 
+#include "task.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

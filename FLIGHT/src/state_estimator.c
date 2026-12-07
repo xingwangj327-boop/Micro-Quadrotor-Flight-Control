@@ -1,11 +1,11 @@
 #include "../include/state_estimator.h"
 #include "../include/attitude_pid.h"
 #include "../include/position_pid.h"
-#include "../../COMMON/include/maths.h"
-#include "../../EXP_MODULES/include/vl53lxx.h"
+#include "maths.h"
+#include "vl53lxx.h"
 #include "../include/stabilizer.h"
 #include "../include/sensfusion6.h"
-#include "../../EXP_MODULES/include/optical_flow.h"
+#include "optical_flow.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

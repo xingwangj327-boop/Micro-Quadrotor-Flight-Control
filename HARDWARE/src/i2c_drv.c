@@ -1,14 +1,14 @@
 #include <string.h>
-#include "../../USER/stm32f4xx.h" 
+#include "stm32f4xx.h" 
 #include "../include/i2c_drv.h"
-#include "../../CONFIG/include/config.h"
-#include "../../SYSTEM/include/delay.h"
+#include "config.h"
+#include "delay.h"
 
 /*FreeRTOS相关头文件*/
-#include "../../FreeRTOS/include/FreeRTOS.h"
-#include "../../FreeRTOS/include/task.h"
-#include "../../FreeRTOS/include/queue.h"
-#include "../../FreeRTOS/include/semphr.h"
+#include "FreeRTOS.h"
+#include "task.h"
+#include "queue.h"
+#include "semphr.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

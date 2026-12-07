@@ -1,15 +1,15 @@
 #include <string.h>
-#include "../../SYSTEM/include/sys.h"
-#include "../../CONFIG/include/config.h"
+#include "sys.h"
+#include "config.h"
 #include "../include/uart_syslink.h"
-#include "../../COMMON/include/debug_assert.h"
-#include "../../CONFIG/include/config.h"
+#include "debug_assert.h"
+#include "config.h"
 
 /*FreeRtos includes*/
-#include "../../FreeRTOS/include/FreeRTOS.h"
-#include "../../FreeRTOS/include/task.h"
-#include "../../FreeRTOS/include/semphr.h"
-#include "../../FreeRTOS/include/queue.h"
+#include "FreeRTOS.h"
+#include "task.h"
+#include "semphr.h"
+#include "queue.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

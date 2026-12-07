@@ -1,10 +1,10 @@
 #ifndef __I2C_H
 #define __I2C_H
-#include "../../USER/stm32f4xx.h" 
+#include "stm32f4xx.h" 
 /*FreeRTOS相关头文件*/
-#include "../../FreeRTOS/include/FreeRTOS.h"
-#include "../../FreeRTOS/include/semphr.h"
-#include "../../FreeRTOS/include/queue.h"
+#include "FreeRTOS.h"
+#include "semphr.h"
+#include "queue.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

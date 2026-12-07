@@ -38,7 +38,7 @@
 * POSSIBILITY OF SUCH DAMAGE.  
 * -------------------------------------------------------------------- */
 
-#include "../CORE/arm_math.h"
+#include "arm_math.h"
 
 /**    
  * @ingroup groupMatrix    

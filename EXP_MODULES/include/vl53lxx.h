@@ -1,10 +1,10 @@
 #ifndef __VL53LXX_H
 #define __VL53LXX_H
 
-#include "../../HARDWARE/include/vl53l0x.h"
-#include "../../HARDWARE/include/vl53l1x.h"
+#include "vl53l0x.h"
+#include "vl53l1x.h"
 
-#include "../../FLIGHT/include/stabilizer_types.h"
+#include "stabilizer_types.h"
 #include "module_mgt.h"
 
 /********************************************************************************	 

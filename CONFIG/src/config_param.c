@@ -3,15 +3,15 @@
 #include "math.h"
 #include "../include/config.h"
 #include "../include/config_param.h"
-#include "../../HARDWARE/include/watchdog.h"
-#include "../../HARDWARE/include/stmflash.h"
-#include "../../SYSTEM/include/delay.h"
+#include "watchdog.h"
+#include "stmflash.h"
+#include "delay.h"
 
 /*FreeRTOS相关头文件*/
-#include "../../FreeRTOS/include/FreeRTOS.h"
-#include "../../FreeRTOS/include/task.h"
-#include "../../FreeRTOS/include/semphr.h"
-#include "../../FreeRTOS/include/queue.h"
+#include "FreeRTOS.h"
+#include "task.h"
+#include "semphr.h"
+#include "queue.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

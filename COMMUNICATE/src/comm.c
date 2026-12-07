@@ -1,5 +1,5 @@
 #include "../include/comm.h"
-#include "../../CONFIG/include/config.h"
+#include "config.h"
 #include "../include/console.h"
 #include "../include/radiolink.h"
 #include "../include/usblink.h"

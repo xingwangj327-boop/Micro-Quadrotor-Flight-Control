@@ -1,7 +1,7 @@
 #ifndef __CONSOLE_H
 #define __CONSOLE_H
 #include <stdbool.h>
-#include "../../SYSTEM/include/sys.h"
+#include "sys.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

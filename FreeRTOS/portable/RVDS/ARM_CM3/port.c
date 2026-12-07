@@ -72,8 +72,8 @@
  *----------------------------------------------------------*/
 
 /* Scheduler includes. */
-#include "../../../include/FreeRTOS.h"
-#include "../../../include/task.h"
+#include "FreeRTOS.h"
+#include "task.h"
 
 #ifndef configKERNEL_INTERRUPT_PRIORITY
 	#define configKERNEL_INTERRUPT_PRIORITY 255

@@ -1,6 +1,6 @@
-#include "../../CONFIG/include/config.h"
+#include "config.h"
 #include "stdbool.h"
-#include "../../SYSTEM/include/delay.h"
+#include "delay.h"
 #include "../include/ak8963.h"
 
 /********************************************************************************	 

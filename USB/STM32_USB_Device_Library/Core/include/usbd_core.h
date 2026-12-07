@@ -30,9 +30,9 @@
 #define __USBD_CORE_H
 
 /* Includes ------------------------------------------------------------------*/
-#include "../../../STM32_USB_OTG_Driver/include/usb_dcd.h"
+#include "usb_dcd.h"
 #include "usbd_def.h"
-#include "../../../USB_APP/include/usbd_conf.h"
+#include "usbd_conf.h"
 
 /** @addtogroup STM32_USB_OTG_DEVICE_LIBRARY
   * @{

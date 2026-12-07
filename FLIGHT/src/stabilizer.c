@@ -1,21 +1,21 @@
-#include "../../HARDWARE/include/system.h"
+#include "system.h"
 #include "../include/stabilizer.h"
 #include "../include/sensors.h"
 #include "../include/sensfusion6.h"
-#include "../../COMMUNICATE/include/commander.h"
+#include "commander.h"
 #include "../include/anomal_detec.h"
 #include "../include/state_control.h"
 #include "../include/state_estimator.h"
 #include "../include/power_control.h"
 #include "../include/position_pid.h"
 #include "../include/flip.h"
-#include "../../EXP_MODULES/include/optical_flow.h"
-#include "../../EXP_MODULES/include/vl53lxx.h"
-#include "../../COMMON/include/maths.h"
+#include "optical_flow.h"
+#include "vl53lxx.h"
+#include "maths.h"
 
 /*FreeRTOS相关头文件*/
-#include "../../FreeRTOS/include/FreeRTOS.h"
-#include "../../FreeRTOS/include/task.h"
+#include "FreeRTOS.h"
+#include "task.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

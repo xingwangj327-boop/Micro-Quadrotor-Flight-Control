@@ -1,9 +1,9 @@
 #ifndef __MOTORS_H
 #define __MOTORS_H
-#include "../../SYSTEM/include/sys.h"
+#include "sys.h"
 #include <stdint.h>
 #include <stdbool.h>
-#include "../../CONFIG/include/config.h"
+#include "config.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

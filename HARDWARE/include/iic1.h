@@ -1,6 +1,6 @@
 #ifndef __IIC1_H
 #define __IIC1_H
-#include "../../SYSTEM/include/sys.h" 
+#include "sys.h" 
 #include "stdbool.h"
 
 /********************************************************************************	 

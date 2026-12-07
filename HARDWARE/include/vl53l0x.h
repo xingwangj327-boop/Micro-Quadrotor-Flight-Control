@@ -1,8 +1,8 @@
 #ifndef __VL53L0X_H
 #define __VL53L0X_H
 
-#include "../../FLIGHT/include/stabilizer_types.h"
-#include "../../EXP_MODULES/include/module_mgt.h"
+#include "stabilizer_types.h"
+#include "module_mgt.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

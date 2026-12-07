@@ -1,18 +1,18 @@
 #include <stdbool.h>
 #include <string.h>
 #include <stdint.h>
-#include "../../CONFIG/include/config.h"
+#include "config.h"
 #include "../include/syslink.h"
 #include "../include/radiolink.h"
-#include "../../HARDWARE/include/uart_syslink.h"
-#include "../../CONFIG/include/config_param.h"
+#include "uart_syslink.h"
+#include "config_param.h"
 #include "../include/pm.h"
 
 /*FreeRTOS相关头文件*/
-#include "../../FreeRTOS/include/FreeRTOS.h"
-#include "../../FreeRTOS/include/task.h"
-#include "../../FreeRTOS/include/queue.h"
-#include "../../FreeRTOS/include/semphr.h"
+#include "FreeRTOS.h"
+#include "task.h"
+#include "queue.h"
+#include "semphr.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

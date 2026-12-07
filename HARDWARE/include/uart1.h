@@ -1,6 +1,6 @@
 #ifndef __UART1_H
 #define __UART1_H
-#include "../../SYSTEM/include/sys.h"
+#include "sys.h"
 #include <stdbool.h>
 
 /********************************************************************************	 

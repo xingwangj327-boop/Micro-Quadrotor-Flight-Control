@@ -1,6 +1,6 @@
 #ifndef __SPI_H
 #define __SPI_H
-#include "../../SYSTEM/include/sys.h"
+#include "sys.h"
 #include <stdbool.h>
 
 /********************************************************************************	 

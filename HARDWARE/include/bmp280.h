@@ -1,6 +1,6 @@
 #ifndef __BMP280_H
 #define __BMP280_H
-#include "../../USER/stm32f4xx.h"
+#include "stm32f4xx.h"
 #include "i2cdev.h"
 
 /********************************************************************************	 

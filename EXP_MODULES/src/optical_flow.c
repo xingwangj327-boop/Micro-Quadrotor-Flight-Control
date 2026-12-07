@@ -1,18 +1,18 @@
 #include "string.h"
 #include "stdbool.h"
 #include "../include/optical_flow.h"
-#include "../../CONFIG/include/config_param.h"
-#include "../../COMMUNICATE/include/commander.h"
-#include "../../SYSTEM/include/delay.h"
-#include "../../COMMON/include/maths.h"
-#include "../../FLIGHT/include/state_estimator.h"
+#include "config_param.h"
+#include "commander.h"
+#include "delay.h"
+#include "maths.h"
+#include "state_estimator.h"
 
-#include "../../COMMON/include/filter.h"
-#include "../../CORE/arm_math.h"
+#include "filter.h"
+#include "arm_math.h"
 
 /*FreeRTOS相关头文件*/
-#include "../../FreeRTOS/include/FreeRTOS.h"
-#include "../../FreeRTOS/include/task.h"
+#include "FreeRTOS.h"
+#include "task.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

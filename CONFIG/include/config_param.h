@@ -1,6 +1,6 @@
 #ifndef __CONFIG_PARAM_H
 #define __CONFIG_PARAM_H
-#include "../../SYSTEM/include/sys.h"
+#include "sys.h"
 #include <stdbool.h>
 
 /********************************************************************************	 

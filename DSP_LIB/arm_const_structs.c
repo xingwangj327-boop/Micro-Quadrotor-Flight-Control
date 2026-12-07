@@ -40,7 +40,7 @@
 * POSSIBILITY OF SUCH DAMAGE.  
 * -------------------------------------------------------------------- */
 
-#include "../CORE/arm_const_structs.h"
+#include "arm_const_structs.h"
 
 //Floating-point structs
 

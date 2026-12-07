@@ -1,9 +1,9 @@
 #ifndef __OPTICAL_FLOW_H
 #define __OPTICAL_FLOW_H
-#include "../../SYSTEM/include/sys.h"
+#include "sys.h"
 #include <stdbool.h>
-#include "../../HARDWARE/include/spi.h"
-#include "../../FLIGHT/include/stabilizer_types.h"
+#include "spi.h"
+#include "stabilizer_types.h"
 #include "module_mgt.h"
 #include "vl53lxx.h"
 

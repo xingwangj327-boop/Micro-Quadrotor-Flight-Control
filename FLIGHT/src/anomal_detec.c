@@ -1,10 +1,10 @@
 #include <math.h>
-#include "../../COMMON/include/maths.h"
-#include "../../COMMUNICATE/include/commander.h"
+#include "maths.h"
+#include "commander.h"
 #include "../include/anomal_detec.h"
-#include "../../COMMUNICATE/include/remoter_ctrl.h"
+#include "remoter_ctrl.h"
 #include "../include/stabilizer.h"
-#include "../../EXP_MODULES/include/module_mgt.h"
+#include "module_mgt.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

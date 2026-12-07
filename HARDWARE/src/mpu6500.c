@@ -30,9 +30,9 @@
 
 
 #include <math.h>
-#include "../../USER/stm32f4xx.h"
-#include "../../FreeRTOS/include/FreeRTOS.h"
-#include "../../FreeRTOS/include/task.h"
+#include "stm32f4xx.h"
+#include "FreeRTOS.h"
+#include "task.h"
 
 #include "../include/i2cdev.h"
 

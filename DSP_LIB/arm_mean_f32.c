@@ -26,7 +26,7 @@
  * limitations under the License.
  */
 
-#include "../CORE/arm_math.h"
+#include "arm_math.h"
 
 /**
  * @ingroup groupStats

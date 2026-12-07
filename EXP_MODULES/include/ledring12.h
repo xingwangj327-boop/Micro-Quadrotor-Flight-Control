@@ -1,6 +1,6 @@
 #ifndef __LEDRING12_H__
 #define __LEDRING12_H__
-#include "../../SYSTEM/include/sys.h"
+#include "sys.h"
 
 void ledring12Init(void);
 void ledringPowerControl(bool state);

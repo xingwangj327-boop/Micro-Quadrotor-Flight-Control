@@ -31,16 +31,16 @@
 
 #include "../include/usbd_cdc_vcp.h"
 #include "../include/usb_conf.h"
-#include "../../STM32_USB_Device_Library/Class/cdc/inc/usbd_cdc_core.h"
-#include "../../STM32_USB_Device_Library/Core/include/usbd_usr.h"
+#include "usbd_cdc_core.h"
+#include "usbd_usr.h"
 #include "../include/usb_conf.h"
 #include "../include/usbd_desc.h"
 
 /*FreeRtos includes*/
-#include "../../../FreeRTOS/include/FreeRTOS.h"
-#include "../../../FreeRTOS/include/task.h"
-#include "../../../FreeRTOS/include/semphr.h"
-#include "../../../FreeRTOS/include/queue.h"
+#include "FreeRTOS.h"
+#include "task.h"
+#include "semphr.h"
+#include "queue.h"
 
 __ALIGN_BEGIN USB_OTG_CORE_HANDLE    USB_OTG_dev __ALIGN_END ;
 static xQueueHandle usbDataDelivery;

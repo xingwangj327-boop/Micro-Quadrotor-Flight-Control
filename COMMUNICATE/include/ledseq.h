@@ -16,7 +16,7 @@
 
 #include <stdint.h>
 #include <stdbool.h>
-#include "../../HARDWARE/include/led.h"
+#include <led.h>
 
 /********************************
 *ledÐòÁÐ¶¯×÷: 

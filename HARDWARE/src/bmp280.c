@@ -1,7 +1,7 @@
 #include <math.h>
 #include "stdbool.h"
-#include "../../SYSTEM/include/delay.h"
-#include "../../CONFIG/include/config.h"
+#include "delay.h"
+#include "config.h"
 #include "../include/bmp280.h"
 
 /********************************************************************************	 

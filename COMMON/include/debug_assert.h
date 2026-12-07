@@ -1,6 +1,6 @@
 #ifndef __DEBUG_ASSERT_H
 #define __DEBUG_ASSERT_H
-#include "../../COMMUNICATE/include/console.h"
+#include "console.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

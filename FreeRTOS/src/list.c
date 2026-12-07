@@ -69,8 +69,8 @@
 
 
 #include <stdlib.h>
-#include "../include/FreeRTOS.h"
-#include "../include/list.h"
+#include "FreeRTOS.h"
+#include "list.h"
 
 /*-----------------------------------------------------------
  * PUBLIC LIST API documented in list.h

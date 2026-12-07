@@ -1,6 +1,6 @@
 #ifndef __WATCHDOG_H
 #define __WATCHDOG_H
-#include "../../SYSTEM/include/sys.h"
+#include "sys.h"
 #include <stdbool.h>
 
 /********************************************************************************	 

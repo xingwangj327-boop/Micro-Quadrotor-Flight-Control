@@ -120,8 +120,8 @@
   */
 
 /* Includes ------------------------------------------------------------------*/
-#include "../include/stm32f4xx_hash.h"
-#include "../include/stm32f4xx_rcc.h"
+#include "stm32f4xx_hash.h"
+#include "stm32f4xx_rcc.h"
 
 /** @addtogroup STM32F4xx_StdPeriph_Driver
   * @{

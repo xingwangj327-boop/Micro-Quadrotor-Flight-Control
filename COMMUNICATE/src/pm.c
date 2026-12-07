@@ -1,21 +1,21 @@
-#include "../../SYSTEM/include/sys.h"
+#include "sys.h"
 #include <string.h>
 #include <stdbool.h>
-#include "../../CONFIG/include/config.h"
-#include "../../HARDWARE/include/system.h"
+#include "config.h"
+#include "system.h"
 #include "../include/pm.h"
-#include "../../HARDWARE/include/led.h"
+#include "led.h"
 #include "../include/ledseq.h"
 #include "../include/commander.h"
 #include "../include/radiolink.h"
 #include "../include/remoter_ctrl.h"
-#include "../../FLIGHT/include/stabilizer.h"
-#include "../../FLIGHT/include/sensfusion6.h"
+#include "stabilizer.h"
+#include "sensfusion6.h"
 
 /*FreeRTOS相关头文件*/
-#include "../../FreeRTOS/include/FreeRTOS.h"
-#include "../../FreeRTOS/include/task.h"
-#include "../../FreeRTOS/include/semphr.h"
+#include "FreeRTOS.h"
+#include "task.h"
+#include "semphr.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

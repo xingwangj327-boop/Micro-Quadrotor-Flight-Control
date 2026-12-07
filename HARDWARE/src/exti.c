@@ -1,5 +1,5 @@
 #include <stdbool.h>
-#include "../../SYSTEM/include/sys.h"
+#include "sys.h"
 #include "../include/exti.h"
 
 /********************************************************************************	 

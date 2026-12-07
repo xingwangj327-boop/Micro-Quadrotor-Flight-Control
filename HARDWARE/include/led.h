@@ -1,6 +1,6 @@
 #ifndef __LED_H
 #define __LED_H
-#include "../../SYSTEM/include/sys.h"
+#include "sys.h"
 #include <stdbool.h>
 
 /********************************************************************************	 

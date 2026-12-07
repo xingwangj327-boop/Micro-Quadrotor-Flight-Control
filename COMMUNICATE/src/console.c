@@ -4,8 +4,8 @@
 #include "../include/radiolink.h"
 #include "../include/usblink.h"
 /*FreeRTOS相关头文件*/
-#include "../../FreeRTOS/include/FreeRTOS.h"
-#include "../../FreeRTOS/include/semphr.h"
+#include "FreeRTOS.h"
+#include "semphr.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

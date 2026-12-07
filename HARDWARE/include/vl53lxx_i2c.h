@@ -1,6 +1,6 @@
 #ifndef __VL53LXX_I2C_H
 #define __VL53LXX_I2C_H
-#include "../../SYSTEM/include/sys.h" 
+#include "sys.h" 
 #include "stdbool.h"
 
 /********************************************************************************	 
