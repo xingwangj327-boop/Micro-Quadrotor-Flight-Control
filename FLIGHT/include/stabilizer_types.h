@@ -1,6 +1,6 @@
 #ifndef __STABILIZER_TYPES_H
 #define __STABILIZER_TYPES_H
-#include "sys.h"
+#include "../../SYSTEM/include/sys.h"
 #include <stdbool.h>
 #include "sensors_types.h"
 

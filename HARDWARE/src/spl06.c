@@ -1,8 +1,8 @@
 #include <math.h>
 #include "stdbool.h"
-#include "delay.h"
-#include "config.h"
-#include "spl06.h"
+#include "../../SYSTEM/include/delay.h"
+#include "../../CONFIG/include/config.h"
+#include "../include/spl06.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

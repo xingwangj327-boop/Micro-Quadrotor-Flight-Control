@@ -1,19 +1,19 @@
 #include <stdbool.h>
 #include <string.h>
-#include "config.h"
-#include "usblink.h"
-#include "atkp.h"
-#include "config_param.h"
-#include "ledseq.h"
-#include "pm.h"
-#include "usbd_cdc_vcp.h"
-#include "usbd_usr.h"
+#include "../../CONFIG/include/config.h"
+#include "../include/usblink.h"
+#include "../include/atkp.h"
+#include "../../CONFIG/include/config_param.h"
+#include "../include/ledseq.h"
+#include "../include/pm.h"
+#include "../../USB/USB_APP/include/usbd_cdc_vcp.h"
+#include "../../USB/STM32_USB_Device_Library/Core/include/usbd_usr.h"
 
 /*FreeRTOS相关头文件*/
-#include "FreeRTOS.h"
-#include "task.h"
-#include "queue.h"
-#include "semphr.h"
+#include "../../FreeRTOS/include/FreeRTOS.h"
+#include "../../FreeRTOS/include/task.h"
+#include "../../FreeRTOS/include/queue.h"
+#include "../../FreeRTOS/include/semphr.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

@@ -30,10 +30,10 @@
 #define __USBD_CDC_VCP_H
 
 /* Includes ------------------------------------------------------------------*/
-#include "stm32f4xx.h"
+#include "../../../USER/stm32f4xx.h"
 #include <stdbool.h>
 
-#include "usbd_cdc_core.h"
+#include "../../STM32_USB_Device_Library/Class/cdc/inc/usbd_cdc_core.h"
 #include "usbd_conf.h"
 
 

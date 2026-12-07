@@ -20,8 +20,8 @@
 #include <string.h>
 #include <math.h>
 
-#include "filter2.h"
-#include "maths.h"
+#include "../include/filter2.h"
+#include "../include/maths.h"
 
 #define BIQUAD_BANDWIDTH 1.9f     /* bandwidth in octaves */
 #define BIQUAD_Q 1.0f / sqrtf(2.0f)     /* quality factor - butterworth*/

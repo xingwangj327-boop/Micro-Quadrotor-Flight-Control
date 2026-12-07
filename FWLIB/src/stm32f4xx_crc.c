@@ -26,7 +26,7 @@
   */
 
 /* Includes ------------------------------------------------------------------*/
-#include "stm32f4xx_crc.h"
+#include "../include/stm32f4xx_crc.h"
 
 /** @addtogroup STM32F4xx_StdPeriph_Driver
   * @{

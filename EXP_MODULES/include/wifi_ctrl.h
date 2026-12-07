@@ -1,8 +1,8 @@
 #ifndef WIFI_CONTROL_H
 #define WIFI_CONTROL_H
 
-#include "config.h"
-#include "stabilizer_types.h"
+#include "../../CONFIG/include/config.h"
+#include "../../FLIGHT/include/stabilizer_types.h"
 #include "module_mgt.h"
 
 /********************************************************************************	 

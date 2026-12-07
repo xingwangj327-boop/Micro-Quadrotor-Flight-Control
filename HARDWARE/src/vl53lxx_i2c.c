@@ -1,5 +1,5 @@
-#include "vl53lxx_i2c.h"
-#include "delay.h"
+#include "../include/vl53lxx_i2c.h"
+#include "../../SYSTEM/include/delay.h"
 #include "stdbool.h"	
 
 /********************************************************************************	 

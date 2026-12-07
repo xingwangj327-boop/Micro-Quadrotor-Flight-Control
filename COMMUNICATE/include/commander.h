@@ -1,8 +1,8 @@
 #ifndef __COMMANDER_H
 #define __COMMANDER_H
 #include "atkp.h"
-#include "config.h"
-#include "stabilizer_types.h"
+#include "../../CONFIG/include/config.h"
+#include "../../FLIGHT/include/stabilizer_types.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

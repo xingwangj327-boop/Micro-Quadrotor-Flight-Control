@@ -60,16 +60,16 @@
 ********************************************************************************
 *
 */
-#include "vl53l1_api.h"
-#include "vl53l1_api_strings.h"
-#include "vl53l1_register_settings.h"
-#include "vl53l1_register_funcs.h"
-#include "vl53l1_core.h"
-#include "vl53l1_api_calibration.h"
-#include "vl53l1_wait.h"
-#include "vl53l1_preset_setup.h"
-#include "vl53l1_api_debug.h"
-#include "vl53l1_api_core.h"
+#include "../include/vl53l1_api.h"
+#include "../include/vl53l1_api_strings.h"
+#include "../include/vl53l1_register_settings.h"
+#include "../include/vl53l1_register_funcs.h"
+#include "../include/vl53l1_core.h"
+#include "../include/vl53l1_api_calibration.h"
+#include "../include/vl53l1_wait.h"
+#include "../include/vl53l1_preset_setup.h"
+#include "../include/vl53l1_api_debug.h"
+#include "../include/vl53l1_api_core.h"
 
 /* Check for minimum user zone requested by Xtalk calibration */
 /* no need for VL53L1_MAX_USER_ZONES check, set 5 to pass the test */

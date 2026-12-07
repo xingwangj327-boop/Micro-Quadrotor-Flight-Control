@@ -1,12 +1,12 @@
 #include <stdint.h>
 #include "stdio.h"
-#include "config.h"
-#include "led.h"
-#include "FreeRTOSConfig.h"
+#include "../../CONFIG/include/config.h"
+#include "../../HARDWARE/include/led.h"
+#include "../../CONFIG/include/FreeRTOSConfig.h"
 
 /*FreeRTOS相关头文件*/
-#include "FreeRTOS.h"
-#include "task.h"
+#include "../../FreeRTOS/include/FreeRTOS.h"
+#include "../../FreeRTOS/include/task.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

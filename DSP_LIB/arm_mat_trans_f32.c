@@ -46,7 +46,7 @@
  * \image html MatrixTranspose.gif "Transpose of a 3 x 3 matrix"    
  */
 
-#include "arm_math.h"
+#include "../CORE/arm_math.h"
 
 /**    
  * @ingroup groupMatrix    

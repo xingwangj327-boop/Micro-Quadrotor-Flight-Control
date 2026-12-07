@@ -26,11 +26,11 @@
   */ 
 
 /* Includes ------------------------------------------------------------------*/
-#include "usbd_core.h"
-#include "usbd_desc.h"
-#include "usbd_req.h"
-#include "usbd_conf.h"
-#include "usb_regs.h"
+#include "../../STM32_USB_Device_Library/Core/include/usbd_core.h"
+#include "../include/usbd_desc.h"
+#include "../../STM32_USB_Device_Library/Core/include/usbd_req.h"
+#include "../include/usbd_conf.h"
+#include "../../STM32_USB_OTG_Driver/include/usb_regs.h"
 
 /** @addtogroup STM32_USB_OTG_DEVICE_LIBRARY
   * @{

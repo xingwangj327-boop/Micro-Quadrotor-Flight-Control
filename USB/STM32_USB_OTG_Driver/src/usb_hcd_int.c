@@ -26,9 +26,9 @@
   */
 
 /* Includes ------------------------------------------------------------------*/
-#include "usb_core.h"
-#include "usb_defines.h"
-#include "usb_hcd_int.h"
+#include "../include/usb_core.h"
+#include "../include/usb_defines.h"
+#include "../include/usb_hcd_int.h"
 
 #if defined   (__CC_ARM) /*!< ARM Compiler */
 #pragma O0

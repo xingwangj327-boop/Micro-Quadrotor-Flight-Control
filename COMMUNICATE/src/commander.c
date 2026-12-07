@@ -1,19 +1,19 @@
 #include <math.h>
-#include "maths.h"
-#include "commander.h"
-#include "atkp.h"
-#include "config_param.h"
-#include "radiolink.h"
-#include "remoter_ctrl.h"
-#include "stabilizer.h"
-#include "state_estimator.h"
-#include "position_pid.h"
-#include "module_mgt.h"
-#include "optical_flow.h"
+#include "../../COMMON/include/maths.h"
+#include "../include/commander.h"
+#include "../include/atkp.h"
+#include "../../CONFIG/include/config_param.h"
+#include "../include/radiolink.h"
+#include "../include/remoter_ctrl.h"
+#include "../../FLIGHT/include/stabilizer.h"
+#include "../../FLIGHT/include/state_estimator.h"
+#include "../../FLIGHT/include/position_pid.h"
+#include "../../EXP_MODULES/include/module_mgt.h"
+#include "../../EXP_MODULES/include/optical_flow.h"
 
 /*FreeRTOS相关头文件*/
-#include "FreeRTOS.h"
-#include "task.h"
+#include "../../FreeRTOS/include/FreeRTOS.h"
+#include "../../FreeRTOS/include/task.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

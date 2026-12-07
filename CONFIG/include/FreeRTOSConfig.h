@@ -73,7 +73,7 @@
 #include <stdint.h>
 
 #include "config.h"
-#include "debug_assert.h"
+#include "../../COMMON/include/debug_assert.h"
 
 //╤оят
 //#define vAssertCalled(char,int) printf("Error:%s,%d\r\n",char,int)

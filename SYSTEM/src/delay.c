@@ -1,10 +1,10 @@
-#include "delay.h"
-#include "sys.h"
+#include "../include/delay.h"
+#include "../include/sys.h"
 ////////////////////////////////////////////////////////////////////////////////// 	 
 //如果使用OS,则包括下面的头文件（以ucos为例）即可.
 #if SYSTEM_SUPPORT_OS
-#include "FreeRTOS.h"					//FreeRTOS使用	 
-#include "task.h"	  
+#include "../../FreeRTOS/include/FreeRTOS.h"					//FreeRTOS使用	 
+#include "../../FreeRTOS/include/task.h"	  
 #endif
 //////////////////////////////////////////////////////////////////////////////////  
 //本程序只供学习使用，未经作者许可，不得用于其它任何用途

@@ -27,11 +27,11 @@
   */
 
 /* Includes ------------------------------------------------------------------*/
-#include "usb_bsp.h"
-#include "usbd_conf.h"
+#include "../../STM32_USB_OTG_Driver/include/usb_bsp.h"
+#include "../include/usbd_conf.h"
 
-#include "config.h"
-#include "stm32f4xx.h"
+#include "../../../CONFIG/include/config.h"
+#include "../../../USER/stm32f4xx.h"
 
 
 

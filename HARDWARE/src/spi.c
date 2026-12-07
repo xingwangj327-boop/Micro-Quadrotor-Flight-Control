@@ -1,14 +1,14 @@
 #include "string.h"
 #include <math.h>
-#include "spi.h"
-#include "uart1.h"
-#include "config_param.h"
-#include "commander.h"
+#include "../include/spi.h"
+#include "../include/uart1.h"
+#include "../../CONFIG/include/config_param.h"
+#include "../../COMMUNICATE/include/commander.h"
 
 /*FreeRTOS相关头文件*/
-#include "FreeRTOS.h"
-#include "semphr.h"
-#include "task.h"
+#include "../../FreeRTOS/include/FreeRTOS.h"
+#include "../../FreeRTOS/include/semphr.h"
+#include "../../FreeRTOS/include/task.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

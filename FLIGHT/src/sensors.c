@@ -1,21 +1,21 @@
 #include <math.h>
 #include "stdio.h"
-#include "delay.h"
-#include "config.h"
-#include "config_param.h"
-#include "ledseq.h"
-#include "mpu6500.h"
-#include "sensors.h"
-#include "ak8963.h"
-#include "bmp280.h"
-#include "filter.h"
-#include "axis.h"
-#include "spl06.h"
+#include "../../SYSTEM/include/delay.h"
+#include "../../CONFIG/include/config.h"
+#include "../../CONFIG/include/config_param.h"
+#include "../../COMMUNICATE/include/ledseq.h"
+#include "../../HARDWARE/include/mpu6500.h"
+#include "../include/sensors.h"
+#include "../../HARDWARE/include/ak8963.h"
+#include "../../HARDWARE/include/bmp280.h"
+#include "../../COMMON/include/filter.h"
+#include "../../COMMON/include/axis.h"
+#include "../../HARDWARE/include/spl06.h"
 
 
 /*FreeRTOS相关头文件*/
-#include "FreeRTOS.h"
-#include "task.h"
+#include "../../FreeRTOS/include/FreeRTOS.h"
+#include "../../FreeRTOS/include/task.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

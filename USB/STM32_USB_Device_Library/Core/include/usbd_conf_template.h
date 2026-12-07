@@ -30,7 +30,7 @@
 #define __USBD_CONF__H__
 
 /* Includes ------------------------------------------------------------------*/
-#include "usb_conf.h"
+#include "../../../USB_APP/include/usb_conf.h"
 
 /** @defgroup USB_CONF_Exported_Defines
   * @{

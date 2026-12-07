@@ -19,8 +19,8 @@
 #include <string.h>
 #include <math.h>
 
-#include "axis.h"
-#include "maths.h"
+#include "../include/axis.h"
+#include "../include/maths.h"
 
 // http://lolengine.net/blog/2011/12/21/better-function-approximations
 // Chebyshev http://stackoverflow.com/questions/345085/how-do-trigonometric-functions-work/345117#345117

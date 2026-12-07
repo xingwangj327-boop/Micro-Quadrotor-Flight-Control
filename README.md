@@ -9,3 +9,4 @@
 ## 更新记录
 
 - 20261206：创建IAR工程，开始将keil工程迁移到IAR上
+- 20261207：修复家用电脑 IAR License 问题，修复头文件引用问题，修复 Preprocessor Symbols 问题。

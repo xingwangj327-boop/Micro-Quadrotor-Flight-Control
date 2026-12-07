@@ -1,7 +1,7 @@
-#include "config.h"
+#include "../../CONFIG/include/config.h"
 #include "stdbool.h"
-#include "delay.h"
-#include "ak8963.h"
+#include "../../SYSTEM/include/delay.h"
+#include "../include/ak8963.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

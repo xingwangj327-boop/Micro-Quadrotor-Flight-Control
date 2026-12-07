@@ -1,6 +1,6 @@
-#include "system.h"
-#include "vl53lxx_i2c.h"
-#include "vl53l0x.h"
+#include "../include/system.h"
+#include "../include/vl53lxx_i2c.h"
+#include "../include/vl53l0x.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

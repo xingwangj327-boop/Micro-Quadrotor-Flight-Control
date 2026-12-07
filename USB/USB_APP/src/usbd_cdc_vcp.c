@@ -29,18 +29,18 @@
 #pragma     data_alignment = 4 
 #endif /* USB_OTG_HS_INTERNAL_DMA_ENABLED */
 
-#include "usbd_cdc_vcp.h"
-#include "usb_conf.h"
-#include "usbd_cdc_core.h"
-#include "usbd_usr.h"
-#include "usb_conf.h"
-#include "usbd_desc.h"
+#include "../include/usbd_cdc_vcp.h"
+#include "../include/usb_conf.h"
+#include "../../STM32_USB_Device_Library/Class/cdc/inc/usbd_cdc_core.h"
+#include "../../STM32_USB_Device_Library/Core/include/usbd_usr.h"
+#include "../include/usb_conf.h"
+#include "../include/usbd_desc.h"
 
 /*FreeRtos includes*/
-#include "FreeRTOS.h"
-#include "task.h"
-#include "semphr.h"
-#include "queue.h"
+#include "../../../FreeRTOS/include/FreeRTOS.h"
+#include "../../../FreeRTOS/include/task.h"
+#include "../../../FreeRTOS/include/semphr.h"
+#include "../../../FreeRTOS/include/queue.h"
 
 __ALIGN_BEGIN USB_OTG_CORE_HANDLE    USB_OTG_dev __ALIGN_END ;
 static xQueueHandle usbDataDelivery;

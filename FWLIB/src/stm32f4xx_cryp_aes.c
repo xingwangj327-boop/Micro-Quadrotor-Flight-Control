@@ -52,7 +52,7 @@
   */
 
 /* Includes ------------------------------------------------------------------*/
-#include "stm32f4xx_cryp.h"
+#include "../include/stm32f4xx_cryp.h"
 
 /** @addtogroup STM32F4xx_StdPeriph_Driver
   * @{

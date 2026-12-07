@@ -1,11 +1,11 @@
 #include <stdbool.h>
-#include "console.h"
-#include "atkp.h"
-#include "radiolink.h"
-#include "usblink.h"
+#include "../include/console.h"
+#include "../include/atkp.h"
+#include "../include/radiolink.h"
+#include "../include/usblink.h"
 /*FreeRTOS相关头文件*/
-#include "FreeRTOS.h"
-#include "semphr.h"
+#include "../../FreeRTOS/include/FreeRTOS.h"
+#include "../../FreeRTOS/include/semphr.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

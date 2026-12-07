@@ -1,6 +1,6 @@
 #ifndef __CONFIG_H
 #define __CONFIG_H
-#include "nvic.h"
+#include "../../HARDWARE/include/nvic.h"
 #include "stdio.h"	/*printf µ÷ÓÃ*/
 
 /********************************************************************************	 

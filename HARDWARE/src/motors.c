@@ -1,7 +1,7 @@
-#include "sys.h"
-#include "delay.h"
-#include "motors.h"
-#include "pm.h"
+#include "../../SYSTEM/include/sys.h"
+#include "../../SYSTEM/include/delay.h"
+#include "../include/motors.h"
+#include "../../COMMUNICATE/include/pm.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

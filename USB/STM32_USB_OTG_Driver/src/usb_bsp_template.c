@@ -27,7 +27,7 @@
   */ 
 
 /* Includes ------------------------------------------------------------------*/
-#include "usb_bsp.h"
+#include "../include/usb_bsp.h"
 
 /** @addtogroup USB_OTG_DRIVER
 * @{

@@ -30,13 +30,13 @@
 
 
 #include <math.h>
-#include "stm32f4xx.h"
-#include "FreeRTOS.h"
-#include "task.h"
+#include "../../USER/stm32f4xx.h"
+#include "../../FreeRTOS/include/FreeRTOS.h"
+#include "../../FreeRTOS/include/task.h"
 
-#include "i2cdev.h"
+#include "../include/i2cdev.h"
 
-#include "mpu6500.h"
+#include "../include/mpu6500.h"
 
 static uint8_t devAddr;
 static I2C_Dev *I2Cx;

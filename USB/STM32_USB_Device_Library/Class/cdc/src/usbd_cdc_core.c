@@ -64,9 +64,9 @@
   */ 
 
 /* Includes ------------------------------------------------------------------*/
-#include "usbd_cdc_core.h"
-#include "usbd_desc.h"
-#include "usbd_req.h"
+#include "../inc/usbd_cdc_core.h"
+#include "../../../../USB_APP/include/usbd_desc.h"
+#include "../../../Core/include/usbd_req.h"
 
 
 /** @addtogroup STM32_USB_OTG_DEVICE_LIBRARY

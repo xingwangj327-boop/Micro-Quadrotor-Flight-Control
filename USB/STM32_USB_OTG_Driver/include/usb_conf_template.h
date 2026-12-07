@@ -30,7 +30,7 @@
 #define __USB_CONF__H__
 
 /* Includes ------------------------------------------------------------------*/
-#include "usb_conf.h"
+#include "../../USB_APP/include/usb_conf.h"
 
 /** @addtogroup USB_OTG_DRIVER
   * @{

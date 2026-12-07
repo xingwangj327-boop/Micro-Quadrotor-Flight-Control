@@ -1,6 +1,6 @@
 #ifndef __MPU6500_H
 #define __MPU6500_H
-#include "stm32f4xx.h"
+#include "../../USER/stm32f4xx.h"
 #include "i2cdev.h"
 
 /********************************************************************************	 

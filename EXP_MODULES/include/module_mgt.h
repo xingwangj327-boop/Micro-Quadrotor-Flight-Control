@@ -1,7 +1,7 @@
 #ifndef __EXP_MODULE_H
 #define __EXP_MODULE_H
-#include "sys.h"
-#include "module_detect.h"
+#include "../../SYSTEM/include/sys.h"
+#include "../../HARDWARE/include/module_detect.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

@@ -26,7 +26,7 @@
   */
 
 /* Includes ------------------------------------------------------------------*/
-#include "usb_dcd_int.h"
+#include "../include/usb_dcd_int.h"
 /** @addtogroup USB_OTG_DRIVER
 * @{
 */

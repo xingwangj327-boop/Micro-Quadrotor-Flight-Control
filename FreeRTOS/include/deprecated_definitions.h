@@ -147,7 +147,7 @@ projects should not use them. */
 #endif
 
 #ifdef ARM7_LPC21xx_KEIL_RVDS
-	#include "..\..\Source\portable\RVDS\ARM7_LPC21xx\portmacro.h"
+	#include "../portable/RVDS/ARM7_LPC21xx/portmacro.h"
 #endif
 
 #ifdef SAM7_GCC
@@ -191,7 +191,7 @@ projects should not use them. */
 #endif
 
 #ifdef RVDS_ARMCM3_LM3S102
-	#include "../../Source/portable/RVDS/ARM_CM3/portmacro.h"
+	#include "../portable/RVDS/ARM_CM3/portmacro.h"
 #endif
 
 #ifdef GCC_ARMCM3_LM3S102

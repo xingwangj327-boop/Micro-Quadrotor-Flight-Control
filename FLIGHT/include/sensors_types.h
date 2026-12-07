@@ -1,7 +1,7 @@
 #ifndef __SENSORS_TYPES_H
 #define __SENSORS_TYPES_H
-#include "sys.h"
-#include "axis.h"
+#include "../../SYSTEM/include/sys.h"
+#include "../../COMMON/include/axis.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

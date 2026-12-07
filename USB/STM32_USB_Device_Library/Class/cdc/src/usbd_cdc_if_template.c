@@ -30,7 +30,7 @@
 #endif /* USB_OTG_HS_INTERNAL_DMA_ENABLED */
 
 /* Includes ------------------------------------------------------------------*/
-#include "usbd_cdc_if_template.h"
+#include "../inc/usbd_cdc_if_template.h"
 
 /* Private typedef -----------------------------------------------------------*/
 /* Private define ------------------------------------------------------------*/

@@ -1,9 +1,9 @@
-#include "sys.h"
-#include "usart.h"	
+#include "../include/sys.h"
+#include "../include/usart.h"	
 ////////////////////////////////////////////////////////////////////////////////// 	 
 //如果使用ucos,则包括下面的头文件即可.
 #if SYSTEM_SUPPORT_OS
-#include "FreeRTOS.h"      //FreeRTOS 使用  
+#include "../../FreeRTOS/include/FreeRTOS.h"      //FreeRTOS 使用  
 #endif
 //////////////////////////////////////////////////////////////////////////////////	 
 //本程序只供学习使用，未经作者许可，不得用于其它任何用途

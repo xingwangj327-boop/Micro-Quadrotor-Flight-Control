@@ -1,13 +1,13 @@
 #include <stdint.h>
 #include <math.h>
 #include <string.h>
-#include "ws2812.h"
-#include "ledring12.h"
-#include "stabilizer.h"
-#include "module_mgt.h"
+#include "../../HARDWARE/include/ws2812.h"
+#include "../include/ledring12.h"
+#include "../../FLIGHT/include/stabilizer.h"
+#include "../include/module_mgt.h"
 
-#include "FreeRTOS.h"
-#include "timers.h"
+#include "../../FreeRTOS/include/FreeRTOS.h"
+#include "../../FreeRTOS/include/timers.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

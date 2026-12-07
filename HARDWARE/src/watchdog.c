@@ -1,6 +1,6 @@
-#include "config.h"
-#include "watchdog.h"
-#include "debug_assert.h"
+#include "../../CONFIG/include/config.h"
+#include "../include/watchdog.h"
+#include "../../COMMON/include/debug_assert.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

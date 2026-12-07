@@ -1,8 +1,8 @@
 #include <math.h>
-#include "sensfusion6.h"
-#include "config.h"
-#include "ledseq.h"
-#include "maths.h"
+#include "../include/sensfusion6.h"
+#include "../../CONFIG/include/config.h"
+#include "../../COMMUNICATE/include/ledseq.h"
+#include "../../COMMON/include/maths.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

@@ -1,9 +1,9 @@
 /*FreeRTOS相关头文件*/
-#include "FreeRTOS.h"
+#include "../../FreeRTOS/include/FreeRTOS.h"
 
-#include "debug_assert.h"
-#include "led.h"
-#include "motors.h"
+#include "../include/debug_assert.h"
+#include "../../HARDWARE/include/led.h"
+#include "../../HARDWARE/include/motors.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

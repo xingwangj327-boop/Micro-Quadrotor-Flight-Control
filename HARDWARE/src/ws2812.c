@@ -1,8 +1,8 @@
 #include <string.h>
-#include "ws2812.h"
+#include "../include/ws2812.h"
 
-#include "FreeRTOS.h"
-#include "semphr.h"
+#include "../../FreeRTOS/include/FreeRTOS.h"
+#include "../../FreeRTOS/include/semphr.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

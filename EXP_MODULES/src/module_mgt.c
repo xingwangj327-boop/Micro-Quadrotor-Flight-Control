@@ -1,13 +1,13 @@
-#include "module_mgt.h"
-#include "module_detect.h"
-#include "ledring12.h"
-#include "wifi_ctrl.h"
-#include "optical_flow.h"
+#include "../include/module_mgt.h"
+#include "../../HARDWARE/include/module_detect.h"
+#include "../include/ledring12.h"
+#include "../include/wifi_ctrl.h"
+#include "../include/optical_flow.h"
 
 /*FreeRTOS相关头文件*/
-#include "FreeRTOS.h"
-#include "task.h"
-#include "timers.h"
+#include "../../FreeRTOS/include/FreeRTOS.h"
+#include "../../FreeRTOS/include/task.h"
+#include "../../FreeRTOS/include/timers.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

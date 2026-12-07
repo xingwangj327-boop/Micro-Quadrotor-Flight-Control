@@ -1,21 +1,21 @@
 #include "string.h"
 #include <math.h>
-#include "sensfusion6.h"
-#include "remoter_ctrl.h"
-#include "config_param.h"
-#include "commander.h"
-#include "flip.h"
-#include "radiolink.h"
-#include "sensors.h"
-#include "pm.h"
-#include "stabilizer.h"
-#include "module_mgt.h"
-#include "ledring12.h"
-#include "vl53lxx.h"
+#include "../../FLIGHT/include/sensfusion6.h"
+#include "../include/remoter_ctrl.h"
+#include "../../CONFIG/include/config_param.h"
+#include "../include/commander.h"
+#include "../../FLIGHT/include/flip.h"
+#include "../include/radiolink.h"
+#include "../../FLIGHT/include/sensors.h"
+#include "../include/pm.h"
+#include "../../FLIGHT/include/stabilizer.h"
+#include "../../EXP_MODULES/include/module_mgt.h"
+#include "../../EXP_MODULES/include/ledring12.h"
+#include "../../EXP_MODULES/include/vl53lxx.h"
 
 /*FreeRTOS相关头文件*/
-#include "FreeRTOS.h"
-#include "task.h"
+#include "../../FreeRTOS/include/FreeRTOS.h"
+#include "../../FreeRTOS/include/task.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

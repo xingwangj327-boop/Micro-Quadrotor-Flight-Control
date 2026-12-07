@@ -26,10 +26,10 @@
   */
 
 /* Includes ------------------------------------------------------------------*/
-#include "usb_defines.h"
-#include "usb_regs.h"
-#include "usb_core.h"
-#include "usb_otg.h"
+#include "../include/usb_defines.h"
+#include "../include/usb_regs.h"
+#include "../include/usb_core.h"
+#include "../include/usb_otg.h"
 
 /** @addtogroup USB_OTG_DRIVER
   * @{

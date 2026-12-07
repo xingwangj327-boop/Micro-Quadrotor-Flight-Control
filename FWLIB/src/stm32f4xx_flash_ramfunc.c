@@ -55,7 +55,7 @@
   */
 
 /* Includes ------------------------------------------------------------------*/
-#include "stm32f4xx_flash_ramfunc.h"
+#include "../include/stm32f4xx_flash_ramfunc.h"
 
 /** @addtogroup STM32F4xx_StdPeriph_Driver
   * @{

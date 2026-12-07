@@ -1,7 +1,7 @@
 #include <stdbool.h>
-#include "pid.h"
-#include "sensors.h"
-#include "attitude_pid.h"
+#include "../include/pid.h"
+#include "../include/sensors.h"
+#include "../include/attitude_pid.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

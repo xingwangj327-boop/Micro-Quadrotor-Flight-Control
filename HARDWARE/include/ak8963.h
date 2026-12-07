@@ -1,6 +1,6 @@
 #ifndef _AK8963_H_
 #define _AK8963_H_
-#include <sys.h>
+#include "../../SYSTEM/include/sys.h"
 #include "i2cdev.h"
 #include <stdint.h>
 

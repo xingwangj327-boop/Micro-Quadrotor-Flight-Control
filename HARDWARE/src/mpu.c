@@ -1,11 +1,11 @@
 #include <math.h>
-#include "config.h"
-#include "config_param.h"
-#include "debug_assert.h"
-#include "iic1.h"
-#include "i2cdev.h"
-#include "mpu6500.h"
-#include "delay.h"
+#include "../../CONFIG/include/config.h"
+#include "../../CONFIG/include/config_param.h"
+#include "../../COMMON/include/debug_assert.h"
+#include "../include/iic1.h"
+#include "../include/i2cdev.h"
+#include "../include/mpu6500.h"
+#include "../../SYSTEM/include/delay.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

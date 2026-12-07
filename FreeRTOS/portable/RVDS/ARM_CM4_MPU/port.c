@@ -77,10 +77,10 @@ task.h is included from an application file. */
 #define MPU_WRAPPERS_INCLUDED_FROM_API_FILE
 
 /* Scheduler includes. */
-#include "FreeRTOS.h"
-#include "queue.h"
-#include "event_groups.h"
-#include "mpu_prototypes.h"
+#include "../../../include/FreeRTOS.h"
+#include "../../../include/queue.h"
+#include "../../../include/event_groups.h"
+#include "../../../include/mpu_prototypes.h"
 
 #ifndef __TARGET_FPU_VFP
 	#error This port can only be used when the project options are configured to enable hardware floating point support.

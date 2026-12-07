@@ -1,9 +1,9 @@
 #include <math.h>
-#include "state_control.h"
-#include "stabilizer.h"
-#include "attitude_pid.h"
-#include "position_pid.h"
-#include "config_param.h"
+#include "../include/state_control.h"
+#include "../include/stabilizer.h"
+#include "../include/attitude_pid.h"
+#include "../include/position_pid.h"
+#include "../../CONFIG/include/config_param.h"
 
 /********************************************************************************	 
  * 本程序只供学习使用，未经作者许可，不得用于其它任何用途

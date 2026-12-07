@@ -1,5 +1,5 @@
-#include "iic1.h"
-#include "delay.h"
+#include "../include/iic1.h"
+#include "../../SYSTEM/include/delay.h"
 #include "stdbool.h"	
 
 /********************************************************************************	 
