@@ -355,7 +355,24 @@
                 </option>
                 <option>
                     <name>CCIncludePath2</name>
-                    <state></state>
+                    <state>$PROJ_DIR$\COMMON\include</state>
+                    <state>$PROJ_DIR$\COMMUNICATE\include</state>
+                    <state>$PROJ_DIR$\CONFIG\include</state>
+                    <state>$PROJ_DIR$\DSP_LIB</state>
+                    <state>$PROJ_DIR$\EXP_MODULES\include</state>
+                    <state>$PROJ_DIR$\FLIGHT\include</state>
+                    <state>$PROJ_DIR$\FreeRTOS\include</state>
+                    <state>$PROJ_DIR$\FWLIB\include</state>
+                    <state>$PROJ_DIR$\HARDWARE\include</state>
+                    <state>$PROJ_DIR$\SYSTEM\include</state>
+                    <state>$PROJ_DIR$\USB\USB_APP\include</state>
+                    <state>$PROJ_DIR$\USB\STM32_USB_OTG_Driver\include</state>
+                    <state>$PROJ_DIR$\USB\STM32_USB_Device_Library\Class\cdc\inc</state>
+                    <state>$PROJ_DIR$\VL53L1X\include</state>
+                    <state>$PROJ_DIR$\VL53L1X\vl53l1_platform</state>
+                    <state>$PROJ_DIR$\USER</state>
+                    <state>$PROJ_DIR$\CORE</state>
+                    <state>$PROJ_DIR$\USB\STM32_USB_Device_Library\Core\include</state>
                 </option>
                 <option>
                     <name>CCStdIncCheck</name>

@@ -1,0 +1,82 @@
+{
+  "configurations": [
+    {
+      "name": "MiniFly STM32F411",
+      "compilerPath": "D:/keil/core/ARM/ARMCLANG/bin/armclang.exe",
+      "compilerArgs": [
+        "--target=arm-arm-none-eabi",
+        "-mcpu=cortex-m4",
+        "-mthumb",
+        "-mfpu=fpv4-sp-d16",
+        "-mfloat-abi=hard"
+      ],
+      "intelliSenseMode": "windows-clang-arm",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "includePath": [
+        "${workspaceFolder}/COMMON/include",
+        "${workspaceFolder}/COMMUNICATE/include",
+        "${workspaceFolder}/CONFIG/include",
+        "${workspaceFolder}/DSP_LIB",
+        "${workspaceFolder}/EXP_MODULES/include",
+        "${workspaceFolder}/FLIGHT/include",
+        "${workspaceFolder}/FreeRTOS/include",
+        "${workspaceFolder}/FWLIB/include",
+        "${workspaceFolder}/HARDWARE/include",
+        "${workspaceFolder}/SYSTEM/include",
+        "${workspaceFolder}/USB/USB_APP/include",
+        "${workspaceFolder}/USB/STM32_USB_OTG_Driver/include",
+        "${workspaceFolder}/USB/STM32_USB_Device_Library/Class/cdc/inc",
+        "${workspaceFolder}/VL53L1X/include",
+        "${workspaceFolder}/VL53L1X/vl53l1_platform",
+        "${workspaceFolder}/USER",
+        "${workspaceFolder}/CORE",
+        "${workspaceFolder}/USB/STM32_USB_Device_Library/Core/include",
+        "D:/keil/core/ARM/ARMCLANG/include"
+      ],
+      "defines": [
+        "STM32F411xE",
+        "ARM_MATH_CM4",
+        "USE_STDPERIPH_DRIVER",
+        "USE_USB_OTG_FS"
+      ],
+      "browse": {
+        "path": [
+          "${workspaceFolder}/COMMON/include/*",
+          "${workspaceFolder}/COMMUNICATE/include/*",
+          "${workspaceFolder}/CONFIG/include/*",
+          "${workspaceFolder}/DSP_LIB/*",
+          "${workspaceFolder}/EXP_MODULES/include/*",
+          "${workspaceFolder}/FLIGHT/include/*",
+          "${workspaceFolder}/FreeRTOS/include/*",
+          "${workspaceFolder}/FWLIB/include/*",
+          "${workspaceFolder}/HARDWARE/include/*",
+          "${workspaceFolder}/SYSTEM/include/*",
+          "${workspaceFolder}/USB/USB_APP/include/*",
+          "${workspaceFolder}/USB/STM32_USB_OTG_Driver/include/*",
+          "${workspaceFolder}/USB/STM32_USB_Device_Library/Class/cdc/inc/*",
+          "${workspaceFolder}/VL53L1X/include/*",
+          "${workspaceFolder}/VL53L1X/vl53l1_platform/*",
+          "${workspaceFolder}/USER/*",
+          "${workspaceFolder}/CORE/*",
+          "${workspaceFolder}/USB/STM32_USB_Device_Library/Core/include/*",
+          "${workspaceFolder}/COMMON/src/*",
+          "${workspaceFolder}/COMMUNICATE/src/*",
+          "${workspaceFolder}/CONFIG/src/*",
+          "${workspaceFolder}/EXP_MODULES/src/*",
+          "${workspaceFolder}/FLIGHT/src/*",
+          "${workspaceFolder}/FWLIB/src/*",
+          "${workspaceFolder}/FreeRTOS/src/*",
+          "${workspaceFolder}/HARDWARE/src/*",
+          "${workspaceFolder}/SYSTEM/src/*",
+          "${workspaceFolder}/USB/STM32_USB_Device_Library/Core/src/*",
+          "${workspaceFolder}/USB/STM32_USB_OTG_Driver/src/*",
+          "${workspaceFolder}/USB/USB_APP/src/*",
+          "${workspaceFolder}/VL53L1X/src/*"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      }
+    }
+  ],
+  "version": 4
+}
