@@ -2745,6 +2745,9 @@
                     <name>$PROJ_DIR$\HARDWARE\src\nvic.c</name>
                 </file>
                 <file>
+                    <name>$PROJ_DIR$\HARDWARE\src\HardFault_IAR.s</name>
+                </file>
+                <file>
                     <name>$PROJ_DIR$\HARDWARE\src\spi.c</name>
                 </file>
                 <file>
