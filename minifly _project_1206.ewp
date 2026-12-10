@@ -2517,6 +2517,9 @@
             <group>
                 <name>src</name>
                 <file>
+                    <name>$PROJ_DIR$\FreeRTOS\src\heap_4.c</name>
+                </file>
+                <file>
                     <name>$PROJ_DIR$\FreeRTOS\src\list.c</name>
                 </file>
                 <file>
@@ -2658,9 +2661,6 @@
                     <name>$PROJ_DIR$\HARDWARE\include\motors.h</name>
                 </file>
                 <file>
-                    <name>$PROJ_DIR$\HARDWARE\include\mpu.h</name>
-                </file>
-                <file>
                     <name>$PROJ_DIR$\HARDWARE\include\mpu6500.h</name>
                 </file>
                 <file>
@@ -2715,6 +2715,9 @@
                     <name>$PROJ_DIR$\HARDWARE\src\exti.c</name>
                 </file>
                 <file>
+                    <name>$PROJ_DIR$\HARDWARE\src\HardFault_IAR.s</name>
+                </file>
+                <file>
                     <name>$PROJ_DIR$\HARDWARE\src\i2c_drv.c</name>
                 </file>
                 <file>
@@ -2733,9 +2736,6 @@
                     <name>$PROJ_DIR$\HARDWARE\src\motors.c</name>
                 </file>
                 <file>
-                    <name>$PROJ_DIR$\HARDWARE\src\mpu.c</name>
-                </file>
-                <file>
                     <name>$PROJ_DIR$\HARDWARE\src\mpu6500.c</name>
                 </file>
                 <file>
@@ -2743,9 +2743,6 @@
                 </file>
                 <file>
                     <name>$PROJ_DIR$\HARDWARE\src\nvic.c</name>
-                </file>
-                <file>
-                    <name>$PROJ_DIR$\HARDWARE\src\HardFault_IAR.s</name>
                 </file>
                 <file>
                     <name>$PROJ_DIR$\HARDWARE\src\spi.c</name>
@@ -2830,6 +2827,9 @@
                 <name>src</name>
                 <file>
                     <name>$PROJ_DIR$\USB\USB_APP\src\usb_bsp.c</name>
+                </file>
+                <file>
+                    <name>$PROJ_DIR$\USB\STM32_USB_Device_Library\Class\cdc\src\usbd_cdc_core.c</name>
                 </file>
                 <file>
                     <name>$PROJ_DIR$\USB\USB_APP\src\usbd_cdc_vcp.c</name>

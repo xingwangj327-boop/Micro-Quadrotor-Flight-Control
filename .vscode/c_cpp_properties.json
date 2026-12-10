@@ -1,15 +1,8 @@
 {
   "configurations": [
     {
-      "name": "MiniFly STM32F411",
-      "compilerPath": "D:/keil/core/ARM/ARMCLANG/bin/armclang.exe",
-      "compilerArgs": [
-        "--target=arm-arm-none-eabi",
-        "-mcpu=cortex-m4",
-        "-mthumb",
-        "-mfpu=fpv4-sp-d16",
-        "-mfloat-abi=hard"
-      ],
+      "name": "IAR Debug",
+      "compilerPath": "",
       "intelliSenseMode": "windows-clang-arm",
       "cStandard": "c17",
       "cppStandard": "c++17",
@@ -32,13 +25,16 @@
         "${workspaceFolder}/USER",
         "${workspaceFolder}/CORE",
         "${workspaceFolder}/USB/STM32_USB_Device_Library/Core/include",
-        "D:/keil/core/ARM/ARMCLANG/include"
+        "D:/IAR/arm/inc/c/aarch32",
+        "D:/IAR/arm/inc",
+        "D:/IAR/arm/inc/c"
       ],
       "defines": [
         "STM32F411xE",
         "ARM_MATH_CM4",
         "USE_STDPERIPH_DRIVER",
-        "USE_USB_OTG_FS"
+        "USE_USB_OTG_FS",
+        "__ICCARM__=1"
       ],
       "browse": {
         "path": [
@@ -75,7 +71,10 @@
           "${workspaceFolder}/VL53L1X/src/*"
         ],
         "limitSymbolsToIncludedHeaders": true
-      }
+      },
+      "forcedInclude": [
+        "${workspaceFolder}/.vscode/iar-intellisense.h"
+      ]
     }
   ],
   "version": 4

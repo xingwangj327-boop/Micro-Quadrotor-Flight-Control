@@ -34,7 +34,28 @@
 
 //////////////////////////////////////////////////////////////////
 //加入以下代码,支持printf函数,而不需要选择use MicroLIB	  
-#if 1
+#if defined(__ICCARM__)
+#include <LowLevelIOInterface.h>
+#include "console.h"
+
+size_t __write(int handle, const unsigned char *buffer, size_t size)
+{
+    if (buffer == NULL)
+    {
+        return 0;
+    }
+    if (handle != _LLIO_STDOUT && handle != _LLIO_STDERR)
+    {
+        return _LLIO_ERROR;
+    }
+    for (size_t index = 0; index < size; ++index)
+    {
+        (void)consolePutchar(buffer[index]);
+    }
+    return size;
+}
+
+#elif defined(__CC_ARM)
 #pragma import(__use_no_semihosting)             
 //标准库需要的支持函数                 
 struct __FILE 

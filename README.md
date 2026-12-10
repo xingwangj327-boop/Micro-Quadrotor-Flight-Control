@@ -15,3 +15,5 @@
   - 01：回退部分组件相对路径，改用include path
   - 02：手动配置include path，修复vs code环境问题
   - 回退操作和修复vs code环境问题由codex完成，这两个部分不是本次学习重点
+- 20261210：修复IAR编译错误问题，修复VS  Code阅读时，无法正确识别IAR宏问题
+  - 修复vs code阅读问题，由codex解决，修复keil迁移到IAR汇编问题，由Gemini解决
