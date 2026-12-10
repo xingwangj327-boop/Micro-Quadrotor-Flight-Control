@@ -2499,6 +2499,9 @@
                     <name>$PROJ_DIR$\FreeRTOS\include\list.h</name>
                 </file>
                 <file>
+                    <name>$PROJ_DIR$\FreeRTOS\include\portasm.s</name>
+                </file>
+                <file>
                     <name>$PROJ_DIR$\FreeRTOS\include\portmacro.h</name>
                 </file>
                 <file>
