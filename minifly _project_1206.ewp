@@ -652,7 +652,7 @@
                 </option>
                 <option>
                     <name>AUserIncludes</name>
-                    <state></state>
+                    <state>$PROJ_DIR$\CONFIG\include</state>
                 </option>
                 <option>
                     <name>AExtraOptionsCheckV2</name>
