@@ -1,0 +1,2848 @@
+###############################################################################
+#
+# IAR ELF Linker V9.60.3.422/W64 for ARM                  10/Dec/2026  20:50:53
+# Copyright 2007-2024 IAR Systems AB.
+#
+#    Output file  =
+#        D:\IAR Project\minifly_20261206\Debug\Exe\minifly _project_1206.out
+#    Map file     =
+#        D:\IAR Project\minifly_20261206\Debug\List\minifly _project_1206.map
+#    Command line =
+#        -f "D:\IAR Project\minifly_20261206\Debug\Exe\minifly
+#        _project_1206.out.rsp" ("D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\ak8963.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_4497976246389066422.dir\anomal_detec.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\DSP_LIB_13172550454202587608.dir\arm_common_tables.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\DSP_LIB_13172550454202587608.dir\arm_const_structs.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\DSP_LIB_13172550454202587608.dir\arm_cos_f32.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\DSP_LIB_13172550454202587608.dir\arm_mat_mult_f32.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\DSP_LIB_13172550454202587608.dir\arm_mat_trans_f32.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\DSP_LIB_13172550454202587608.dir\arm_mean_f32.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\DSP_LIB_13172550454202587608.dir\arm_sin_f32.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_9674526098155236540.dir\atkp.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_4497976246389066422.dir\attitude_pid.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\bmp280.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_9674526098155236540.dir\comm.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_9674526098155236540.dir\commander.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8310632598184224578.dir\config_param.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_9674526098155236540.dir\console.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_14447216224200568023.dir\debug_assert.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_15206005325947821075.dir\delay.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\exti.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_14447216224200568023.dir\filter.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_14447216224200568023.dir\filter2.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_4497976246389066422.dir\flip.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_14447216224200568023.dir\freeRTOSdebug.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\HardFault_IAR.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_10488290142935679675.dir\heap_4.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\i2c_drv.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\i2cdev.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\iic1.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\led.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_6579845283198695957.dir\ledring12.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_9674526098155236540.dir\ledseq.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_10488290142935679675.dir\list.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\USER_1466375079010882808.dir\main.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_14447216224200568023.dir\maths.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir\misc.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\module_detect.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_6579845283198695957.dir\module_mgt.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\motors.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\mpu6500.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\myiic.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\nvic.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_6579845283198695957.dir\optical_flow.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_4497976246389066422.dir\pid.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_9674526098155236540.dir\pm.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_10488290142935679675.dir\port.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\include_17040376141442104285.dir\portasm.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_4497976246389066422.dir\position_pid.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_4497976246389066422.dir\power_control.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_10488290142935679675.dir\queue.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_9674526098155236540.dir\radiolink.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_9674526098155236540.dir\remoter_ctrl.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_4497976246389066422.dir\sensfusion6.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_4497976246389066422.dir\sensors.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\spi.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\spl06.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_4497976246389066422.dir\stabilizer.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\CORE_2984514808138980210.dir\startup_stm32f411xe.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_4497976246389066422.dir\state_control.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_4497976246389066422.dir\state_estimator.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir\stm32f4xx_adc.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir\stm32f4xx_dbgmcu.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir\stm32f4xx_dma.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir\stm32f4xx_exti.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir\stm32f4xx_flash.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir\stm32f4xx_gpio.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir\stm32f4xx_i2c.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir\stm32f4xx_iwdg.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir\stm32f4xx_rcc.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir\stm32f4xx_spi.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir\stm32f4xx_syscfg.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir\stm32f4xx_tim.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir\stm32f4xx_usart.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\stmflash.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_15206005325947821075.dir\sys.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\system.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\USER_1466375079010882808.dir\system_stm32f4xx.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_10488290142935679675.dir\tasks.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_10488290142935679675.dir\timers.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\uart1.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\uart_syslink.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_15206005325947821075.dir\usart.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_13648996069775160655.dir\usb_bsp.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18426080868570372743.dir\usb_core.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18426080868570372743.dir\usb_dcd.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18426080868570372743.dir\usb_dcd_int.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_13648996069775160655.dir\usbd_cdc_core.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_13648996069775160655.dir\usbd_cdc_vcp.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_14991233416761895549.dir\usbd_core.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_13648996069775160655.dir\usbd_desc.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_14991233416761895549.dir\usbd_ioreq.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_14991233416761895549.dir\usbd_req.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_13648996069775160655.dir\usbd_usr.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_9674526098155236540.dir\usblink.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\vl53l0x.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18141108340504999944.dir\vl53l1_api.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18141108340504999944.dir\vl53l1_api_calibration.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18141108340504999944.dir\vl53l1_api_core.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18141108340504999944.dir\vl53l1_api_debug.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18141108340504999944.dir\vl53l1_api_preset_modes.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18141108340504999944.dir\vl53l1_api_strings.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18141108340504999944.dir\vl53l1_core.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18141108340504999944.dir\vl53l1_core_support.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18141108340504999944.dir\vl53l1_error_strings.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18141108340504999944.dir\vl53l1_register_funcs.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18141108340504999944.dir\vl53l1_silicon_core.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_18141108340504999944.dir\vl53l1_wait.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\vl53l1x.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_6579845283198695957.dir\vl53lxx.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\vl53lxx_i2c.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\watchdog.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_6579845283198695957.dir\wifi_ctrl.o"
+#        "D:\IAR
+#        Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir\ws2812.o"
+#        --no_out_extension -o "D:\IAR
+#        Project\minifly_20261206\Debug\Exe\minifly _project_1206.out" --map
+#        "D:\IAR Project\minifly_20261206\Debug\List\minifly _project_1206.map"
+#        --config D:\IAR\arm/config/linker/ST/stm32f411xE.icf --semihosting
+#        --entry __iar_program_start --vfe --text_out locale --cpu=Cortex-M4
+#        --fpu=VFPv4_sp) --dependencies=n "D:\IAR
+#        Project\minifly_20261206\Debug\Exe\minifly _project_1206.out.iar_deps"
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because --advanced_heap
+was not specified and the application did not appear to
+be primarily optimized for speed.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x800'0000 { ro section .intvec };
+"P1":  place in [from 0x800'0000 to 0x807'ffff] { ro };
+define block CSTACK with size = 8K, alignment = 8 { };
+define block HEAP with size = 8K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2001'ffff] {
+          rw, block CSTACK, block HEAP };
+initialize by copy { rw };
+
+  Section            Kind         Address  Alignment      Size  Object
+  -------            ----         -------  ---------      ----  ------
+"A0":                                                    0x198
+  .intvec            ro code   0x800'0000          4     0x198  startup_stm32f411xe.o [1]
+                             - 0x800'0198                0x198
+
+"P1":                                                 0x1'7567
+  .text              ro code   0x800'0198          4    0x1504  atkp.o [17]
+  .text              ro code   0x800'169c          4     0x29c  radiolink.o [17]
+  .text              ro code   0x800'1938          4      0x50  usbd_usr.o [6]
+  .text              ro code   0x800'1988          4     0x218  usblink.o [17]
+  .text              ro code   0x800'1ba0          4     0x2ac  stabilizer.o [13]
+  .text              ro code   0x800'1e4c          4     0xc2c  sensors.o [13]
+  .text              ro code   0x800'2a78          4     0x664  state_estimator.o [13]
+  .text              ro code   0x800'30dc          4     0x1f0  pm.o [17]
+  .text              ro code   0x800'32cc          4     0x1e0  power_control.o [13]
+  .text              ro code   0x800'34ac          4     0x1ac  config_param.o [16]
+  .text              ro code   0x800'3658          4     0x2cc  attitude_pid.o [13]
+  .text              ro code   0x800'3924          4     0x374  position_pid.o [13]
+  .text              ro code   0x800'3c98          4      0xa6  ABImemcpy.o [20]
+  .text              ro code   0x800'3d3e          2      0x7e  lz77_init_single.o [20]
+  .text              ro code   0x800'3dbc          4     0x180  remoter_ctrl.o [17]
+  .text              ro code   0x800'3f3c          4      0x22  S32ToDbl.o [19]
+  .rodata            const     0x800'3f5e                  0x1  debug_assert.o [7]
+  .text              ro code   0x800'3f60          4     0x1aa  DblMul.o [19]
+  .text              ro code   0x800'410c          4      0x68  DblToFlt.o [19]
+  .text              ro code   0x800'4174          4     0xae4  tasks.o [5]
+  .text              ro code   0x800'4c58          4     0x754  queue.o [5]
+  .text              ro code   0x800'53ac          4      0x9c  debug_assert.o [7]
+  .text              ro code   0x800'5448          4     0x498  uart_syslink.o [15]
+  .text              ro code   0x800'58e0          4     0x2fc  ledseq.o [17]
+  .text              ro code   0x800'5bdc          4     0x706  usb_dcd_int.o [11]
+  .text              ro code   0x800'62e4          4     0x178  usbd_cdc_vcp.o [6]
+  .text              ro code   0x800'645c          4     0x218  state_control.o [13]
+  .text              ro code   0x800'6674          4     0x100  module_mgt.o [14]
+  .text              ro code   0x800'6774          4     0x2c8  nvic.o [15]
+  .text              ro code   0x800'6a3c          4     0x6d0  sensfusion6.o [13]
+  .text              ro code   0x800'710c          4     0x834  commander.o [17]
+  .text              ro code   0x800'7940          4     0x758  optical_flow.o [14]
+  .text              ro code   0x800'8098          4     0x4fc  flip.o [13]
+  .text              ro code   0x800'8594          4     0x18c  anomal_detec.o [13]
+  .text              ro code   0x800'8720          4     0x130  stm32f4xx_gpio.o [12]
+  .text              ro code   0x800'8850          4      0x54  stm32f4xx_syscfg.o [12]
+  .text              ro code   0x800'88a4          4      0xac  stm32f4xx_exti.o [12]
+  .text              ro code   0x800'8950          2     0x19e  i2cdev.o [15]
+  .text              ro code   0x800'8af0          4     0x39c  mpu6500.o [15]
+  .text              ro code   0x800'8e8c          4      0x28  printf.o [18]
+  .text              ro code   0x800'8eb4          4     0x118  filter.o [7]
+  .text              ro code   0x800'8fcc          4     0x2b8  bmp280.o [15]
+  .text              ro code   0x800'9284          4     0x398  spl06.o [15]
+  .text              ro code   0x800'961c          4      0x66  ABImemset.o [20]
+  .text              ro code   0x800'9684          4     0x274  I64DivMod.o [20]
+  .text              ro code   0x800'98f8          4      0x5a  S64ToFlt.o [19]
+  .text              ro code   0x800'9954          4      0x1e  sqrtf.o [19]
+  .text              ro code   0x800'9974          4     0x384  vl53lxx.o [14]
+  .text              ro code   0x800'9cf8          4      0x6c  maths.o [7]
+  .text              ro code   0x800'9d64          4     0x294  motors.o [15]
+  .text              ro code   0x800'9ff8          4     0x158  stmflash.o [15]
+  .text              ro code   0x800'a150          4      0x48  FltToDbl.o [19]
+  .text              ro code   0x800'a198          4      0x68  watchdog.o [15]
+  .text              ro code   0x800'a200          4     0x146  pid.o [13]
+  .text              ro code   0x800'a348          4      0x34  DblCmpLe.o [19]
+  .text              ro code   0x800'a37c          4      0x34  DblCmpGe.o [19]
+  .text              ro code   0x800'a3b0          4     0xc90  ledring12.o [14]
+  .text              ro code   0x800'b040          4     0x210  heap_4.o [5]
+  .text              ro code   0x800'b250          2      0x98  list.o [5]
+  .text              ro code   0x800'b2e8          4      0xd4  port.o [5]
+  .text              ro code   0x800'b3bc          4     0x3ca  timers.o [5]
+  .text              ro code   0x800'b788          4     0x18c  main.o [3]
+  .text              ro code   0x800'b914          4     0x17c  led.o [15]
+  .text              ro code   0x800'ba90          4     0x1e8  stm32f4xx_rcc.o [12]
+  .text              ro code   0x800'bc78          4      0xb4  misc.o [12]
+  .text              ro code   0x800'bd2c          4     0x1ce  stm32f4xx_usart.o [12]
+  .text              ro code   0x800'befc          4     0x378  stm32f4xx_dma.o [12]
+  .text              ro code   0x800'c274          4     0xa24  usb_core.o [11]
+  .text              ro code   0x800'cc98          4     0x2ee  usbd_core.o [8]
+  .text              ro code   0x800'cf88          4     0x2ec  wifi_ctrl.o [14]
+  .text              ro code   0x800'd274          4     0x210  module_detect.o [15]
+  .text              ro code   0x800'd484          4     0x3bc  ws2812.o [15]
+  .text              ro code   0x800'd840          4     0x364  spi.o [15]
+  .text              ro code   0x800'dba4          4      0x5c  asinf.o [19]
+  .text              ro code   0x800'dc00          4      0x6a  atan2f.o [19]
+  .text              ro code   0x800'dc6c          4     0x1d4  cos_sin32.o [19]
+  .text              ro code   0x800'de40          4      0xdc  delay.o [9]
+  .text              ro code   0x800'df1c          4     0x1a4  tan32.o [19]
+  .text              ro code   0x800'e0c0          4     0x760  i2c_drv.o [15]
+  .text              ro code   0x800'e820          4     0xd1a  xprintflarge_nomb.o [18]
+  .text              ro code   0x800'f53c          4     0x32c  pow32.o [19]
+  .text              ro code   0x800'f868          4     0x25e  DblAddSub.o [19]
+  .text              ro code   0x800'fac8          4       0x2  I64DivZer.o [20]
+  .text              ro code   0x800'facc          4     0x482  vl53lxx_i2c.o [15]
+  .text              ro code   0x800'ff50          4     0xf22  vl53l0x.o [15]
+  .text              ro code   0x801'0e74          4     0x1bc  vl53l1x.o [15]
+  .text              ro code   0x801'1030          4     0xb60  vl53l1_api.o [10]
+  .text              ro code   0x801'1b90          4     0x436  stm32f4xx_tim.o [12]
+  .text              ro code   0x801'1fc8          4     0x18c  stm32f4xx_flash.o [12]
+  .text              ro code   0x801'2154          4      0x38  stm32f4xx_iwdg.o [12]
+  .text              ro code   0x801'218c          4      0x1c  U32ToDbl.o [19]
+  .text              ro code   0x801'21a8          4      0x36  DblToS32.o [19]
+  .text              ro code   0x801'21e0          4      0x2c  freeRTOSdebug.o [7]
+  .text              ro code   0x801'220c          4      0x1c  port.o [5]
+  CODE               ro code   0x801'2228          4      0xa8  portasm.o [4]
+  .text              ro code   0x801'22d0          4      0xe0  system.o [15]
+  .text              ro code   0x801'23b0          4      0xae  usb_bsp.o [6]
+  .text              ro code   0x801'245e          2     0x26c  usb_dcd.o [11]
+  .text              ro code   0x801'26cc          4     0x65a  usbd_req.o [8]
+  .text              ro code   0x801'2d26          2      0xcc  usbd_ioreq.o [8]
+  .text              ro code   0x801'2df4          4     0x120  uart1.o [15]
+  .text              ro code   0x801'2f14          4     0x19c  stm32f4xx_adc.o [12]
+  .text              ro code   0x801'30b0          4     0x130  stm32f4xx_spi.o [12]
+  .text              ro code   0x801'31e0          4      0xa4  xatanf.o [19]
+  .text              ro code   0x801'3284          4     0x20c  stm32f4xx_i2c.o [12]
+  .text              ro code   0x801'3490          4      0x16  strchr.o [20]
+  .text              ro code   0x801'34a8          4      0x40  xfail_s.o [18]
+  .text              ro code   0x801'34e8          4      0x36  strlen.o [20]
+  .text              ro code   0x801'3520          4      0x58  memchr.o [20]
+  .text              ro code   0x801'3578          4      0x70  frexp.o [19]
+  .text              ro code   0x801'35e8          4     0x246  DblDiv.o [19]
+  .text              ro code   0x801'3830          4      0x22  DblToU32.o [19]
+  .text              ro code   0x801'3854          4      0x48  frexpf.o [19]
+  .text              ro code   0x801'389c          4     0x1ac  iar_Exp32.o [19]
+  .text              ro code   0x801'3a48          4      0x70  strncpy.o [20]
+  .text              ro code   0x801'3ab8          4     0xef6  vl53l1_api_core.o [10]
+  .text              ro code   0x801'49ae          2      0x92  vl53l1_wait.o [10]
+  .text              ro code   0x801'4a40          4     0x1da  exti.o [15]
+  .text              ro code   0x801'4c1c          4      0x34  comm.o [17]
+  .text              ro code   0x801'4c50          4     0x134  console.o [17]
+  .text              ro code   0x801'4d84          2       0x6  abort.o [18]
+  .text              ro code   0x801'4d8c          4      0xc4  ldexpf.o [19]
+  .text              ro code   0x801'4e50          4     0x704  vl53l1_core.o [10]
+  .text              ro code   0x801'5554          2     0x5c0  vl53l1_api_preset_modes.o [10]
+  .text              ro code   0x801'5b14          2     0xa4a  vl53l1_register_funcs.o [10]
+  .text              ro code   0x801'655e          2      0x48  vl53l1_core_support.o [10]
+  .text              ro code   0x801'65a6          2       0x2  exti.o [15]
+  .text              ro code   0x801'65a8          2       0x2  exti.o [15]
+  .text              ro code   0x801'65aa          2       0x2  exti.o [15]
+  .text              ro code   0x801'65ac          2       0x2  exti.o [15]
+  .text              ro code   0x801'65ae          2       0x2  exti.o [15]
+  .text              ro code   0x801'65b0          2       0x2  exti.o [15]
+  .text              ro code   0x801'65b2          2       0x2  exti.o [15]
+  .text              ro code   0x801'65b4          2       0x2  exti.o [15]
+  .text              ro code   0x801'65b6          2       0x2  exti.o [15]
+  .text              ro code   0x801'65b8          2       0x2  exti.o [15]
+  .text              ro code   0x801'65ba          2       0x2  exti.o [15]
+  .text              ro code   0x801'65bc          2       0x2  exti.o [15]
+  .text              ro code   0x801'65be          2       0x2  exti.o [15]
+  .text              ro code   0x801'65c0          2       0x2  exti.o [15]
+  .text              ro code   0x801'65c4          4      0x14  exit.o [21]
+  .text              ro code   0x801'65d8          4     0x2dc  usbd_cdc_core.o [6]
+  .text              ro code   0x801'68b4          4     0x13a  usbd_desc.o [6]
+  .text              ro code   0x801'69f0          4     0x120  system_stm32f4xx.o [3]
+  .rodata            const     0x801'6b10          4      0x50  i2c_drv.o [15]
+  .rodata            const     0x801'6b60          4      0x50  i2c_drv.o [15]
+  .rodata            const     0x801'6bb0          4      0x3c  radiolink.o [17]
+  .rodata            const     0x801'6bec          4      0x3c  uart_syslink.o [15]
+  .rodata            const     0x801'6c28          4      0x3c  usblink.o [17]
+  .rodata            const     0x801'6c64          4      0x3c  wifi_ctrl.o [14]
+  .rodata            const     0x801'6ca0          4      0x38  atkp.o [17]
+  .rodata            const     0x801'6cd8          4      0x38  watchdog.o [15]
+  .text              ro code   0x801'6d10          2      0x38  zero_init3.o [20]
+  .rodata            const     0x801'6d48          4      0x34  nvic.o [15]
+  .text              ro code   0x801'6d7c          4      0x30  usart.o [9]
+  .rodata            const     0x801'6dac          4      0x28  radiolink.o [17]
+  .text              ro code   0x801'6dd4          4      0x28  data_init.o [20]
+  .rodata            const     0x801'6dfc          4      0x24  atkp.o [17]
+  .rodata            const     0x801'6e20          4      0x24  ledring12.o [14]
+  .rodata            const     0x801'6e44          4      0x24  ledring12.o [14]
+  .rodata            const     0x801'6e68          4      0x24  ledring12.o [14]
+  .rodata            const     0x801'6e8c          4      0x24  radiolink.o [17]
+  .rodata            const     0x801'6eb0          4      0x24  usbd_desc.o [6]
+  .rodata            const     0x801'6ed4          4      0x24  usbd_desc.o [6]
+  .rodata            const     0x801'6ef8          4      0x24  usblink.o [17]
+  .text              ro code   0x801'6f1c          4      0x22  fpinit_M.o [19]
+  .iar.init_table    const     0x801'6f40          4      0x20  - Linker created -
+  .rodata            const     0x801'6f60          4      0x20  debug_assert.o [7]
+  .rodata            const     0x801'6f80          4      0x20  sensors.o [13]
+  .rodata            const     0x801'6fa0          4      0x20  sensors.o [13]
+  .rodata            const     0x801'6fc0          4      0x20  spl06.o [15]
+  .text              ro code   0x801'6fe0          2      0x20  putchar.o [18]
+  .text              ro code   0x801'7000          4      0x1e  cmain.o [20]
+  .text              ro code   0x801'701e          2       0x4  low_level_init.o [18]
+  .text              ro code   0x801'7022          2       0x4  exit.o [18]
+  .text              ro code   0x801'7028          4       0xa  cexit.o [20]
+  .rodata            const     0x801'7034          4      0x1c  config_param.o [16]
+  .rodata            const     0x801'7050          4      0x1c  system.o [15]
+  .rodata            const     0x801'706c          4      0x1c  vl53l0x.o [15]
+  .text              ro code   0x801'7088          4      0x1c  cstartup_M.o [20]
+  .rodata            const     0x801'70a4          4      0x18  config_param.o [16]
+  .rodata            const     0x801'70bc          4      0x18  debug_assert.o [7]
+  .rodata            const     0x801'70d4          4      0x18  debug_assert.o [7]
+  .rodata            const     0x801'70ec          4      0x18  ledseq.o [17]
+  .rodata            const     0x801'7104          4      0x18  ledseq.o [17]
+  .rodata            const     0x801'711c          4      0x18  ledseq.o [17]
+  .rodata            const     0x801'7134          4      0x18  ledseq.o [17]
+  .rodata            const     0x801'714c          4      0x18  main.o [3]
+  .rodata            const     0x801'7164          4      0x18  nvic.o [15]
+  .rodata            const     0x801'717c          4      0x18  vl53l0x.o [15]
+  .text              ro code   0x801'7194          2      0x16  xprout.o [18]
+  .rodata            const     0x801'71ac          4      0x14  bmp280.o [15]
+  .rodata            const     0x801'71c0          4      0x14  freeRTOSdebug.o [7]
+  .rodata            const     0x801'71d4          4      0x14  spl06.o [15]
+  .rodata            const     0x801'71e8          4      0x14  uart_syslink.o [15]
+  .rodata            const     0x801'71fc          4      0x14  usbd_desc.o [6]
+  .text              ro code   0x801'7210          4      0x12  HardFault_IAR.o [15]
+  .rodata            const     0x801'7224          4      0x10  ledseq.o [17]
+  .rodata            const     0x801'7234          4      0x10  ledseq.o [17]
+  .rodata            const     0x801'7244          4      0x10  module_mgt.o [14]
+  .rodata            const     0x801'7254          4      0x10  motors.o [15]
+  .rodata            const     0x801'7264          4      0x10  optical_flow.o [14]
+  .rodata            const     0x801'7274          4      0x10  usbd_desc.o [6]
+  .text              ro code   0x801'7284          4      0x10  startup_stm32f411xe.o [1]
+  .rodata            const     0x801'7294          4       0xc  ledring12.o [14]
+  .rodata            const     0x801'72a0          4       0xc  ledseq.o [17]
+  .rodata            const     0x801'72ac          4       0xc  main.o [3]
+  .rodata            const     0x801'72b8          4       0xc  main.o [3]
+  .rodata            const     0x801'72c4          4       0xc  main.o [3]
+  .rodata            const     0x801'72d0          4       0xc  main.o [3]
+  .rodata            const     0x801'72dc          4       0xc  main.o [3]
+  .rodata            const     0x801'72e8          4       0xc  main.o [3]
+  .rodata            const     0x801'72f4          4       0xc  main.o [3]
+  .rodata            const     0x801'7300          4       0xc  main.o [3]
+  .rodata            const     0x801'730c          4       0xc  nvic.o [15]
+  .rodata            const     0x801'7318          4       0xc  nvic.o [15]
+  .rodata            const     0x801'7324          4       0xc  nvic.o [15]
+  .rodata            const     0x801'7330          4       0xc  nvic.o [15]
+  .rodata            const     0x801'733c          4       0xc  nvic.o [15]
+  .rodata            const     0x801'7348          4       0xc  nvic.o [15]
+  .rodata            const     0x801'7354          4       0xc  nvic.o [15]
+  .rodata            const     0x801'7360          4       0xc  nvic.o [15]
+  .rodata            const     0x801'736c          4       0xc  nvic.o [15]
+  .rodata            const     0x801'7378          4       0xc  nvic.o [15]
+  .rodata            const     0x801'7384          4       0xc  nvic.o [15]
+  .rodata            const     0x801'7390          4       0xc  nvic.o [15]
+  .rodata            const     0x801'739c          4       0xc  nvic.o [15]
+  .rodata            const     0x801'73a8          4       0xc  state_estimator.o [13]
+  .rodata            const     0x801'73b4          4       0xc  usbd_desc.o [6]
+  .rodata            const     0x801'73c0          4       0xc  wifi_ctrl.o [14]
+  .rodata            const     0x801'73cc          4       0x8  atkp.o [17]
+  .rodata            const     0x801'73d4          4       0x8  console.o [17]
+  .rodata            const     0x801'73dc          4       0x8  main.o [3]
+  .rodata            const     0x801'73e4          4       0x8  main.o [3]
+  .rodata            const     0x801'73ec          4       0x8  main.o [3]
+  .rodata            const     0x801'73f4          4       0x8  radiolink.o [17]
+  .rodata            const     0x801'73fc          4       0x8  tasks.o [5]
+  .rodata            const     0x801'7404          4       0x8  timers.o [5]
+  .rodata            const     0x801'740c          4       0x8  timers.o [5]
+  .rodata            const     0x801'7414          4       0x8  usblink.o [17]
+  .rodata            const     0x801'741c          4       0x8  vl53lxx.o [14]
+  .rodata            const     0x801'7424          4       0x8  vl53lxx.o [14]
+  .rodata            const     0x801'742c          4       0x4  heap_4.o [5]
+  .rodata            const     0x801'7430          4       0x4  ledring12.o [14]
+  .rodata            const     0x801'7434          4       0x4  ledring12.o [14]
+  .rodata            const     0x801'7438          4       0x4  vl53l1_api.o [10]
+  .rodata            const     0x801'743c          4       0x4  vl53l1_api.o [10]
+  .rodata            const     0x801'7440          4       0x4  vl53l1_api.o [10]
+  .text              ro code   0x801'7444          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7448          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'744c          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7450          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7454          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7458          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'745c          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7460          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7464          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7468          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'746c          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7470          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7474          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7478          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'747c          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7480          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7484          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7488          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'748c          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7490          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7494          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'7498          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'749c          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74a0          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74a4          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74a8          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74ac          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74b0          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74b4          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74b8          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74bc          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74c0          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74c4          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74c8          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74cc          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74d0          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74d4          2       0x4  startup_stm32f411xe.o [1]
+  .text              ro code   0x801'74d8          2       0x4  startup_stm32f411xe.o [1]
+  .rodata            const     0x801'74dc                  0x0  zero_init3.o [20]
+  .rodata            const     0x801'74dc                  0x0  lz77_init_single.o [20]
+  Initializer bytes  const     0x801'74dc                0x223  <for P2-1>
+                             - 0x801'76ff             0x1'7567
+
+"P2", part 1 of 3:                                       0x406
+  P2-1                        0x2000'0000                0x406  <Init block>
+    .data            inited   0x2000'0000          4       0x4  commander.o [17]
+    .data            inited   0x2000'0004          4       0x4  commander.o [17]
+    .data            inited   0x2000'0008          4       0x4  commander.o [17]
+    .data            inited   0x2000'000c          4      0xa0  config_param.o [16]
+    .data            inited   0x2000'00ac          4       0x4  flip.o [13]
+    .data            inited   0x2000'00b0          4      0x64  i2c_drv.o [15]
+    .data            inited   0x2000'0114          4      0x64  i2c_drv.o [15]
+    .data            inited   0x2000'0178          4      0x3c  led.o [15]
+    .data            inited   0x2000'01b4          4       0x4  ledring12.o [14]
+    .data            inited   0x2000'01b8          4      0x1c  ledring12.o [14]
+    .data            inited   0x2000'01d4          4       0x4  ledring12.o [14]
+    .data            inited   0x2000'01d8          4      0x2c  ledring12.o [14]
+    .data            inited   0x2000'0204          4      0x18  ledseq.o [17]
+    .data            inited   0x2000'021c          4       0x4  pm.o [17]
+    .data            inited   0x2000'0220          4       0x4  port.o [5]
+    .data            inited   0x2000'0224          4       0x4  position_pid.o [13]
+    .data            inited   0x2000'0228          4       0x4  sensfusion6.o [13]
+    .data            inited   0x2000'022c          4       0x4  sensfusion6.o [13]
+    .data            inited   0x2000'0230          4       0x4  sensfusion6.o [13]
+    .data            inited   0x2000'0234          4       0xc  sensfusion6.o [13]
+    .data            inited   0x2000'0240          4       0x4  sensfusion6.o [13]
+    .data            inited   0x2000'0244          4       0x4  sensfusion6.o [13]
+    .data            inited   0x2000'0248          4       0x4  sensors.o [13]
+    .data            inited   0x2000'024c          4       0x4  state_estimator.o [13]
+    .data            inited   0x2000'0250          4       0x4  state_estimator.o [13]
+    .data            inited   0x2000'0254          4       0x4  state_estimator.o [13]
+    .data            inited   0x2000'0258          4       0x4  state_estimator.o [13]
+    .data            inited   0x2000'025c          4      0x34  state_estimator.o [13]
+    .data            inited   0x2000'0290          4      0x10  stm32f4xx_rcc.o [12]
+    .data            inited   0x2000'02a0          4       0x4  usbd_cdc_core.o [6]
+    .data            inited   0x2000'02a4          4      0x2c  usbd_cdc_core.o [6]
+    .data            inited   0x2000'02d0          4      0x44  usbd_cdc_core.o [6]
+    .data            inited   0x2000'0314          4       0x8  usbd_cdc_vcp.o [6]
+    .data            inited   0x2000'031c          4      0x14  usbd_cdc_vcp.o [6]
+    .data            inited   0x2000'0330          4      0x2c  usbd_core.o [8]
+    .data            inited   0x2000'035c          4       0x4  usbd_core.o [8]
+    .data            inited   0x2000'0360          4      0x1c  usbd_desc.o [6]
+    .data            inited   0x2000'037c          4      0x14  usbd_desc.o [6]
+    .data            inited   0x2000'0390          4       0x4  usbd_desc.o [6]
+    .data            inited   0x2000'0394          4      0x1c  usbd_desc.o [6]
+    .data            inited   0x2000'03b0          4      0x1c  usbd_usr.o [6]
+    .data            inited   0x2000'03cc          4      0x20  vl53l1_api.o [10]
+    .data            inited   0x2000'03ec          4       0x4  vl53lxx.o [14]
+    .nzds            inited   0x2000'03f0          4       0xc  debug_assert.o [7]
+    .data            inited   0x2000'03fc          2       0x2  atkp.o [17]
+    .data            inited   0x2000'03fe                  0x1  commander.o [17]
+    .data            inited   0x2000'03ff                  0x1  flip.o [13]
+    .data            inited   0x2000'0400                  0x1  ledring12.o [14]
+    .data            inited   0x2000'0401                  0x1  ledring12.o [14]
+    .data            inited   0x2000'0402                  0x1  ledseq.o [17]
+    .data            inited   0x2000'0403                  0x1  remoter_ctrl.o [17]
+    .data            inited   0x2000'0404                  0x1  state_estimator.o [13]
+    .data            inited   0x2000'0405                  0x1  vl53lxx.o [14]
+                            - 0x2000'0406                0x406
+
+"P2", part 2 of 3:                                      0xab94
+  .bss               zero     0x2000'0408          4    0x7800  heap_4.o [5]
+  .bss               zero     0x2000'7c08          4    0x1814  sensors.o [13]
+  .bss               zero     0x2000'941c          4     0x5f4  usbd_cdc_vcp.o [6]
+  .bss               zero     0x2000'9a10          4     0x3a0  vl53l1x.o [15]
+  .bss               zero     0x2000'9db0          4     0x200  usbd_cdc_core.o [6]
+  .bss               zero     0x2000'9fb0          4     0x100  usbd_desc.o [6]
+  .bss               zero     0x2000'a0b0          4      0xc8  tasks.o [5]
+  .bss               zero     0x2000'a178          4      0xa0  config_param.o [16]
+  .bss               zero     0x2000'a218          4      0x78  ledseq.o [17]
+  .bss               zero     0x2000'a290          4      0x58  stabilizer.o [13]
+  .bss               zero     0x2000'a2e8          4      0x54  sensors.o [13]
+  .bss               zero     0x2000'a33c          4      0x54  sensors.o [13]
+  .bss               zero     0x2000'a390          4      0x50  queue.o [5]
+  .bss               zero     0x2000'a3e0          4      0x4c  ledring12.o [14]
+  .bss               zero     0x2000'a42c          4      0x4c  sensors.o [13]
+  .bss               zero     0x2000'a478          4      0x4c  stabilizer.o [13]
+  .bss               zero     0x2000'a4c4          4      0x4c  stabilizer.o [13]
+  .bss               zero     0x2000'a510          4      0x44  optical_flow.o [14]
+  .bss               zero     0x2000'a554          4      0x40  uart_syslink.o [15]
+  .bss               zero     0x2000'a594          4      0x40  usbd_cdc_core.o [6]
+  .bss               zero     0x2000'a5d4          4      0x3c  attitude_pid.o [13]
+  .bss               zero     0x2000'a610          4      0x3c  attitude_pid.o [13]
+  .bss               zero     0x2000'a64c          4      0x3c  attitude_pid.o [13]
+  .bss               zero     0x2000'a688          4      0x3c  attitude_pid.o [13]
+  .bss               zero     0x2000'a6c4          4      0x3c  attitude_pid.o [13]
+  .bss               zero     0x2000'a700          4      0x3c  attitude_pid.o [13]
+  .bss               zero     0x2000'a73c          4      0x3c  position_pid.o [13]
+  .bss               zero     0x2000'a778          4      0x3c  position_pid.o [13]
+  .bss               zero     0x2000'a7b4          4      0x3c  position_pid.o [13]
+  .bss               zero     0x2000'a7f0          4      0x3c  position_pid.o [13]
+  .bss               zero     0x2000'a82c          4      0x3c  position_pid.o [13]
+  .bss               zero     0x2000'a868          4      0x3c  position_pid.o [13]
+  .bss               zero     0x2000'a8a4          4      0x3c  uart_syslink.o [15]
+  .bss               zero     0x2000'a8e0          4      0x34  commander.o [17]
+  .bss               zero     0x2000'a914          4      0x34  commander.o [17]
+  .bss               zero     0x2000'a948          4      0x30  ws2812.o [15]
+  .bss               zero     0x2000'a978          4      0x30  ws2812.o [15]
+  .bss               zero     0x2000'a9a8          4      0x24  ledring12.o [14]
+  .bss               zero     0x2000'a9cc          4      0x24  ledring12.o [14]
+  .bss               zero     0x2000'a9f0          4      0x24  ledring12.o [14]
+  .bss               zero     0x2000'aa14          4      0x24  sensfusion6.o [13]
+  .bss               zero     0x2000'aa38          4      0x20  console.o [17]
+  .bss               zero     0x2000'aa58          4      0x20  radiolink.o [17]
+  .bss               zero     0x2000'aa78          4      0x20  radiolink.o [17]
+  .bss               zero     0x2000'aa98          4      0x20  sensors.o [13]
+  .bss               zero     0x2000'aab8          4      0x20  usblink.o [17]
+  .bss               zero     0x2000'aad8          4      0x1c  bmp280.o [15]
+  .bss               zero     0x2000'aaf4          4      0x1c  vl53lxx.o [14]
+  .bss               zero     0x2000'ab10          4      0x18  commander.o [17]
+  .bss               zero     0x2000'ab28          4      0x18  remoter_ctrl.o [17]
+  .bss               zero     0x2000'ab40          4      0x18  spl06.o [15]
+  .bss               zero     0x2000'ab58          4      0x18  wifi_ctrl.o [14]
+  .bss               zero     0x2000'ab70          4      0x14  ledseq.o [17]
+  .bss               zero     0x2000'ab84          4      0x14  ledseq.o [17]
+  .bss               zero     0x2000'ab98          4      0x14  module_detect.o [15]
+  .bss               zero     0x2000'abac          4      0x14  tasks.o [5]
+  .bss               zero     0x2000'abc0          4      0x14  tasks.o [5]
+  .bss               zero     0x2000'abd4          4      0x14  tasks.o [5]
+  .bss               zero     0x2000'abe8          4      0x14  tasks.o [5]
+  .bss               zero     0x2000'abfc          4      0x14  tasks.o [5]
+  .bss               zero     0x2000'ac10          4      0x14  timers.o [5]
+  .bss               zero     0x2000'ac24          4      0x14  timers.o [5]
+  .bss               zero     0x2000'ac38          4      0x10  motors.o [15]
+  .bss               zero     0x2000'ac48          4      0x10  mpu6500.o [15]
+  .bss               zero     0x2000'ac58          4      0x10  power_control.o [13]
+  .bss               zero     0x2000'ac68          4      0x10  power_control.o [13]
+  .bss               zero     0x2000'ac78          4      0x10  remoter_ctrl.o [17]
+  .bss               zero     0x2000'ac88          4      0x10  stabilizer.o [13]
+  .bss               zero     0x2000'ac98          4      0x10  state_control.o [13]
+  .bss               zero     0x2000'aca8          4      0x10  state_control.o [13]
+  .bss               zero     0x2000'acb8          4       0xc  optical_flow.o [14]
+  .bss               zero     0x2000'acc4          4       0xc  sensfusion6.o [13]
+  .bss               zero     0x2000'acd0          4       0xc  sensors.o [13]
+  .bss               zero     0x2000'acdc          4       0xc  state_estimator.o [13]
+  .bss               zero     0x2000'ace8          4       0xc  vl53lxx.o [14]
+  .bss               zero     0x2000'acf4          4       0x8  atkp.o [17]
+  .bss               zero     0x2000'acfc          4       0x8  heap_4.o [5]
+  .bss               zero     0x2000'ad04          4       0x8  module_detect.o [15]
+  .bss               zero     0x2000'ad0c          4       0x8  pm.o [17]
+  .bss               zero     0x2000'ad14          4       0x8  sensors.o [13]
+  .bss               zero     0x2000'ad1c          4       0x8  sensors.o [13]
+  .bss               zero     0x2000'ad24          4       0x8  sensors.o [13]
+  .bss               zero     0x2000'ad2c          4       0x8  usbd_cdc_core.o [6]
+  .bss               zero     0x2000'ad34          4       0x8  vl53l1x.o [15]
+  .bss               zero     0x2000'ad3c          4       0x8  wifi_ctrl.o [14]
+  .bss               zero     0x2000'ad44          4       0x4  atkp.o [17]
+  .bss               zero     0x2000'ad48          4       0x4  bmp280.o [15]
+  .bss               zero     0x2000'ad4c          4       0x4  commander.o [17]
+  .bss               zero     0x2000'ad50          4       0x4  commander.o [17]
+  .bss               zero     0x2000'ad54          4       0x4  commander.o [17]
+  .bss               zero     0x2000'ad58          4       0x4  commander.o [17]
+  .bss               zero     0x2000'ad5c          4       0x4  commander.o [17]
+  .bss               zero     0x2000'ad60          4       0x4  commander.o [17]
+  .bss               zero     0x2000'ad64          4       0x4  commander.o [17]
+  .bss               zero     0x2000'ad68          4       0x4  config_param.o [16]
+  .bss               zero     0x2000'ad6c          4       0x4  config_param.o [16]
+  .bss               zero     0x2000'ad70          4       0x4  console.o [17]
+  .bss               zero     0x2000'ad74          4       0x4  delay.o [9]
+  .bss               zero     0x2000'ad78          4       0x4  exti.o [15]
+  .bss               zero     0x2000'ad7c          4       0x4  flip.o [13]
+  .bss               zero     0x2000'ad80          4       0x4  flip.o [13]
+  .bss               zero     0x2000'ad84          4       0x4  flip.o [13]
+  .bss               zero     0x2000'ad88          4       0x4  flip.o [13]
+  .bss               zero     0x2000'ad8c          4       0x4  flip.o [13]
+  .bss               zero     0x2000'ad90          4       0x4  flip.o [13]
+  .bss               zero     0x2000'ad94          4       0x4  heap_4.o [5]
+  .bss               zero     0x2000'ad98          4       0x4  heap_4.o [5]
+  .bss               zero     0x2000'ad9c          4       0x4  heap_4.o [5]
+  .bss               zero     0x2000'ada0          4       0x4  heap_4.o [5]
+  .bss               zero     0x2000'ada4          4       0x4  ledring12.o [14]
+  .bss               zero     0x2000'ada8          4       0x4  ledring12.o [14]
+  .bss               zero     0x2000'adac          4       0x4  ledring12.o [14]
+  .bss               zero     0x2000'adb0          4       0x4  ledring12.o [14]
+  .bss               zero     0x2000'adb4          4       0x4  ledring12.o [14]
+  .bss               zero     0x2000'adb8          4       0x4  ledseq.o [17]
+  .bss               zero     0x2000'adbc          4       0x4  main.o [3]
+  .bss               zero     0x2000'adc0          4       0x4  main.o [3]
+  .bss               zero     0x2000'adc4          4       0x4  module_mgt.o [14]
+  .bss               zero     0x2000'adc8          4       0x4  mpu6500.o [15]
+  .bss               zero     0x2000'adcc          4       0x4  nvic.o [15]
+  .bss               zero     0x2000'add0          4       0x4  optical_flow.o [14]
+  .bss               zero     0x2000'add4          4       0x4  pm.o [17]
+  .bss               zero     0x2000'add8          4       0x4  pm.o [17]
+  .bss               zero     0x2000'addc          4       0x4  pm.o [17]
+  .bss               zero     0x2000'ade0          4       0x4  radiolink.o [17]
+  .bss               zero     0x2000'ade4          4       0x4  sensfusion6.o [13]
+  .bss               zero     0x2000'ade8          4       0x4  sensfusion6.o [13]
+  .bss               zero     0x2000'adec          4       0x4  sensfusion6.o [13]
+  .bss               zero     0x2000'adf0          4       0x4  sensfusion6.o [13]
+  .bss               zero     0x2000'adf4          4       0x4  sensfusion6.o [13]
+  .bss               zero     0x2000'adf8          4       0x4  sensfusion6.o [13]
+  .bss               zero     0x2000'adfc          4       0x4  sensfusion6.o [13]
+  .bss               zero     0x2000'ae00          4       0x4  sensors.o [13]
+  .bss               zero     0x2000'ae04          4       0x4  sensors.o [13]
+  .bss               zero     0x2000'ae08          4       0x4  sensors.o [13]
+  .bss               zero     0x2000'ae0c          4       0x4  sensors.o [13]
+  .bss               zero     0x2000'ae10          4       0x4  sensors.o [13]
+  .bss               zero     0x2000'ae14          4       0x4  sensors.o [13]
+  .bss               zero     0x2000'ae18          4       0x4  sensors.o [13]
+  .bss               zero     0x2000'ae1c          4       0x4  sensors.o [13]
+  .bss               zero     0x2000'ae20          4       0x4  sensors.o [13]
+  .bss               zero     0x2000'ae24          4       0x4  spi.o [15]
+  .bss               zero     0x2000'ae28          4       0x4  spi.o [15]
+  .bss               zero     0x2000'ae2c          4       0x4  spi.o [15]
+  .bss               zero     0x2000'ae30          4       0x4  spl06.o [15]
+  .bss               zero     0x2000'ae34          4       0x4  spl06.o [15]
+  .bss               zero     0x2000'ae38          4       0x4  spl06.o [15]
+  .bss               zero     0x2000'ae3c          4       0x4  stabilizer.o [13]
+  .bss               zero     0x2000'ae40          4       0x4  stabilizer.o [13]
+  .bss               zero     0x2000'ae44          4       0x4  stabilizer.o [13]
+  .bss               zero     0x2000'ae48          4       0x4  state_control.o [13]
+  .bss               zero     0x2000'ae4c          4       0x4  state_estimator.o [13]
+  .bss               zero     0x2000'ae50          4       0x4  state_estimator.o [13]
+  .bss               zero     0x2000'ae54          4       0x4  state_estimator.o [13]
+  .bss               zero     0x2000'ae58          4       0x4  state_estimator.o [13]
+  .bss               zero     0x2000'ae5c          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae60          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae64          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae68          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae6c          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae70          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae74          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae78          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae7c          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae80          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae84          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae88          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae8c          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae90          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae94          4       0x4  tasks.o [5]
+  .bss               zero     0x2000'ae98          4       0x4  timers.o [5]
+  .bss               zero     0x2000'ae9c          4       0x4  timers.o [5]
+  .bss               zero     0x2000'aea0          4       0x4  timers.o [5]
+  .bss               zero     0x2000'aea4          4       0x4  timers.o [5]
+  .bss               zero     0x2000'aea8          4       0x4  timers.o [5]
+  .bss               zero     0x2000'aeac          4       0x4  uart1.o [15]
+  .bss               zero     0x2000'aeb0          4       0x4  uart_syslink.o [15]
+  .bss               zero     0x2000'aeb4          4       0x4  uart_syslink.o [15]
+  .bss               zero     0x2000'aeb8          4       0x4  uart_syslink.o [15]
+  .bss               zero     0x2000'aebc          4       0x4  uart_syslink.o [15]
+  .bss               zero     0x2000'aec0          4       0x4  uart_syslink.o [15]
+  .bss               zero     0x2000'aec4          4       0x4  uart_syslink.o [15]
+  .bss               zero     0x2000'aec8          4       0x4  usbd_cdc_core.o [6]
+  .bss               zero     0x2000'aecc          4       0x4  usbd_cdc_core.o [6]
+  .bss               zero     0x2000'aed0          4       0x4  usbd_cdc_core.o [6]
+  .bss               zero     0x2000'aed4          4       0x4  usbd_cdc_core.o [6]
+  .bss               zero     0x2000'aed8          4       0x4  usbd_cdc_core.o [6]
+  .bss               zero     0x2000'aedc          4       0x4  usbd_cdc_core.o [6]
+  .bss               zero     0x2000'aee0          4       0x4  usbd_cdc_vcp.o [6]
+  .bss               zero     0x2000'aee4          4       0x4  usbd_core.o [8]
+  .bss               zero     0x2000'aee8          4       0x4  usbd_req.o [8]
+  .bss               zero     0x2000'aeec          4       0x4  usbd_req.o [8]
+  .bss               zero     0x2000'aef0          4       0x4  usbd_req.o [8]
+  .bss               zero     0x2000'aef4          4       0x4  usblink.o [17]
+  .bss               zero     0x2000'aef8          4       0x4  vl53l0x.o [15]
+  .bss               zero     0x2000'aefc          4       0x4  vl53lxx.o [14]
+  .bss               zero     0x2000'af00          4       0x4  vl53lxx.o [14]
+  .bss               zero     0x2000'af04          4       0x4  wifi_ctrl.o [14]
+  .bss               zero     0x2000'af08          4       0x4  ws2812.o [15]
+  .bss               zero     0x2000'af0c          4       0x4  ws2812.o [15]
+  .bss               zero     0x2000'af10          4       0x4  ws2812.o [15]
+  .bss               zero     0x2000'af14          4       0x4  ws2812.o [15]
+  .bss               zero     0x2000'af18          4       0x4  xfail_s.o [18]
+  .bss               zero     0x2000'af1c          2       0x2  anomal_detec.o [13]
+  .bss               zero     0x2000'af1e          2       0x2  anomal_detec.o [13]
+  .bss               zero     0x2000'af20          2       0x2  anomal_detec.o [13]
+  .bss               zero     0x2000'af22          2       0x2  atkp.o [17]
+  .bss               zero     0x2000'af24          2       0x2  delay.o [9]
+  .bss               zero     0x2000'af26          2       0x2  flip.o [13]
+  .bss               zero     0x2000'af28          2       0x2  flip.o [13]
+  .bss               zero     0x2000'af2a          2       0x2  flip.o [13]
+  .bss               zero     0x2000'af2c          2       0x2  flip.o [13]
+  .bss               zero     0x2000'af2e          2       0x2  flip.o [13]
+  .bss               zero     0x2000'af30          2       0x2  flip.o [13]
+  .bss               zero     0x2000'af32          2       0x2  flip.o [13]
+  .bss               zero     0x2000'af34          2       0x2  optical_flow.o [14]
+  .bss               zero     0x2000'af36          2       0x2  position_pid.o [13]
+  .bss               zero     0x2000'af38          2       0x2  sensfusion6.o [13]
+  .bss               zero     0x2000'af3a          2       0x2  stabilizer.o [13]
+  .bss               zero     0x2000'af3c          2       0x2  stabilizer.o [13]
+  .bss               zero     0x2000'af3e          2       0x2  state_control.o [13]
+  .bss               zero     0x2000'af40          2       0x2  vl53l0x.o [15]
+  .bss               zero     0x2000'af42          2       0x2  vl53l0x.o [15]
+  .bss               zero     0x2000'af44          2       0x2  vl53l0x.o [15]
+  .bss               zero     0x2000'af46          2       0x2  vl53lxx.o [14]
+  .bss               zero     0x2000'af48          2       0x2  vl53lxx.o [14]
+  .bss               zero     0x2000'af4a          2       0x2  wifi_ctrl.o [14]
+  .bss               zero     0x2000'af4c                  0x1  atkp.o [17]
+  .bss               zero     0x2000'af4d                  0x1  atkp.o [17]
+  .bss               zero     0x2000'af4e                  0x1  bmp280.o [15]
+  .bss               zero     0x2000'af4f                  0x1  bmp280.o [15]
+  .bss               zero     0x2000'af50                  0x1  bmp280.o [15]
+  .bss               zero     0x2000'af51                  0x1  comm.o [17]
+  .bss               zero     0x2000'af52                  0x1  commander.o [17]
+  .bss               zero     0x2000'af53                  0x1  commander.o [17]
+  .bss               zero     0x2000'af54                  0x1  commander.o [17]
+  .bss               zero     0x2000'af55                  0x1  commander.o [17]
+  .bss               zero     0x2000'af56                  0x1  commander.o [17]
+  .bss               zero     0x2000'af57                  0x1  commander.o [17]
+  .bss               zero     0x2000'af58                  0x1  commander.o [17]
+  .bss               zero     0x2000'af59                  0x1  config_param.o [16]
+  .bss               zero     0x2000'af5a                  0x1  config_param.o [16]
+  .bss               zero     0x2000'af5b                  0x1  console.o [17]
+  .bss               zero     0x2000'af5c                  0x1  exti.o [15]
+  .bss               zero     0x2000'af5d                  0x1  flip.o [13]
+  .bss               zero     0x2000'af5e                  0x1  flip.o [13]
+  .bss               zero     0x2000'af5f                  0x1  flip.o [13]
+  .bss               zero     0x2000'af60                  0x1  led.o [15]
+  .bss               zero     0x2000'af61                  0x1  ledring12.o [14]
+  .bss               zero     0x2000'af62                  0x1  ledring12.o [14]
+  .bss               zero     0x2000'af63                  0x1  ledring12.o [14]
+  .bss               zero     0x2000'af64                  0x1  ledring12.o [14]
+  .bss               zero     0x2000'af65                  0x1  ledring12.o [14]
+  .bss               zero     0x2000'af66                  0x1  ledring12.o [14]
+  .bss               zero     0x2000'af67                  0x1  ledring12.o [14]
+  .bss               zero     0x2000'af68                  0x1  ledseq.o [17]
+  .bss               zero     0x2000'af69                  0x1  module_detect.o [15]
+  .bss               zero     0x2000'af6a                  0x1  module_mgt.o [14]
+  .bss               zero     0x2000'af6b                  0x1  module_mgt.o [14]
+  .bss               zero     0x2000'af6c                  0x1  motors.o [15]
+  .bss               zero     0x2000'af6d                  0x1  mpu6500.o [15]
+  .bss               zero     0x2000'af6e                  0x1  mpu6500.o [15]
+  .bss               zero     0x2000'af6f                  0x1  nvic.o [15]
+  .bss               zero     0x2000'af70                  0x1  optical_flow.o [14]
+  .bss               zero     0x2000'af71                  0x1  optical_flow.o [14]
+  .bss               zero     0x2000'af72                  0x1  optical_flow.o [14]
+  .bss               zero     0x2000'af73                  0x1  pm.o [17]
+  .bss               zero     0x2000'af74                  0x1  pm.o [17]
+  .bss               zero     0x2000'af75                  0x1  pm.o [17]
+  .bss               zero     0x2000'af76                  0x1  power_control.o [13]
+  .bss               zero     0x2000'af77                  0x1  radiolink.o [17]
+  .bss               zero     0x2000'af78                  0x1  radiolink.o [17]
+  .bss               zero     0x2000'af79                  0x1  sensfusion6.o [13]
+  .bss               zero     0x2000'af7a                  0x1  sensors.o [13]
+  .bss               zero     0x2000'af7b                  0x1  sensors.o [13]
+  .bss               zero     0x2000'af7c                  0x1  sensors.o [13]
+  .bss               zero     0x2000'af7d                  0x1  sensors.o [13]
+  .bss               zero     0x2000'af7e                  0x1  sensors.o [13]
+  .bss               zero     0x2000'af7f                  0x1  sensors.o [13]
+  .bss               zero     0x2000'af80                  0x1  sensors.o [13]
+  .bss               zero     0x2000'af81                  0x1  spi.o [15]
+  .bss               zero     0x2000'af82                  0x1  spl06.o [15]
+  .bss               zero     0x2000'af83                  0x1  spl06.o [15]
+  .bss               zero     0x2000'af84                  0x1  stabilizer.o [13]
+  .bss               zero     0x2000'af85                  0x1  state_estimator.o [13]
+  .bss               zero     0x2000'af86                  0x1  uart1.o [15]
+  .bss               zero     0x2000'af87                  0x1  uart_syslink.o [15]
+  .bss               zero     0x2000'af88                  0x1  uart_syslink.o [15]
+  .bss               zero     0x2000'af89                  0x1  uart_syslink.o [15]
+  .bss               zero     0x2000'af8a                  0x1  uart_syslink.o [15]
+  .bss               zero     0x2000'af8b                  0x1  uart_syslink.o [15]
+  .bss               zero     0x2000'af8c                  0x1  usbd_cdc_core.o [6]
+  .bss               zero     0x2000'af8d                  0x1  usbd_req.o [8]
+  .bss               zero     0x2000'af8e                  0x1  usbd_usr.o [6]
+  .bss               zero     0x2000'af8f                  0x1  usblink.o [17]
+  .bss               zero     0x2000'af90                  0x1  usblink.o [17]
+  .bss               zero     0x2000'af91                  0x1  vl53l0x.o [15]
+  .bss               zero     0x2000'af92                  0x1  vl53lxx.o [14]
+  .bss               zero     0x2000'af93                  0x1  vl53lxx.o [14]
+  .bss               zero     0x2000'af94                  0x1  vl53lxx.o [14]
+  .bss               zero     0x2000'af95                  0x1  vl53lxx.o [14]
+  .bss               zero     0x2000'af96                  0x1  vl53lxx.o [14]
+  .bss               zero     0x2000'af97                  0x1  vl53lxx.o [14]
+  .bss               zero     0x2000'af98                  0x1  vl53lxx.o [14]
+  .bss               zero     0x2000'af99                  0x1  wifi_ctrl.o [14]
+  .bss               zero     0x2000'af9a                  0x1  ws2812.o [15]
+                            - 0x2000'af9b               0xab93
+
+"P2", part 3 of 3:                                      0x2000
+  CSTACK                      0x2000'afa0          8    0x2000  <Block>
+    CSTACK           uninit   0x2000'afa0               0x2000  <Block tail>
+                            - 0x2000'cfa0               0x2000
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+   0x801'76ff   0x807'ffff  0x6'8901
+  0x2000'0406  0x2000'0407       0x2
+  0x2000'af9c  0x2000'af9f       0x4
+  0x2000'cfa0  0x2001'ffff  0x1'3060
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0xab93:
+          0x2000'0408  0xab93
+
+Copy/lz77 (__iar_lz77_init_single3)
+    1 source range, total size 0x223 (53% of destination):
+           0x801'74dc   0x223
+    1 destination range, total size 0x406:
+          0x2000'0000   0x406
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                     ro code  ro data  rw data
+    ------                     -------  -------  -------
+command line/config:
+    ----------------------------------------------------
+    Total:
+
+D:\IAR Project\minifly_20261206\Debug\Obj\CORE_2984514808138980210.dir: [1]
+    startup_stm32f411xe.o          576
+    ----------------------------------------------------
+    Total:                         576
+
+D:\IAR Project\minifly_20261206\Debug\Obj\DSP_LIB_13172550454202587608.dir: [2]
+    ----------------------------------------------------
+    Total:
+
+D:\IAR Project\minifly_20261206\Debug\Obj\USER_1466375079010882808.dir: [3]
+    main.o                         396      144        8
+    system_stm32f4xx.o             288
+    ----------------------------------------------------
+    Total:                         684      144        8
+
+D:\IAR Project\minifly_20261206\Debug\Obj\include_17040376141442104285.dir: [4]
+    portasm.o                      168
+    ----------------------------------------------------
+    Total:                         168
+
+D:\IAR Project\minifly_20261206\Debug\Obj\src_10488290142935679675.dir: [5]
+    heap_4.o                       528        4   30'744
+    list.o                         152
+    port.o                         240        3        4
+    queue.o                      1'876                80
+    tasks.o                      2'788        8      360
+    timers.o                       970       16       60
+    ----------------------------------------------------
+    Total:                       6'554       31   31'248
+
+D:\IAR Project\minifly_20261206\Debug\Obj\src_13648996069775160655.dir: [6]
+    usb_bsp.o                      174
+    usbd_cdc_core.o                732       62      725
+    usbd_cdc_vcp.o                 376       15    1'556
+    usbd_desc.o                    314      163      336
+    usbd_usr.o                      80       15       29
+    ----------------------------------------------------
+    Total:                       1'676      255    2'646
+
+D:\IAR Project\minifly_20261206\Debug\Obj\src_14447216224200568023.dir: [7]
+    debug_assert.o                 156       87       12
+    filter.o                       280
+    freeRTOSdebug.o                 44       20
+    maths.o                        108
+    ----------------------------------------------------
+    Total:                         588      107       12
+
+D:\IAR Project\minifly_20261206\Debug\Obj\src_14991233416761895549.dir: [8]
+    usbd_core.o                    750       25       52
+    usbd_ioreq.o                   204
+    usbd_req.o                   1'626                13
+    ----------------------------------------------------
+    Total:                       2'580       25       65
+
+D:\IAR Project\minifly_20261206\Debug\Obj\src_15206005325947821075.dir: [9]
+    delay.o                        220                 6
+    usart.o                         48
+    ----------------------------------------------------
+    Total:                         268                 6
+
+D:\IAR Project\minifly_20261206\Debug\Obj\src_18141108340504999944.dir: [10]
+    vl53l1_api.o                 2'912       29       32
+    vl53l1_api_core.o            3'830
+    vl53l1_api_preset_modes.o    1'472
+    vl53l1_core.o                1'796
+    vl53l1_core_support.o           72
+    vl53l1_register_funcs.o      2'634
+    vl53l1_wait.o                  146
+    ----------------------------------------------------
+    Total:                      12'862       29       32
+
+D:\IAR Project\minifly_20261206\Debug\Obj\src_18426080868570372743.dir: [11]
+    usb_core.o                   2'596
+    usb_dcd.o                      620
+    usb_dcd_int.o                1'798
+    ----------------------------------------------------
+    Total:                       5'014
+
+D:\IAR Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir: [12]
+    misc.o                         180
+    stm32f4xx_adc.o                412
+    stm32f4xx_dma.o                888
+    stm32f4xx_exti.o               172
+    stm32f4xx_flash.o              396
+    stm32f4xx_gpio.o               304
+    stm32f4xx_i2c.o                524
+    stm32f4xx_iwdg.o                56
+    stm32f4xx_rcc.o                488        8       16
+    stm32f4xx_spi.o                304
+    stm32f4xx_syscfg.o              84
+    stm32f4xx_tim.o              1'078
+    stm32f4xx_usart.o              462
+    ----------------------------------------------------
+    Total:                       5'348        8       16
+
+D:\IAR Project\minifly_20261206\Debug\Obj\src_4497976246389066422.dir: [13]
+    anomal_detec.o                 396                 6
+    attitude_pid.o                 716               360
+    flip.o                       1'276        2       46
+    pid.o                          326
+    position_pid.o                 884        2      366
+    power_control.o                480                33
+    sensfusion6.o                1'744       17      111
+    sensors.o                    3'116       66    6'523
+    stabilizer.o                   684               273
+    state_control.o                536                38
+    state_estimator.o            1'636       49       98
+    ----------------------------------------------------
+    Total:                      11'794      136    7'854
+
+D:\IAR Project\minifly_20261206\Debug\Obj\src_6579845283198695957.dir: [14]
+    ledring12.o                  3'216      172      293
+    module_mgt.o                   256       16        6
+    optical_flow.o               1'880       16       89
+    vl53lxx.o                      900       19       64
+    wifi_ctrl.o                    748       72       39
+    ----------------------------------------------------
+    Total:                       7'000      295      491
+
+D:\IAR Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir: [15]
+    HardFault_IAR.o                 18
+    bmp280.o                       696       20       35
+    exti.o                         502                 5
+    i2c_drv.o                    1'888      266      200
+    i2cdev.o                       414
+    led.o                          380       32       61
+    module_detect.o                528                29
+    motors.o                       660       16       17
+    mpu6500.o                      924                22
+    nvic.o                         712      232        5
+    spi.o                          868                13
+    spl06.o                        920       52       38
+    stmflash.o                     344
+    system.o                       224       28
+    uart1.o                        288                 5
+    uart_syslink.o               1'176       80      153
+    vl53l0x.o                    3'874       52       11
+    vl53l1x.o                      444               936
+    vl53lxx_i2c.o                1'154
+    watchdog.o                     104       56
+    ws2812.o                       956               113
+    ----------------------------------------------------
+    Total:                      17'074      834    1'643
+
+D:\IAR Project\minifly_20261206\Debug\Obj\src_8310632598184224578.dir: [16]
+    config_param.o                 428      137      330
+    ----------------------------------------------------
+    Total:                         428      137      330
+
+D:\IAR Project\minifly_20261206\Debug\Obj\src_9674526098155236540.dir: [17]
+    atkp.o                       5'380      101       18
+    comm.o                          52                 1
+    commander.o                  2'100        7      176
+    console.o                      308        8       37
+    ledseq.o                       764      153      190
+    pm.o                           496        2       27
+    radiolink.o                    668      144       70
+    remoter_ctrl.o                 384                41
+    usblink.o                      536      104       38
+    ----------------------------------------------------
+    Total:                      10'688      519      598
+
+dl7M_tln.a: [18]
+    abort.o                          6
+    exit.o                           4
+    low_level_init.o                 4
+    printf.o                        40
+    putchar.o                       32
+    xfail_s.o                       64                 4
+    xprintflarge_nomb.o          3'354
+    xprout.o                        22
+    ----------------------------------------------------
+    Total:                       3'526                 4
+
+m7M_tls.a: [19]
+    DblAddSub.o                    606
+    DblCmpGe.o                      52
+    DblCmpLe.o                      52
+    DblDiv.o                       582
+    DblMul.o                       426
+    DblToFlt.o                     104
+    DblToS32.o                      54
+    DblToU32.o                      34
+    FltToDbl.o                      72
+    S32ToDbl.o                      34
+    S64ToFlt.o                      90
+    U32ToDbl.o                      28
+    asinf.o                         92
+    atan2f.o                       106
+    cos_sin32.o                    468
+    fpinit_M.o                      34
+    frexp.o                        112
+    frexpf.o                        72
+    iar_Exp32.o                    428
+    ldexpf.o                       196
+    pow32.o                        812
+    sqrtf.o                         30
+    tan32.o                        420
+    xatanf.o                       164
+    ----------------------------------------------------
+    Total:                       5'068
+
+rt7M_tl.a: [20]
+    ABImemcpy.o                    166
+    ABImemset.o                    102
+    I64DivMod.o                    628
+    I64DivZer.o                      2
+    cexit.o                         10
+    cmain.o                         30
+    cstartup_M.o                    28
+    data_init.o                     40
+    lz77_init_single.o             126
+    memchr.o                        88
+    strchr.o                        22
+    strlen.o                        54
+    strncpy.o                      112
+    zero_init3.o                    56
+    ----------------------------------------------------
+    Total:                       1'464
+
+shb_l.a: [21]
+    exit.o                          20
+    ----------------------------------------------------
+    Total:                          20
+
+    Gaps                            59        8
+    Linker created                           32    8'192
+--------------------------------------------------------
+    Grand Total:                93'439    2'560   53'145
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address    Size  Type      Object
+-----                       -------    ----  ----      ------
+.iar.init_table$$Base    0x801'6f40           --   Gb  - Linker created -
+.iar.init_table$$Limit   0x801'6f60           --   Gb  - Linker created -
+?main                    0x801'7001          Code  Gb  cmain.o [20]
+ADC_Cmd                  0x801'2f7d    0x1a  Code  Gb  stm32f4xx_adc.o [12]
+ADC_CommonInit           0x801'2f5f    0x1e  Code  Gb  stm32f4xx_adc.o [12]
+ADC_DMACmd               0x801'306b    0x1a  Code  Gb  stm32f4xx_adc.o [12]
+ADC_DMARequestAfterLastTransferCmd
+                         0x801'3085    0x1a  Code  Gb  stm32f4xx_adc.o [12]
+ADC_IRQHandler           0x801'7465          Code  Wk  startup_stm32f411xe.o [1]
+ADC_Init                 0x801'2f15    0x4a  Code  Gb  stm32f4xx_adc.o [12]
+ADC_RegularChannelConfig
+                         0x801'2f97    0xca  Code  Gb  stm32f4xx_adc.o [12]
+ADC_SoftwareStartConv    0x801'3061     0xa  Code  Gb  stm32f4xx_adc.o [12]
+APBAHBPrescTable        0x2000'0290    0x10  Data  Lc  stm32f4xx_rcc.o [12]
+APP_Rx_Buffer           0x2000'9db0   0x200  Data  Gb  usbd_cdc_core.o [6]
+APP_Rx_length           0x2000'aed4     0x4  Data  Gb  usbd_cdc_core.o [6]
+APP_Rx_ptr_in           0x2000'aecc     0x4  Data  Gb  usbd_cdc_core.o [6]
+APP_Rx_ptr_out          0x2000'aed0     0x4  Data  Gb  usbd_cdc_core.o [6]
+BDTable                 0x2000'03cc    0x20  Data  Lc  vl53l1_api.o [10]
+BusFault_Handler         0x800'68cd    0x40  Code  Gb  nvic.o [15]
+CSTACK$$Base            0x2000'afa0           --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'cfa0           --   Gb  - Linker created -
+ChangePresetMode         0x801'181f    0xb8  Code  Lc  vl53l1_api.o [10]
+CmdBuff                 0x2000'ad2c     0x8  Data  Gb  usbd_cdc_core.o [6]
+ComputeDevicePresetMode
+                         0x801'10ef    0x76  Code  Lc  vl53l1_api.o [10]
+ComputeRQL               0x801'1909    0x9a  Code  Lc  vl53l1_api.o [10]
+ConvertStatusLite        0x801'19a5    0x52  Code  Lc  vl53l1_api.o [10]
+DCD_EP_Close             0x801'2559    0x46  Code  Gb  usb_dcd.o [11]
+DCD_EP_ClrStall          0x801'2671    0x46  Code  Gb  usb_dcd.o [11]
+DCD_EP_Open              0x801'24f9    0x60  Code  Gb  usb_dcd.o [11]
+DCD_EP_PrepareRx         0x801'259f    0x4a  Code  Gb  usb_dcd.o [11]
+DCD_EP_SetAddress        0x801'26b7    0x14  Code  Gb  usb_dcd.o [11]
+DCD_EP_Stall             0x801'262b    0x46  Code  Gb  usb_dcd.o [11]
+DCD_EP_Tx                0x801'25e9    0x42  Code  Gb  usb_dcd.o [11]
+DCD_HandleEnumDone_ISR   0x800'6135   0x100  Code  Lc  usb_dcd_int.o [11]
+DCD_HandleInEP_ISR       0x800'5d79    0xe0  Code  Lc  usb_dcd_int.o [11]
+DCD_HandleOutEP_ISR      0x800'5e59    0xca  Code  Lc  usb_dcd_int.o [11]
+DCD_HandleResume_ISR     0x800'5cb3    0x4a  Code  Lc  usb_dcd_int.o [11]
+DCD_HandleRxStatusQueueLevel_ISR
+                         0x800'5f41    0xa2  Code  Lc  usb_dcd_int.o [11]
+DCD_HandleSof_ISR        0x800'5f23    0x1e  Code  Lc  usb_dcd_int.o [11]
+DCD_HandleUSBSuspend_ISR
+                         0x800'5cfd    0x7c  Code  Lc  usb_dcd_int.o [11]
+DCD_HandleUsbReset_ISR   0x800'608f    0xa6  Code  Lc  usb_dcd_int.o [11]
+DCD_Init                 0x801'245f    0x9a  Code  Gb  usb_dcd.o [11]
+DCD_IsoINIncomplete_ISR
+                         0x800'6235    0x1c  Code  Lc  usb_dcd_int.o [11]
+DCD_IsoOUTIncomplete_ISR
+                         0x800'6251    0x1c  Code  Lc  usb_dcd_int.o [11]
+DCD_ReadDevInEP          0x800'62c1    0x22  Code  Lc  usb_dcd_int.o [11]
+DCD_WriteEmptyTxFifo     0x800'5fe3    0xac  Code  Lc  usb_dcd_int.o [11]
+DMA1_Stream0_IRQHandler
+                         0x800'e7d5     0xa  Code  Gb  i2c_drv.o [15]
+DMA1_Stream1_IRQHandler
+                         0x801'745d          Code  Wk  startup_stm32f411xe.o [1]
+DMA1_Stream2_IRQHandler
+                         0x800'e7f3     0xa  Code  Gb  i2c_drv.o [15]
+DMA1_Stream3_IRQHandler
+                         0x800'db09    0x5a  Code  Gb  spi.o [15]
+DMA1_Stream4_IRQHandler
+                         0x800'694f    0x88  Code  Gb  nvic.o [15]
+DMA1_Stream5_IRQHandler
+                         0x801'7461          Code  Wk  startup_stm32f411xe.o [1]
+DMA1_Stream6_IRQHandler
+                         0x800'58d9     0x8  Code  Gb  uart_syslink.o [15]
+DMA1_Stream7_IRQHandler
+                         0x801'749d          Code  Wk  startup_stm32f411xe.o [1]
+DMA2_Stream0_IRQHandler
+                         0x801'74ad          Code  Wk  startup_stm32f411xe.o [1]
+DMA2_Stream1_IRQHandler
+                         0x801'74b1          Code  Wk  startup_stm32f411xe.o [1]
+DMA2_Stream2_IRQHandler
+                         0x801'74b5          Code  Wk  startup_stm32f411xe.o [1]
+DMA2_Stream3_IRQHandler
+                         0x801'74b9          Code  Wk  startup_stm32f411xe.o [1]
+DMA2_Stream4_IRQHandler
+                         0x801'74bd          Code  Wk  startup_stm32f411xe.o [1]
+DMA2_Stream5_IRQHandler
+                         0x801'74c1          Code  Wk  startup_stm32f411xe.o [1]
+DMA2_Stream6_IRQHandler
+                         0x801'74c5          Code  Wk  startup_stm32f411xe.o [1]
+DMA2_Stream7_IRQHandler
+                         0x801'74c9          Code  Wk  startup_stm32f411xe.o [1]
+DMA_ClearFlag            0x800'c135    0x20  Code  Gb  stm32f4xx_dma.o [12]
+DMA_ClearITPendingBit    0x800'c1e3    0x20  Code  Gb  stm32f4xx_dma.o [12]
+DMA_Cmd                  0x800'c08d    0x1a  Code  Gb  stm32f4xx_dma.o [12]
+DMA_DeInit               0x800'befd   0x140  Code  Gb  stm32f4xx_dma.o [12]
+DMA_DoubleBufferModeCmd
+                         0x800'c0cd    0x1a  Code  Gb  stm32f4xx_dma.o [12]
+DMA_DoubleBufferModeConfig
+                         0x800'c0b3    0x1a  Code  Gb  stm32f4xx_dma.o [12]
+DMA_GetCmdStatus         0x800'c0f7    0x12  Code  Gb  stm32f4xx_dma.o [12]
+DMA_GetCurrDataCounter   0x800'c0ad     0x6  Code  Gb  stm32f4xx_dma.o [12]
+DMA_GetCurrentMemoryTarget
+                         0x800'c0e7    0x10  Code  Gb  stm32f4xx_dma.o [12]
+DMA_GetFlagStatus        0x800'c109    0x2c  Code  Gb  stm32f4xx_dma.o [12]
+DMA_GetITStatus          0x800'c197    0x4c  Code  Gb  stm32f4xx_dma.o [12]
+DMA_ITConfig             0x800'c155    0x42  Code  Gb  stm32f4xx_dma.o [12]
+DMA_Init                 0x800'c03d    0x50  Code  Gb  stm32f4xx_dma.o [12]
+DMA_InitStructure       0x2000'a8a4    0x3c  Data  Lc  uart_syslink.o [15]
+DMA_SetCurrDataCounter   0x800'c0a7     0x6  Code  Gb  stm32f4xx_dma.o [12]
+DebugMon_Handler         0x800'694d     0x2  Code  Gb  nvic.o [15]
+EXTI0_Callback           0x800'58c9     0x8  Code  Gb  uart_syslink.o [15]
+EXTI0_IRQHandler         0x801'4ad1     0xe  Code  Gb  exti.o [15]
+EXTI10_Callback          0x801'65b7     0x2  Code  Wk  exti.o [15]
+EXTI11_Callback          0x801'65b9     0x2  Code  Wk  exti.o [15]
+EXTI12_Callback          0x801'65bb     0x2  Code  Wk  exti.o [15]
+EXTI13_Callback          0x801'65bd     0x2  Code  Wk  exti.o [15]
+EXTI14_Callback          0x801'65bf     0x2  Code  Wk  exti.o [15]
+EXTI15_10_IRQHandler     0x801'4b87    0x94  Code  Gb  exti.o [15]
+EXTI15_Callback          0x801'65c1     0x2  Code  Wk  exti.o [15]
+EXTI1_Callback           0x801'65a7     0x2  Code  Wk  exti.o [15]
+EXTI1_IRQHandler         0x801'4adf     0xe  Code  Gb  exti.o [15]
+EXTI2_Callback           0x801'65a9     0x2  Code  Wk  exti.o [15]
+EXTI2_IRQHandler         0x801'4aed     0xe  Code  Gb  exti.o [15]
+EXTI3_Callback           0x801'65ab     0x2  Code  Wk  exti.o [15]
+EXTI3_IRQHandler         0x801'4afb     0xe  Code  Gb  exti.o [15]
+EXTI4_Callback           0x800'2955    0x28  Code  Gb  sensors.o [13]
+EXTI4_IRQHandler         0x801'4b09     0xe  Code  Gb  exti.o [15]
+EXTI5_Callback           0x801'65ad     0x2  Code  Wk  exti.o [15]
+EXTI6_Callback           0x801'65af     0x2  Code  Wk  exti.o [15]
+EXTI7_Callback           0x801'65b1     0x2  Code  Wk  exti.o [15]
+EXTI8_Callback           0x801'65b3     0x2  Code  Wk  exti.o [15]
+EXTI9_5_IRQHandler       0x801'4b17    0x70  Code  Gb  exti.o [15]
+EXTI9_Callback           0x801'65b5     0x2  Code  Wk  exti.o [15]
+EXTI_ClearFlag           0x800'891d     0x6  Code  Gb  stm32f4xx_exti.o [12]
+EXTI_ClearITPendingBit   0x800'8937     0x6  Code  Gb  stm32f4xx_exti.o [12]
+EXTI_GetITStatus         0x800'8923    0x14  Code  Gb  stm32f4xx_exti.o [12]
+EXTI_Init                0x800'88a5    0x78  Code  Gb  stm32f4xx_exti.o [12]
+FLASH_DataCacheCmd       0x801'1fc9    0x22  Code  Gb  stm32f4xx_flash.o [12]
+FLASH_EraseSector        0x801'2015    0x82  Code  Gb  stm32f4xx_flash.o [12]
+FLASH_GetStatus          0x801'20d7    0x3e  Code  Gb  stm32f4xx_flash.o [12]
+FLASH_IRQHandler         0x801'7455          Code  Wk  startup_stm32f411xe.o [1]
+FLASH_Lock               0x801'2007     0xe  Code  Gb  stm32f4xx_flash.o [12]
+FLASH_ProgramWord        0x801'2097    0x40  Code  Gb  stm32f4xx_flash.o [12]
+FLASH_Unlock             0x801'1feb    0x1c  Code  Gb  stm32f4xx_flash.o [12]
+FLASH_WaitForLastOperation
+                         0x801'212d    0x28  Code  Gb  stm32f4xx_flash.o [12]
+FPU_IRQHandler           0x801'74d1          Code  Wk  startup_stm32f411xe.o [1]
+GPIO_Init                0x800'8721    0xa8  Code  Gb  stm32f4xx_gpio.o [12]
+GPIO_InitStructure      0x2000'ad04     0x8  Data  Lc  module_detect.o [15]
+GPIO_PinAFConfig         0x800'87fd    0x54  Code  Gb  stm32f4xx_gpio.o [12]
+GPIO_ReadInputDataBit    0x800'87e1    0x14  Code  Gb  stm32f4xx_gpio.o [12]
+GPIO_ResetBits           0x800'87f9     0x4  Code  Gb  stm32f4xx_gpio.o [12]
+GPIO_SetBits             0x800'87f5     0x4  Code  Gb  stm32f4xx_gpio.o [12]
+GPIO_StructInit          0x800'87c9    0x18  Code  Gb  stm32f4xx_gpio.o [12]
+Get_SerialNum            0x801'6945    0x2c  Code  Lc  usbd_desc.o [6]
+Handle_USBAsynchXfer     0x801'67dd    0x98  Code  Lc  usbd_cdc_core.o [6]
+HardFault_Handler        0x801'7211          Code  Gb  HardFault_IAR.o [15]
+I2C1_ER_IRQHandler       0x800'e7c1     0xa  Code  Gb  i2c_drv.o [15]
+I2C1_EV_IRQHandler       0x800'e7cb     0xa  Code  Gb  i2c_drv.o [15]
+I2C2_ER_IRQHandler       0x801'7489          Code  Wk  startup_stm32f411xe.o [1]
+I2C2_EV_IRQHandler       0x801'7485          Code  Wk  startup_stm32f411xe.o [1]
+I2C3_ER_IRQHandler       0x800'e7df     0xa  Code  Gb  i2c_drv.o [15]
+I2C3_EV_IRQHandler       0x800'e7e9     0xa  Code  Gb  i2c_drv.o [15]
+I2C_AcknowledgeConfig    0x801'33cb    0x1c  Code  Gb  stm32f4xx_i2c.o [12]
+I2C_ClearFlag            0x801'3485     0xc  Code  Gb  stm32f4xx_i2c.o [12]
+I2C_DMACmd               0x801'33f3    0x1c  Code  Gb  stm32f4xx_i2c.o [12]
+I2C_DMALastTransferCmd   0x801'340f    0x1c  Code  Gb  stm32f4xx_i2c.o [12]
+I2C_DeInit               0x801'3285    0x56  Code  Gb  stm32f4xx_i2c.o [12]
+I2C_GetFlagStatus        0x801'3443    0x42  Code  Gb  stm32f4xx_i2c.o [12]
+I2C_ITConfig             0x801'342b    0x18  Code  Gb  stm32f4xx_i2c.o [12]
+I2C_Init                 0x801'32db    0xc2  Code  Gb  stm32f4xx_i2c.o [12]
+I2C_ReceiveData          0x801'33ed     0x6  Code  Gb  stm32f4xx_i2c.o [12]
+I2C_Send7bitAddress      0x801'33b5    0x16  Code  Gb  stm32f4xx_i2c.o [12]
+I2C_SendData             0x801'33e7     0x6  Code  Gb  stm32f4xx_i2c.o [12]
+I2Cx                    0x2000'ad48     0x4  Data  Lc  bmp280.o [15]
+I2Cx                    0x2000'adc8     0x4  Data  Lc  mpu6500.o [15]
+I2Cx                    0x2000'ae30     0x4  Data  Lc  spl06.o [15]
+IWDG_Enable              0x801'2177     0xa  Code  Gb  stm32f4xx_iwdg.o [12]
+IWDG_ReloadCounter       0x801'216d     0xa  Code  Gb  stm32f4xx_iwdg.o [12]
+IWDG_SetPrescaler        0x801'215d     0x8  Code  Gb  stm32f4xx_iwdg.o [12]
+IWDG_SetReload           0x801'2165     0x8  Code  Gb  stm32f4xx_iwdg.o [12]
+IWDG_WriteAccessCmd      0x801'2155     0x8  Code  Gb  stm32f4xx_iwdg.o [12]
+InitRegisters            0x800'7a63   0x252  Code  Lc  optical_flow.o [14]
+IntToUnicode             0x801'69a1    0x4e  Code  Lc  usbd_desc.o [6]
+Ki                      0x2000'022c     0x4  Data  Gb  sensfusion6.o [13]
+Kp                      0x2000'0228     0x4  Data  Gb  sensfusion6.o [13]
+MOTORS                   0x801'7254    0x10  Data  Lc  motors.o [15]
+MemManage_Handler        0x800'688d    0x40  Code  Gb  nvic.o [15]
+NMI_Handler              0x800'67b9     0x2  Code  Gb  nvic.o [15]
+NVIC_EnableIRQ           0x800'5449    0x16  Code  Lc  uart_syslink.o [15]
+NVIC_Init                0x800'bc83    0x60  Code  Gb  misc.o [12]
+NVIC_PriorityGroupConfig
+                         0x800'bc79     0xa  Code  Gb  misc.o [12]
+NVIC_SetVectorTable      0x800'bce3     0xc  Code  Gb  misc.o [12]
+OTG_FS_IRQHandler        0x800'1939     0xa  Code  Gb  usbd_usr.o [6]
+OTG_FS_WKUP_IRQHandler   0x801'7499          Code  Wk  startup_stm32f411xe.o [1]
+PVD_IRQHandler           0x801'7449          Code  Wk  startup_stm32f411xe.o [1]
+PendSV_Handler           0x801'2229          Code  Gb  portasm.o [4]
+RCC_AHB1PeriphClockCmd   0x800'bb51    0x1c  Code  Gb  stm32f4xx_rcc.o [12]
+RCC_AHB2PeriphClockCmd   0x800'bb6d    0x1c  Code  Gb  stm32f4xx_rcc.o [12]
+RCC_APB1PeriphClockCmd   0x800'bb89    0x1c  Code  Gb  stm32f4xx_rcc.o [12]
+RCC_APB1PeriphResetCmd   0x800'bbc1    0x1c  Code  Gb  stm32f4xx_rcc.o [12]
+RCC_APB2PeriphClockCmd   0x800'bba5    0x1c  Code  Gb  stm32f4xx_rcc.o [12]
+RCC_APB2PeriphResetCmd   0x800'bbdd    0x1c  Code  Gb  stm32f4xx_rcc.o [12]
+RCC_ClearFlag            0x800'bc35     0xc  Code  Gb  stm32f4xx_rcc.o [12]
+RCC_GetClocksFreq        0x800'ba91    0xc0  Code  Gb  stm32f4xx_rcc.o [12]
+RCC_GetFlagStatus        0x800'bbf9    0x3c  Code  Gb  stm32f4xx_rcc.o [12]
+RCC_IRQHandler           0x801'7459          Code  Wk  startup_stm32f411xe.o [1]
+RTC_Alarm_IRQHandler     0x801'7495          Code  Wk  startup_stm32f411xe.o [1]
+RTC_WKUP_IRQHandler      0x801'7451          Code  Wk  startup_stm32f411xe.o [1]
+Region$$Table$$Base      0x801'6f40           --   Gb  - Linker created -
+Region$$Table$$Limit     0x801'6f60           --   Gb  - Linker created -
+Reset_Handler            0x801'7285          Code  Wk  startup_stm32f411xe.o [1]
+SDIO_IRQHandler          0x801'74a1          Code  Wk  startup_stm32f411xe.o [1]
+SET_TEST_MODE           0x2000'aee4     0x4  Data  Gb  usbd_core.o [8]
+SPI1_IRQHandler          0x801'748d          Code  Wk  startup_stm32f411xe.o [1]
+SPI2_IRQHandler          0x801'7491          Code  Wk  startup_stm32f411xe.o [1]
+SPI3_IRQHandler          0x801'74a9          Code  Wk  startup_stm32f411xe.o [1]
+SPI4_IRQHandler          0x801'74d5          Code  Wk  startup_stm32f411xe.o [1]
+SPI5_IRQHandler          0x801'74d9          Code  Wk  startup_stm32f411xe.o [1]
+SPI_Cmd                  0x801'31ad    0x1c  Code  Gb  stm32f4xx_spi.o [12]
+SPI_I2S_DMACmd           0x801'31c9    0x18  Code  Gb  stm32f4xx_spi.o [12]
+SPI_I2S_DeInit           0x801'30b1    0xaa  Code  Gb  stm32f4xx_spi.o [12]
+SPI_Init                 0x801'315b    0x3a  Code  Gb  stm32f4xx_spi.o [12]
+SPL06Init                0x800'943f    0x72  Code  Gb  spl06.o [15]
+SPL06PressureToAltitude
+                         0x800'95ad    0x34  Code  Gb  spl06.o [15]
+STMFLASH_GetFlashSector
+                         0x800'9ffd    0x72  Code  Gb  stmflash.o [15]
+STMFLASH_Read            0x800'a131    0x20  Code  Gb  stmflash.o [15]
+STMFLASH_ReadWord        0x800'9ff9     0x4  Code  Gb  stmflash.o [15]
+STMFLASH_Write           0x800'a06f    0x90  Code  Gb  stmflash.o [15]
+SVC_Handler              0x801'2281          Code  Gb  portasm.o [4]
+SYSCFG_EXTILineConfig    0x800'8851    0x4e  Code  Gb  stm32f4xx_syscfg.o [12]
+SetLimitValue            0x801'15c9    0x32  Code  Lc  vl53l1_api.o [10]
+SetPresetMode            0x801'1165    0x8e  Code  Lc  vl53l1_api.o [10]
+SetSimpleData            0x801'19f7   0x138  Code  Lc  vl53l1_api.o [10]
+SetSysClock              0x801'6a37    0xa8  Code  Lc  system_stm32f4xx.o [3]
+SysTick_CLKSourceConfig
+                         0x800'bcef    0x1c  Code  Gb  misc.o [12]
+SysTick_Handler          0x800'6789    0x1a  Code  Gb  nvic.o [15]
+SystemInit               0x801'69f1    0x46  Code  Gb  system_stm32f4xx.o [3]
+TAMP_STAMP_IRQHandler    0x801'744d          Code  Wk  startup_stm32f411xe.o [1]
+TIM1_BRK_TIM9_IRQHandler
+                         0x801'7469          Code  Wk  startup_stm32f411xe.o [1]
+TIM1_CC_IRQHandler       0x801'7475          Code  Wk  startup_stm32f411xe.o [1]
+TIM1_TRG_COM_TIM11_IRQHandler
+                         0x801'7471          Code  Wk  startup_stm32f411xe.o [1]
+TIM1_UP_TIM10_IRQHandler
+                         0x801'746d          Code  Wk  startup_stm32f411xe.o [1]
+TIM2_IRQHandler          0x801'7479          Code  Wk  startup_stm32f411xe.o [1]
+TIM3_IRQHandler          0x801'747d          Code  Wk  startup_stm32f411xe.o [1]
+TIM4_IRQHandler          0x801'7481          Code  Wk  startup_stm32f411xe.o [1]
+TIM5_IRQHandler          0x801'74a5          Code  Wk  startup_stm32f411xe.o [1]
+TIM_ARRPreloadConfig     0x801'1d7b    0x1c  Code  Gb  stm32f4xx_tim.o [12]
+TIM_Cmd                  0x801'1d97    0x1c  Code  Gb  stm32f4xx_tim.o [12]
+TIM_DMACmd               0x801'1faf    0x18  Code  Gb  stm32f4xx_tim.o [12]
+TIM_DeInit               0x801'1b91   0x17c  Code  Gb  stm32f4xx_tim.o [12]
+TIM_OC1Init              0x801'1db3    0x7c  Code  Gb  stm32f4xx_tim.o [12]
+TIM_OC1PreloadConfig     0x801'1f7d    0x10  Code  Gb  stm32f4xx_tim.o [12]
+TIM_OC2Init              0x801'1e2f    0x88  Code  Gb  stm32f4xx_tim.o [12]
+TIM_OC2PreloadConfig     0x801'1f8d    0x12  Code  Gb  stm32f4xx_tim.o [12]
+TIM_OC3Init              0x801'1eb7    0x86  Code  Gb  stm32f4xx_tim.o [12]
+TIM_OC3PreloadConfig     0x801'1f9f    0x10  Code  Gb  stm32f4xx_tim.o [12]
+TIM_SetCompare1          0x801'1f71     0x4  Code  Gb  stm32f4xx_tim.o [12]
+TIM_SetCompare2          0x801'1f75     0x4  Code  Gb  stm32f4xx_tim.o [12]
+TIM_SetCompare3          0x801'1f79     0x4  Code  Gb  stm32f4xx_tim.o [12]
+TIM_TimeBaseInit         0x801'1d0d    0x6e  Code  Gb  stm32f4xx_tim.o [12]
+USART1_IRQHandler        0x801'2ed5    0x30  Code  Gb  uart1.o [15]
+USART2_IRQHandler        0x800'58d1     0x8  Code  Gb  uart_syslink.o [15]
+USART6_IRQHandler        0x801'74cd          Code  Wk  startup_stm32f411xe.o [1]
+USART_ClearFlag          0x800'be8d     0xa  Code  Gb  stm32f4xx_usart.o [12]
+USART_Cmd                0x800'bdf5    0x1c  Code  Gb  stm32f4xx_usart.o [12]
+USART_DMACmd             0x800'be21    0x18  Code  Gb  stm32f4xx_usart.o [12]
+USART_GetITStatus        0x800'be97    0x64  Code  Gb  stm32f4xx_usart.o [12]
+USART_ITConfig           0x800'be39    0x54  Code  Gb  stm32f4xx_usart.o [12]
+USART_Init               0x800'bd2d    0xba  Code  Gb  stm32f4xx_usart.o [12]
+USART_ReceiveData        0x800'be19     0x8  Code  Gb  stm32f4xx_usart.o [12]
+USART_SendData           0x800'be11     0x8  Code  Gb  stm32f4xx_usart.o [12]
+USBD_CDC_cb             0x2000'02a4    0x2c  Data  Gb  usbd_cdc_core.o [6]
+USBD_ClrCfg              0x800'cf5b    0x10  Code  Gb  usbd_core.o [8]
+USBD_ClrFeature          0x801'2c31    0x34  Code  Lc  usbd_req.o [8]
+USBD_CtlContinueRx       0x801'2d95    0x16  Code  Gb  usbd_ioreq.o [8]
+USBD_CtlContinueSendData
+                         0x801'2d53    0x16  Code  Gb  usbd_ioreq.o [8]
+USBD_CtlError            0x801'2ca9    0x1c  Code  Gb  usbd_req.o [8]
+USBD_CtlPrepareRx        0x801'2d69    0x2c  Code  Gb  usbd_ioreq.o [8]
+USBD_CtlReceiveStatus    0x801'2dcf    0x24  Code  Gb  usbd_ioreq.o [8]
+USBD_CtlSendData         0x801'2d27    0x2c  Code  Gb  usbd_ioreq.o [8]
+USBD_CtlSendStatus       0x801'2dab    0x24  Code  Gb  usbd_ioreq.o [8]
+USBD_DCD_INT_cb         0x2000'0330    0x2c  Data  Gb  usbd_core.o [8]
+USBD_DCD_INT_fops       0x2000'035c     0x4  Data  Gb  usbd_core.o [8]
+USBD_DataInStage         0x800'cdc7    0xe6  Code  Lc  usbd_core.o [8]
+USBD_DataOutStage        0x800'cd31    0x96  Code  Lc  usbd_core.o [8]
+USBD_DeInit              0x800'ccdd     0x4  Code  Gb  usbd_core.o [8]
+USBD_DeviceDesc         0x2000'037c    0x14  Data  Gb  usbd_desc.o [6]
+USBD_GetConfig           0x801'2b21    0x38  Code  Lc  usbd_req.o [8]
+USBD_GetDescriptor       0x801'290f   0x10e  Code  Lc  usbd_req.o [8]
+USBD_GetLen              0x801'2d13    0x14  Code  Lc  usbd_req.o [8]
+USBD_GetStatus           0x801'2b59    0x30  Code  Lc  usbd_req.o [8]
+USBD_GetString           0x801'2cc5    0x4e  Code  Gb  usbd_req.o [8]
+USBD_Init                0x800'cc99    0x44  Code  Gb  usbd_core.o [8]
+USBD_IsoINIncomplete     0x800'cf6b     0xe  Code  Lc  usbd_core.o [8]
+USBD_IsoOUTIncomplete    0x800'cf79     0xe  Code  Lc  usbd_core.o [8]
+USBD_LangIDDesc         0x2000'0390     0x4  Data  Gb  usbd_desc.o [6]
+USBD_OTG_ISR_Handler     0x800'5bdd    0xd6  Code  Gb  usb_dcd_int.o [11]
+USBD_ParseSetupRequest   0x801'2c65    0x44  Code  Gb  usbd_req.o [8]
+USBD_Reset               0x800'cebd    0x30  Code  Lc  usbd_core.o [8]
+USBD_Resume              0x800'ceed    0x1e  Code  Lc  usbd_core.o [8]
+USBD_RunTestMode         0x800'cead     0xc  Code  Lc  usbd_core.o [8]
+USBD_SOF                 0x800'cf27    0x18  Code  Lc  usbd_core.o [8]
+USBD_SetAddress          0x801'2a1d    0x58  Code  Lc  usbd_req.o [8]
+USBD_SetCfg              0x800'cf3f    0x1c  Code  Gb  usbd_core.o [8]
+USBD_SetConfig           0x801'2a75    0xac  Code  Lc  usbd_req.o [8]
+USBD_SetConfig::cfgidx  0x2000'af8d     0x1  Data  Lc  usbd_req.o [8]
+USBD_SetFeature          0x801'2b89    0x92  Code  Lc  usbd_req.o [8]
+USBD_SetupStage          0x800'cce1    0x50  Code  Lc  usbd_core.o [8]
+USBD_StdDevReq           0x801'26cd    0x58  Code  Gb  usbd_req.o [8]
+USBD_StdEPReq            0x801'2775   0x19a  Code  Gb  usbd_req.o [8]
+USBD_StdItfReq           0x801'2725    0x50  Code  Gb  usbd_req.o [8]
+USBD_StrDesc            0x2000'9fb0   0x100  Data  Gb  usbd_desc.o [6]
+USBD_StringSerial       0x2000'0394    0x1c  Data  Gb  usbd_desc.o [6]
+USBD_Suspend             0x800'cf0b    0x1c  Code  Lc  usbd_core.o [8]
+USBD_USR_ConfigStrDescriptor
+                         0x801'6905    0x20  Code  Gb  usbd_desc.o [6]
+USBD_USR_DeviceConfigured
+                         0x800'1957     0x8  Code  Gb  usbd_usr.o [6]
+USBD_USR_DeviceConnected
+                         0x800'1969     0x8  Code  Gb  usbd_usr.o [6]
+USBD_USR_DeviceDescriptor
+                         0x801'68b5     0x8  Code  Gb  usbd_desc.o [6]
+USBD_USR_DeviceDisconnected
+                         0x800'1971     0x8  Code  Gb  usbd_usr.o [6]
+USBD_USR_DeviceReset     0x800'1945    0x12  Code  Gb  usbd_usr.o [6]
+USBD_USR_DeviceResumed   0x800'1967     0x2  Code  Gb  usbd_usr.o [6]
+USBD_USR_DeviceSuspended
+                         0x800'195f     0x8  Code  Gb  usbd_usr.o [6]
+USBD_USR_Init            0x800'1943     0x2  Code  Gb  usbd_usr.o [6]
+USBD_USR_InterfaceStrDescriptor
+                         0x801'6925    0x20  Code  Gb  usbd_desc.o [6]
+USBD_USR_LangIDStrDescriptor
+                         0x801'68bd     0x8  Code  Gb  usbd_desc.o [6]
+USBD_USR_ManufacturerStrDescriptor
+                         0x801'68e5    0x12  Code  Gb  usbd_desc.o [6]
+USBD_USR_ProductStrDescriptor
+                         0x801'68c5    0x20  Code  Gb  usbd_desc.o [6]
+USBD_USR_SerialStrDescriptor
+                         0x801'68f7     0xe  Code  Gb  usbd_desc.o [6]
+USBD_cdc_GetCfgDesc      0x801'6875     0x8  Code  Lc  usbd_cdc_core.o [6]
+USBD_cfg_status         0x2000'aef0     0x4  Data  Gb  usbd_req.o [8]
+USBD_default_cfg        0x2000'aeec     0x4  Data  Gb  usbd_req.o [8]
+USBD_ep_status          0x2000'aee8     0x4  Data  Gb  usbd_req.o [8]
+USB_OTG_BSP_EnableInterrupt
+                         0x801'2411    0x2a  Code  Gb  usb_bsp.o [6]
+USB_OTG_BSP_Init         0x801'23b1    0x5a  Code  Gb  usb_bsp.o [6]
+USB_OTG_BSP_mDelay       0x801'2451     0xe  Code  Gb  usb_bsp.o [6]
+USB_OTG_BSP_uDelay       0x801'243b    0x16  Code  Gb  usb_bsp.o [6]
+USB_OTG_CoreInit         0x800'c42f    0xb4  Code  Gb  usb_core.o [11]
+USB_OTG_CoreInitDev      0x800'c61b   0x16c  Code  Gb  usb_core.o [11]
+USB_OTG_CoreReset        0x800'c295    0x5e  Code  Lc  usb_core.o [11]
+USB_OTG_DisableGlobalInt
+                         0x800'c4fb    0x1a  Code  Gb  usb_core.o [11]
+USB_OTG_EP0Activate      0x800'c80d    0x50  Code  Gb  usb_core.o [11]
+USB_OTG_EP0StartXfer     0x800'cab3   0x100  Code  Gb  usb_core.o [11]
+USB_OTG_EP0_OutStart     0x800'cc63    0x36  Code  Gb  usb_core.o [11]
+USB_OTG_EPActivate       0x800'c85d    0x80  Code  Gb  usb_core.o [11]
+USB_OTG_EPClearStall     0x800'cbf1    0x3e  Code  Gb  usb_core.o [11]
+USB_OTG_EPDeactivate     0x800'c8dd    0x56  Code  Gb  usb_core.o [11]
+USB_OTG_EPSetStall       0x800'cbb3    0x3e  Code  Gb  usb_core.o [11]
+USB_OTG_EPStartXfer      0x800'c933   0x180  Code  Gb  usb_core.o [11]
+USB_OTG_EnableCommonInt
+                         0x800'c275    0x20  Code  Lc  usb_core.o [11]
+USB_OTG_EnableDevInt     0x800'c787    0x58  Code  Gb  usb_core.o [11]
+USB_OTG_EnableGlobalInt
+                         0x800'c4e3    0x18  Code  Gb  usb_core.o [11]
+USB_OTG_FlushRxFifo      0x800'c55d    0x40  Code  Gb  usb_core.o [11]
+USB_OTG_FlushTxFifo      0x800'c515    0x48  Code  Gb  usb_core.o [11]
+USB_OTG_GetDeviceSpeed   0x800'c7df    0x2e  Code  Gb  usb_core.o [11]
+USB_OTG_GetMode          0x800'c5dd     0xa  Code  Gb  usb_core.o [11]
+USB_OTG_InitDevSpeed     0x800'c60b    0x10  Code  Gb  usb_core.o [11]
+USB_OTG_IsDeviceMode     0x800'c5e7    0x14  Code  Gb  usb_core.o [11]
+USB_OTG_ReadCoreItr      0x800'c5fb    0x10  Code  Gb  usb_core.o [11]
+USB_OTG_ReadDevAllInEPItr
+                         0x800'cc53    0x10  Code  Gb  usb_core.o [11]
+USB_OTG_ReadDevAllOutEp_itr
+                         0x800'cc2f    0x10  Code  Gb  usb_core.o [11]
+USB_OTG_ReadDevOutEP_itr
+                         0x800'cc3f    0x14  Code  Gb  usb_core.o [11]
+USB_OTG_ReadPacket       0x800'c32d    0x28  Code  Gb  usb_core.o [11]
+USB_OTG_SelectCore       0x800'c355    0xda  Code  Gb  usb_core.o [11]
+USB_OTG_SetCurrentMode   0x800'c5a5    0x38  Code  Gb  usb_core.o [11]
+USB_OTG_WritePacket      0x800'c2f3    0x3a  Code  Gb  usb_core.o [11]
+USB_OTG_dev             0x2000'941c   0x5f4  Data  Gb  usbd_cdc_vcp.o [6]
+USB_Rx_Buffer           0x2000'a594    0x40  Data  Gb  usbd_cdc_core.o [6]
+USB_Tx_State            0x2000'af8c     0x1  Data  Gb  usbd_cdc_core.o [6]
+USR_cb                  0x2000'03b0    0x1c  Data  Gb  usbd_usr.o [6]
+USR_desc                0x2000'0360    0x1c  Data  Gb  usbd_desc.o [6]
+UsageFault_Handler       0x800'690d    0x40  Code  Gb  nvic.o [15]
+VCP_Ctrl                 0x800'62ed    0x84  Code  Lc  usbd_cdc_vcp.o [6]
+VCP_DataRx               0x800'63ad    0x2c  Code  Lc  usbd_cdc_vcp.o [6]
+VCP_DataTx               0x800'6371    0x3c  Code  Lc  usbd_cdc_vcp.o [6]
+VCP_DeInit               0x800'62e9     0x4  Code  Lc  usbd_cdc_vcp.o [6]
+VCP_Init                 0x800'62e5     0x4  Code  Lc  usbd_cdc_vcp.o [6]
+VCP_fops                0x2000'031c    0x14  Data  Gb  usbd_cdc_vcp.o [6]
+VL53L1_ClearInterruptAndStartMeasurement
+                         0x801'18d7    0x26  Code  Gb  vl53l1_api.o [10]
+VL53L1_DataInit          0x801'1031    0x84  Code  Gb  vl53l1_api.o [10]
+VL53L1_GetInterMeasurementPeriodMilliSeconds
+                         0x801'15a1    0x28  Code  Gb  vl53l1_api.o [10]
+VL53L1_GetLimitCheckEnable
+                         0x801'1659    0x28  Code  Gb  vl53l1_api.o [10]
+VL53L1_GetLimitCheckValue
+                         0x801'16d7    0x84  Code  Gb  vl53l1_api.o [10]
+VL53L1_GetMeasurementDataReady
+                         0x801'18fd     0xc  Code  Gb  vl53l1_api.o [10]
+VL53L1_GetMeasurementTimingBudgetMicroSeconds
+                         0x801'1479   0x10c  Code  Gb  vl53l1_api.o [10]
+VL53L1_GetRangingMeasurementData
+                         0x801'1b2f    0x42  Code  Gb  vl53l1_api.o [10]
+VL53L1_GetSequenceStepEnable
+                         0x801'175b     0xe  Code  Gb  vl53l1_api.o [10]
+VL53L1_GetTickCount      0x801'0f21     0xc  Code  Gb  vl53l1x.o [15]
+VL53L1_RdByte            0x801'0ee7    0x16  Code  Gb  vl53l1x.o [15]
+VL53L1_RdWord            0x801'0efd    0x24  Code  Gb  vl53l1x.o [15]
+VL53L1_ReadMulti         0x801'0ecd    0x1a  Code  Gb  vl53l1x.o [15]
+VL53L1_SetDistanceMode   0x801'1261    0xd6  Code  Gb  vl53l1_api.o [10]
+VL53L1_SetInterMeasurementPeriodMilliSeconds
+                         0x801'1585    0x1c  Code  Gb  vl53l1_api.o [10]
+VL53L1_SetLimitCheckEnable
+                         0x801'15fb    0x5e  Code  Gb  vl53l1_api.o [10]
+VL53L1_SetLimitCheckValue
+                         0x801'1681    0x56  Code  Gb  vl53l1_api.o [10]
+VL53L1_SetMeasurementTimingBudgetMicroSeconds
+                         0x801'1337   0x140  Code  Gb  vl53l1_api.o [10]
+VL53L1_SetPresetMode     0x801'11f3    0x6e  Code  Gb  vl53l1_api.o [10]
+VL53L1_StartMeasurement
+                         0x801'1769    0x98  Code  Gb  vl53l1_api.o [10]
+VL53L1_StaticInit        0x801'10b5    0x2a  Code  Gb  vl53l1_api.o [10]
+VL53L1_StopMeasurement   0x801'1801    0x1e  Code  Gb  vl53l1_api.o [10]
+VL53L1_WaitDeviceBooted
+                         0x801'10df    0x10  Code  Gb  vl53l1_api.o [10]
+VL53L1_WaitMs            0x801'0f2d     0xe  Code  Gb  vl53l1x.o [15]
+VL53L1_WaitUs            0x801'0f3b    0x14  Code  Gb  vl53l1x.o [15]
+VL53L1_WaitValueMaskEx   0x801'0f4f    0xd2  Code  Gb  vl53l1x.o [15]
+VL53L1_WriteMulti        0x801'0eb3    0x1a  Code  Gb  vl53l1x.o [15]
+VL53L1_calc_decoded_timeout_us
+                         0x801'5297    0x16  Code  Gb  vl53l1_core.o [10]
+VL53L1_calc_encoded_timeout
+                         0x801'5269    0x12  Code  Gb  vl53l1_core.o [10]
+VL53L1_calc_macro_period_us
+                         0x801'51c5    0x2c  Code  Gb  vl53l1_core.o [10]
+VL53L1_calc_pll_period_us
+                         0x801'655f     0xe  Code  Gb  vl53l1_core_support.o [10]
+VL53L1_calc_range_ignore_threshold
+                         0x801'51f1    0x68  Code  Gb  vl53l1_core.o [10]
+VL53L1_calc_timeout_mclks
+                         0x801'5259    0x10  Code  Gb  vl53l1_core.o [10]
+VL53L1_calc_timeout_register_values
+                         0x801'52ef    0xa0  Code  Gb  vl53l1_core.o [10]
+VL53L1_calc_timeout_us   0x801'527b    0x1c  Code  Gb  vl53l1_core.o [10]
+VL53L1_check_ll_driver_rd_state
+                         0x801'4f2f    0x5e  Code  Gb  vl53l1_core.o [10]
+VL53L1_clear_interrupt_and_enable_next_range
+                         0x801'452f    0x1c  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_config_low_power_auto_mode
+                         0x801'5451    0x22  Code  Gb  vl53l1_core.o [10]
+VL53L1_copy_rtn_good_spads_to_buffer
+                         0x801'5007    0xa2  Code  Gb  vl53l1_core.o [10]
+VL53L1_copy_sys_and_core_results_to_range_results
+                         0x801'454b   0x128  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_data_init         0x801'3ab9    0xcc  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_decode_row_col    0x801'6577    0x30  Code  Gb  vl53l1_core_support.o [10]
+VL53L1_decode_timeout    0x801'52d9    0x16  Code  Gb  vl53l1_core.o [10]
+VL53L1_decode_vcsel_period
+                         0x801'656d     0xa  Code  Gb  vl53l1_core_support.o [10]
+VL53L1_decode_zone_size
+                         0x801'53b1    0x10  Code  Gb  vl53l1_core.o [10]
+VL53L1_encode_row_col    0x801'538f    0x22  Code  Gb  vl53l1_core.o [10]
+VL53L1_encode_timeout    0x801'52ad    0x2c  Code  Gb  vl53l1_core.o [10]
+VL53L1_encode_zone_size
+                         0x801'53c1     0xc  Code  Gb  vl53l1_core.o [10]
+VL53L1_get_customer_nvm_managed
+                         0x801'5d55    0x36  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_get_device_results
+                         0x801'446f    0xc0  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_get_inter_measurement_period_ms
+                         0x801'3c6b    0x2a  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_get_lite_min_count_rate
+                         0x801'40b7     0xe  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_get_lite_sigma_threshold
+                         0x801'409d     0xe  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_get_measurement_results
+                         0x801'43b7    0xb8  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_get_mode_mitigation_roi
+                         0x801'3de9    0x48  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_get_nvm_copy_data
+                         0x801'6527    0x38  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_get_preset_mode_timing_cfg
+                         0x801'3e31    0x80  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_get_sequence_config_bit
+                         0x801'3d5f    0x3e  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_get_static_nvm_managed
+                         0x801'5bd5    0x32  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_get_timeouts_us   0x801'3cd5    0x8a  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_get_tuning_parm   0x801'4673   0x33c  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_get_user_zone     0x801'3dc3    0x26  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_i2c_decode_core_results
+                         0x801'61a3    0x7e  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_i2c_decode_customer_nvm_managed
+                         0x801'5cb3    0xa2  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_i2c_decode_debug_results
+                         0x801'6221   0x1b8  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_i2c_decode_int16_t
+                         0x801'512b    0x28  Code  Gb  vl53l1_core.o [10]
+VL53L1_i2c_decode_int32_t
+                         0x801'519f    0x26  Code  Gb  vl53l1_core.o [10]
+VL53L1_i2c_decode_nvm_copy_data
+                         0x801'63d9   0x14e  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_i2c_decode_static_nvm_managed
+                         0x801'5b75    0x60  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_i2c_decode_system_results
+                         0x801'6081   0x122  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_i2c_decode_uint16_t
+                         0x801'50db    0x1e  Code  Gb  vl53l1_core.o [10]
+VL53L1_i2c_decode_uint32_t
+                         0x801'5183    0x1c  Code  Gb  vl53l1_core.o [10]
+VL53L1_i2c_encode_customer_nvm_managed
+                         0x801'5c07    0xac  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_i2c_encode_dynamic_config
+                         0x801'5f8d    0x8a  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_i2c_encode_general_config
+                         0x801'5e6f    0x90  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_i2c_encode_int16_t
+                         0x801'50f9    0x32  Code  Gb  vl53l1_core.o [10]
+VL53L1_i2c_encode_static_config
+                         0x801'5d8b    0xe4  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_i2c_encode_static_nvm_managed
+                         0x801'5b15    0x60  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_i2c_encode_system_control
+                         0x801'6017    0x38  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_i2c_encode_timing_config
+                         0x801'5eff    0x8e  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_i2c_encode_uint16_t
+                         0x801'50a9    0x32  Code  Gb  vl53l1_core.o [10]
+VL53L1_i2c_encode_uint32_t
+                         0x801'5153    0x30  Code  Gb  vl53l1_core.o [10]
+VL53L1_init_and_start_range
+                         0x801'40eb   0x280  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_init_ll_driver_state
+                         0x801'4e6b    0x20  Code  Gb  vl53l1_core.o [10]
+VL53L1_init_offset_cal_config_struct
+                         0x801'5611    0x28  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_init_refspadchar_config_struct
+                         0x801'5555    0x28  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_init_ssc_config_struct
+                         0x801'557d    0x22  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_init_tuning_parm_storage_struct
+                         0x801'5639    0xb0  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_init_version      0x801'4e51    0x1a  Code  Gb  vl53l1_core.o [10]
+VL53L1_init_xtalk_config_struct
+                         0x801'559f    0x72  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_is_new_data_ready
+                         0x801'49af    0x4a  Code  Gb  vl53l1_wait.o [10]
+VL53L1_low_power_auto_data_init
+                         0x801'53cd    0x3e  Code  Gb  vl53l1_core.o [10]
+VL53L1_low_power_auto_data_stop_range
+                         0x801'540b    0x46  Code  Gb  vl53l1_core.o [10]
+VL53L1_low_power_auto_setup_manual_calibration
+                         0x801'5473    0x4e  Code  Gb  vl53l1_core.o [10]
+VL53L1_low_power_auto_update_DSS
+                         0x801'54c1    0x94  Code  Gb  vl53l1_core.o [10]
+VL53L1_poll_for_boot_completion
+                         0x801'49f9    0x48  Code  Gb  vl53l1_wait.o [10]
+VL53L1_preset_mode_low_power_auto_long_ranging
+                         0x801'5a85    0x2e  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_preset_mode_low_power_auto_ranging
+                         0x801'5a29    0x2e  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_preset_mode_low_power_auto_short_ranging
+                         0x801'5a57    0x2e  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_preset_mode_olt   0x801'5af5    0x20  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_preset_mode_singleshot_ranging
+                         0x801'5ab3    0x42  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_preset_mode_standard_ranging
+                         0x801'56e9   0x178  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_preset_mode_standard_ranging_long_range
+                         0x801'58ad    0x4c  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_preset_mode_standard_ranging_mm1_cal
+                         0x801'58f9    0x2c  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_preset_mode_standard_ranging_mm2_cal
+                         0x801'5925    0x2c  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_preset_mode_standard_ranging_short_range
+                         0x801'5861    0x4c  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_preset_mode_timed_ranging
+                         0x801'5951    0x48  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_preset_mode_timed_ranging_long_range
+                         0x801'59e1    0x48  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_preset_mode_timed_ranging_short_range
+                         0x801'5999    0x48  Code  Gb  vl53l1_api_preset_modes.o [10]
+VL53L1_read_p2p_data     0x801'3b85    0xbe  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_set_inter_measurement_period_ms
+                         0x801'3c43    0x28  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_set_lite_min_count_rate
+                         0x801'40c5     0xc  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_set_lite_sigma_threshold
+                         0x801'40ab     0xc  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_set_preset_mode   0x801'3eb1   0x1ec  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_set_system_control
+                         0x801'604f    0x32  Code  Gb  vl53l1_register_funcs.o [10]
+VL53L1_set_timeouts_us   0x801'3c95    0x40  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_set_user_zone     0x801'3d9d    0x26  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_set_vhv_loopbound
+                         0x801'40d1    0x1a  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_stop_range        0x801'436b    0x4c  Code  Gb  vl53l1_api_core.o [10]
+VL53L1_update_ll_driver_cfg_state
+                         0x801'4f8d    0x7a  Code  Gb  vl53l1_core.o [10]
+VL53L1_update_ll_driver_rd_state
+                         0x801'4e8b    0xa4  Code  Gb  vl53l1_core.o [10]
+WWDG_IRQHandler          0x801'7445          Code  Wk  startup_stm32f411xe.o [1]
+_I2CBuffer              0x2000'ad34     0x8  Data  Gb  vl53l1x.o [15]
+_LC                      0x800'e821     0x6  Code  Lc  xprintflarge_nomb.o [18]
+_LitobLargeNoMb          0x800'f331   0x114  Code  Lc  xprintflarge_nomb.o [18]
+_PrintfLargeNoMb         0x800'e827   0xb04  Code  Gb  xprintflarge_nomb.o [18]
+_Prout                   0x801'7195    0x16  Code  Gb  xprout.o [18]
+_PutcharsLargeNoMb       0x800'f4a1    0x2e  Code  Lc  xprintflarge_nomb.o [18]
+__aeabi_cdcmple          0x800'a349          Code  Gb  DblCmpLe.o [19]
+__aeabi_cdrcmple         0x800'a37d          Code  Gb  DblCmpGe.o [19]
+__aeabi_d2f              0x800'410d          Code  Gb  DblToFlt.o [19]
+__aeabi_d2iz             0x801'21a9          Code  Gb  DblToS32.o [19]
+__aeabi_d2uiz            0x801'3831          Code  Gb  DblToU32.o [19]
+__aeabi_dadd             0x800'f869          Code  Gb  DblAddSub.o [19]
+__aeabi_ddiv             0x801'35e9          Code  Gb  DblDiv.o [19]
+__aeabi_dmul             0x800'3f61          Code  Gb  DblMul.o [19]
+__aeabi_dsub             0x800'f9e5          Code  Gb  DblAddSub.o [19]
+__aeabi_f2d              0x800'a151          Code  Gb  FltToDbl.o [19]
+__aeabi_i2d              0x800'3f3d          Code  Gb  S32ToDbl.o [19]
+__aeabi_l2f              0x800'98f9          Code  Gb  S64ToFlt.o [19]
+__aeabi_ldiv0            0x800'fac9          Code  Gb  I64DivZer.o [20]
+__aeabi_ldivmod          0x800'9685          Code  Gb  I64DivMod.o [20]
+__aeabi_memcpy           0x800'3c99          Code  Gb  ABImemcpy.o [20]
+__aeabi_memcpy4          0x800'3cb9          Code  Gb  ABImemcpy.o [20]
+__aeabi_memcpy8          0x800'3cb9          Code  Gb  ABImemcpy.o [20]
+__aeabi_memset           0x800'961d          Code  Gb  ABImemset.o [20]
+__aeabi_ui2d             0x801'218d          Code  Gb  U32ToDbl.o [19]
+__aeabi_uldivmod         0x800'96c9          Code  Gb  I64DivMod.o [20]
+__cmain                  0x801'7001          Code  Gb  cmain.o [20]
+__exit                   0x801'65c5    0x14  Code  Gb  exit.o [21]
+__iar_Exp32              0x801'389d   0x1ac  Code  Gb  iar_Exp32.o [19]
+__iar_Fail_s             0x801'34a9    0x1c  Code  Gb  xfail_s.o [18]
+__iar_Memchr             0x801'3521          Code  Gb  memchr.o [20]
+__iar_Memset             0x800'961d          Code  Gb  ABImemset.o [20]
+__iar_Memset_word        0x800'9625          Code  Gb  ABImemset.o [20]
+__iar_Sin32              0x800'dc6d   0x18c  Code  Lc  cos_sin32.o [19]
+__iar_Strchr             0x801'3491          Code  Gb  strchr.o [20]
+__iar_asin32             0x800'dba5          Code  Gb  asinf.o [19]
+__iar_atan2_32           0x800'dc01          Code  Gb  atan2f.o [19]
+__iar_cos32              0x800'de39     0x4  Code  Gb  cos_sin32.o [19]
+__iar_cos_medium32       0x800'de39     0x4  Code  Gb  cos_sin32.o [19]
+__iar_cos_mediumf        0x800'de39     0x4  Code  Gb  cos_sin32.o [19]
+__iar_data_init3         0x801'6dd5    0x28  Code  Gb  data_init.o [20]
+__iar_frexp              0x801'3585          Code  Gb  frexp.o [19]
+__iar_frexp32            0x801'3855          Code  Gb  frexpf.o [19]
+__iar_frexpf             0x801'3869          Code  Gb  frexpf.o [19]
+__iar_frexpl             0x801'3585          Code  Gb  frexp.o [19]
+__iar_init_vfp           0x801'6f1d          Code  Gb  fpinit_M.o [19]
+__iar_ldexp32            0x801'4d8d          Code  Gb  ldexpf.o [19]
+__iar_lz77_init_single3
+                         0x800'3d3f    0x7e  Code  Gb  lz77_init_single.o [20]
+__iar_pow32              0x800'f53d   0x2f0  Code  Gb  pow32.o [19]
+__iar_pow_medium32       0x800'f53d   0x2f0  Code  Gb  pow32.o [19]
+__iar_pow_mediumf        0x800'f53d   0x2f0  Code  Gb  pow32.o [19]
+__iar_program_start      0x801'7089          Code  Gb  cstartup_M.o [20]
+__iar_scalbln32          0x801'4d8d          Code  Gb  ldexpf.o [19]
+__iar_scalbn32           0x801'4d8d          Code  Gb  ldexpf.o [19]
+__iar_sin32              0x800'de3d     0x4  Code  Gb  cos_sin32.o [19]
+__iar_sin_medium32       0x800'de3d     0x4  Code  Gb  cos_sin32.o [19]
+__iar_sin_mediumf        0x800'de3d     0x4  Code  Gb  cos_sin32.o [19]
+__iar_softfp___iar_frexp64
+                         0x801'3579          Code  Gb  frexp.o [19]
+__iar_softfp_frexp       0x801'3579          Code  Gb  frexp.o [19]
+__iar_softfp_frexpl      0x801'3579          Code  Gb  frexp.o [19]
+__iar_sqrt32             0x800'9955          Code  Gb  sqrtf.o [19]
+__iar_tan32              0x800'df1d   0x1a4  Code  Gb  tan32.o [19]
+__iar_tan_medium32       0x800'df1d   0x1a4  Code  Gb  tan32.o [19]
+__iar_tan_mediumf        0x800'df1d   0x1a4  Code  Gb  tan32.o [19]
+__iar_xatanf             0x801'31e1          Code  Gb  xatanf.o [19]
+__iar_zero_init3         0x801'6d11    0x38  Code  Gb  zero_init3.o [20]
+__low_level_init         0x801'701f     0x4  Code  Gb  low_level_init.o [18]
+__vector_table           0x800'0000          Data  Gb  startup_stm32f411xe.o [1]
+__write                  0x801'6d7d    0x30  Code  Gb  usart.o [9]
+_call_main               0x801'700d          Code  Gb  cmain.o [20]
+_exit                    0x801'7029          Code  Gb  cexit.o [20]
+abort                    0x801'4d85     0x6  Code  Gb  abort.o [18]
+absModeTimes            0x2000'af3c     0x2  Data  Lc  stabilizer.o [13]
+accLpf                  0x2000'a2e8    0x54  Data  Lc  sensors.o [13]
+accRaw                  0x2000'ad1c     0x8  Data  Lc  sensors.o [13]
+accScale                0x2000'0248     0x4  Data  Lc  sensors.o [13]
+accScaleSum             0x2000'ae00     0x4  Data  Lc  sensors.o [13]
+accelerometerDataQueue  0x2000'ae04     0x4  Data  Lc  sensors.o [13]
+activeSeq               0x2000'ab70    0x14  Data  Lc  ledseq.o [17]
+actualThrust            0x2000'ae48     0x4  Data  Lc  state_control.o [13]
+adcValue                0x2000'ab98    0x14  Data  Lc  module_detect.o [15]
+adjustPosXYTime         0x2000'af58     0x1  Data  Lc  commander.o [17]
+allLedDone              0x2000'af08     0x4  Data  Lc  ws2812.o [15]
+anomalDetec              0x800'8661    0xa4  Code  Gb  anomal_detec.o [13]
+applyAxis3fLpf           0x800'297d    0x3e  Code  Lc  sensors.o [13]
+applyDeadbandf           0x800'9cf9    0x44  Code  Gb  maths.o [7]
+asinf                    0x800'dba5          Code  Gb  asinf.o [19]
+assertFail               0x800'53ad    0x5c  Code  Gb  debug_assert.o [7]
+atan2f                   0x800'dc01          Code  Gb  atan2f.o [19]
+atkpCheckSum             0x800'0e51    0x26  Code  Lc  atkp.o [17]
+atkpInit                 0x800'15c5    0x30  Code  Gb  atkp.o [17]
+atkpPacketDispatch       0x800'182b    0x4e  Code  Lc  radiolink.o [17]
+atkpReceiveAnl           0x800'0e79   0x71e  Code  Lc  atkp.o [17]
+atkpReceivePacketBlocking
+                         0x800'15f5    0x44  Code  Gb  atkp.o [17]
+atkpRxAnlTask            0x800'15a9    0x1c  Code  Gb  atkp.o [17]
+atkpSendPacket           0x800'0199    0x1a  Code  Lc  atkp.o [17]
+atkpSendPeriod           0x800'0b09   0x338  Code  Lc  atkp.o [17]
+atkpSendPeriod::count_ms
+                        0x2000'03fc     0x2  Data  Lc  atkp.o [17]
+atkpTxTask               0x800'1597    0x12  Code  Gb  atkp.o [17]
+attitudeAnglePID         0x800'37cd    0x7a  Code  Gb  attitude_pid.o [13]
+attitudeControlInit      0x800'368d    0xe8  Code  Gb  attitude_pid.o [13]
+attitudeControlTest      0x800'3775     0x4  Code  Gb  attitude_pid.o [13]
+attitudeControllerResetPitchAttitudePID
+                         0x800'3851     0xa  Code  Gb  attitude_pid.o [13]
+attitudeControllerResetRollAttitudePID
+                         0x800'3847     0xa  Code  Gb  attitude_pid.o [13]
+attitudeDesired         0x2000'ac98    0x10  Data  Lc  state_control.o [13]
+attitudeInduceEffect     0x800'a499   0x3da  Code  Lc  ledring12.o [14]
+attitudePIDwriteToConfigParam
+                         0x800'388d    0x58  Code  Gb  attitude_pid.o [13]
+attitudeRatePID          0x800'3779    0x52  Code  Gb  attitude_pid.o [13]
+attitudeResetAllPID      0x800'385b    0x28  Code  Gb  attitude_pid.o [13]
+bDeviceState            0x2000'af8e     0x1  Data  Gb  usbd_usr.o [6]
+baroLast                0x2000'ae40     0x4  Data  Lc  stabilizer.o [13]
+baroType                0x2000'af7f     0x1  Data  Gb  sensors.o [13]
+baroVelLpf              0x2000'ae44     0x4  Data  Lc  stabilizer.o [13]
+barometerDataQueue      0x2000'ae10     0x4  Data  Lc  sensors.o [13]
+baseAcc                 0x2000'0234     0xc  Data  Lc  sensfusion6.o [13]
+batteryLowTimeStamp     0x2000'addc     0x4  Data  Lc  pm.o [17]
+batteryVoltage          0x2000'add4     0x4  Data  Lc  pm.o [17]
+batteryVoltageMax       0x2000'add8     0x4  Data  Lc  pm.o [17]
+batteryVoltageMin       0x2000'021c     0x4  Data  Lc  pm.o [17]
+binkLED                  0x800'a9c1    0xbc  Code  Lc  ledring12.o [14]
+binkLED::tic            0x2000'ada8     0x4  Data  Lc  ledring12.o [14]
+black                    0x801'7430     0x4  Data  Lc  ledring12.o [14]
+blackEffect              0x800'a3b1    0x3c  Code  Lc  ledring12.o [14]
+blue                     0x801'7434     0x4  Data  Lc  ledring12.o [14]
+blueRing                 0x801'6e20    0x24  Data  Lc  ledring12.o [14]
+bmp280Cal               0x2000'aad8    0x1c  Data  Gb  bmp280.o [15]
+bmp280CompensateP        0x800'908d   0x194  Code  Gb  bmp280.o [15]
+bmp280CompensateT        0x800'9047    0x46  Code  Gb  bmp280.o [15]
+bmp280ID                0x2000'af4f     0x1  Data  Lc  bmp280.o [15]
+bmp280Init               0x800'8fcd    0x7a  Code  Gb  bmp280.o [15]
+bmp280PressureToAltitude
+                         0x800'9221    0x3c  Code  Gb  bmp280.o [15]
+breathingLED             0x800'aaa9   0x144  Code  Lc  ledring12.o [14]
+breathingLED::brightness
+                        0x2000'adac     0x4  Data  Lc  ledring12.o [14]
+breathingLED::dir       0x2000'af67     0x1  Data  Lc  ledring12.o [14]
+breathingLED::kind      0x2000'0401     0x1  Data  Lc  ledring12.o [14]
+buffer                  0x2000'ac48    0x10  Data  Lc  mpu6500.o [15]
+buffer                  0x2000'aa98    0x20  Data  Lc  sensors.o [13]
+calBaseAcc               0x800'6a3d   0x11e  Code  Lc  sensfusion6.o [13]
+calBaseAcc::accZMax     0x2000'0244     0x4  Data  Lc  sensfusion6.o [13]
+calBaseAcc::accZMin     0x2000'0240     0x4  Data  Lc  sensfusion6.o [13]
+calBaseAcc::cnt         0x2000'af38     0x2  Data  Lc  sensfusion6.o [13]
+calBaseAcc::sumAcc      0x2000'acc4     0xc  Data  Lc  sensfusion6.o [13]
+cdcCmd                  0x2000'02a0     0x4  Data  Lc  usbd_cdc_core.o [6]
+cdcLen                  0x2000'aed8     0x4  Data  Lc  usbd_cdc_core.o [6]
+colorRing                0x801'6e68    0x24  Data  Lc  ledring12.o [14]
+colorSpinEffect          0x800'aca9    0xba  Code  Lc  ledring12.o [14]
+colorTest                0x800'a3ed    0xac  Code  Lc  ledring12.o [14]
+color_led               0x2000'af14     0x4  Data  Lc  ws2812.o [15]
+commInit                 0x801'4c1d    0x18  Code  Gb  comm.o [17]
+commTest                 0x801'4c35    0x18  Code  Gb  comm.o [17]
+commander               0x2000'af54     0x1  Data  Lc  commander.o [17]
+commanderDropToGround    0x800'711f    0x30  Code  Lc  commander.o [17]
+commanderGetSetpoint     0x800'74f1   0x35a  Code  Gb  commander.o [17]
+commanderGetSetpoint::maxAccZ
+                        0x2000'ad64     0x4  Data  Lc  commander.o [17]
+commanderLevelRPY        0x800'710d    0x12  Code  Lc  commander.o [17]
+configParam             0x2000'a178    0xa0  Data  Gb  config_param.o [16]
+configParamCksum         0x800'34ad    0x26  Code  Lc  config_param.o [16]
+configParamDefault      0x2000'000c    0xa0  Data  Lc  config_param.o [16]
+configParamGiveSemaphore
+                         0x800'35f5    0x12  Code  Gb  config_param.o [16]
+configParamInit          0x800'34d3    0xd4  Code  Gb  config_param.o [16]
+configParamTask          0x800'35a7    0x48  Code  Gb  config_param.o [16]
+configParamTest          0x800'35ef     0x6  Code  Gb  config_param.o [16]
+consoleInit              0x801'4c51    0x3a  Code  Gb  console.o [17]
+consolePutchar           0x801'4c91    0xaa  Code  Gb  console.o [17]
+consolePutcharFromISR    0x801'4d3b    0x34  Code  Gb  console.o [17]
+consoleTest              0x801'4c8b     0x6  Code  Gb  console.o [17]
+constrainf               0x800'9d3d    0x22  Code  Gb  maths.o [7]
+control                 0x2000'ac88    0x10  Data  Lc  stabilizer.o [13]
+cosf                     0x800'de39     0x4  Code  Gb  cos_sin32.o [19]
+count                   0x2000'af96     0x1  Data  Lc  vl53lxx.o [14]
+ctrlDataUpdate           0x800'714f   0x16c  Code  Lc  commander.o [17]
+ctrlDataUpdate::lpfVal  0x2000'0004     0x4  Data  Lc  commander.o [17]
+ctrlValLpf              0x2000'ab10    0x18  Data  Lc  commander.o [17]
+currentAngle            0x2000'ad80     0x4  Data  Lc  flip.o [13]
+currentMotion           0x2000'acb8     0xc  Data  Gb  optical_flow.o [14]
+currentRate             0x2000'ad7c     0x4  Data  Lc  flip.o [13]
+current_led             0x2000'af0c     0x4  Data  Lc  ws2812.o [15]
+dataIndexIsr            0x2000'af88     0x1  Data  Lc  uart_syslink.o [15]
+dataSizeIsr             0x2000'af89     0x1  Data  Lc  uart_syslink.o [15]
+deckBus                 0x2000'0114    0x64  Data  Gb  i2c_drv.o [15]
+deckBusDef               0x801'6b60    0x50  Data  Lc  i2c_drv.o [15]
+delay_init               0x800'de41    0x38  Code  Gb  delay.o [9]
+delay_ms                 0x800'deaf    0x42  Code  Gb  delay.o [9]
+delay_us                 0x800'de79    0x36  Code  Gb  delay.o [9]
+delay_xms                0x800'df05    0x18  Code  Gb  delay.o [9]
+desiredVelZ             0x2000'00ac     0x4  Data  Lc  flip.o [13]
+detecFreeFall            0x800'8595    0x62  Code  Lc  anomal_detec.o [13]
+detecFreeFall::cnt      0x2000'af1e     0x2  Data  Lc  anomal_detec.o [13]
+detecTumbled             0x800'85f9    0x68  Code  Lc  anomal_detec.o [13]
+detecTumbled::cnt       0x2000'af20     0x2  Data  Lc  anomal_detec.o [13]
+dev                     0x2000'9a10   0x3a0  Data  Gb  vl53l1x.o [15]
+devAddr                 0x2000'af4e     0x1  Data  Lc  bmp280.o [15]
+devAddr                 0x2000'af6d     0x1  Data  Lc  mpu6500.o [15]
+devAddr                 0x2000'af82     0x1  Data  Lc  spl06.o [15]
+dmaBuffer               0x2000'a554    0x40  Data  Lc  uart_syslink.o [15]
+dmaBuffer0              0x2000'a948    0x30  Data  Gb  ws2812.o [15]
+dmaBuffer1              0x2000'a978    0x30  Data  Gb  ws2812.o [15]
+dmaIsPaused             0x2000'af8b     0x1  Data  Lc  uart_syslink.o [15]
+doubleSpinEffect         0x800'ae51    0xb2  Code  Lc  ledring12.o [14]
+doubleSpinEffect::step  0x2000'adb0     0x4  Data  Lc  ledring12.o [14]
+doubleSpinEffect::sub1  0x2000'a9a8    0x24  Data  Lc  ledring12.o [14]
+doubleSpinEffect::sub2  0x2000'a9cc    0x24  Data  Lc  ledring12.o [14]
+effect                  0x2000'01b4     0x4  Data  Gb  ledring12.o [14]
+effectsFct              0x2000'01d8    0x2c  Data  Gb  ledring12.o [14]
+errorPosX               0x2000'ad58     0x4  Data  Lc  commander.o [17]
+errorPosY               0x2000'ad5c     0x4  Data  Lc  commander.o [17]
+errorPosZ               0x2000'ad60     0x4  Data  Lc  commander.o [17]
+estRstAll                0x800'3075     0x8  Code  Gb  state_estimator.o [13]
+estRstHeight             0x800'306d     0x8  Code  Gb  state_estimator.o [13]
+estimator               0x2000'025c    0x34  Data  Lc  state_estimator.o [13]
+exInt                   0x2000'ade4     0x4  Data  Gb  sensfusion6.o [13]
+exit                     0x801'7023     0x4  Code  Gb  exit.o [18]
+expModuleDetect          0x800'66c5    0x64  Code  Lc  module_mgt.o [14]
+expModuleDetect::cnt    0x2000'af6b     0x1  Data  Lc  module_mgt.o [14]
+expModuleDriverInit      0x800'd27d   0x100  Code  Gb  module_detect.o [15]
+expModuleMgtTask         0x800'6729    0x38  Code  Gb  module_mgt.o [14]
+expModulePower           0x800'667b    0x4a  Code  Gb  module_mgt.o [14]
+extiInit                 0x801'4a41    0x86  Code  Gb  exti.o [15]
+extiInit::NVIC_InitStructure
+                        0x2000'ad78     0x4  Data  Lc  exti.o [15]
+eyInt                   0x2000'ade8     0x4  Data  Gb  sensfusion6.o [13]
+ezInt                   0x2000'adec     0x4  Data  Gb  sensfusion6.o [13]
+fac_ms                  0x2000'af24     0x2  Data  Lc  delay.o [9]
+fac_us                  0x2000'ad74     0x4  Data  Lc  delay.o [9]
+fastAdjustPosZ           0x800'1c1d    0xac  Code  Lc  stabilizer.o [13]
+fillLed                  0x800'd681    0x5e  Code  Lc  ws2812.o [15]
+flashlight               0x800'aa7d    0x2a  Code  Lc  ledring12.o [14]
+flightCtrldataCache      0x800'734d    0x86  Code  Gb  commander.o [17]
+flipDir                 0x2000'af5f     0x1  Data  Gb  flip.o [13]
+flipState               0x2000'af5d     0x1  Data  Lc  flip.o [13]
+flyable                 0x2000'af4d     0x1  Data  Gb  atkp.o [17]
+flyerAutoLand            0x800'73d5   0x102  Code  Gb  commander.o [17]
+flyerAutoLand::lowThrustCnt
+                        0x2000'af55     0x1  Data  Lc  commander.o [17]
+flyerAutoLand::stateVelLpf
+                        0x2000'0008     0x4  Data  Lc  commander.o [17]
+flyerFlipCheck           0x800'8099   0x490  Code  Gb  flip.o [13]
+flyerFlipCheck::deltaThrust
+                        0x2000'ad90     0x4  Data  Lc  flip.o [13]
+flyerFlipCheck::exitFlipCnt
+                        0x2000'af30     0x2  Data  Lc  flip.o [13]
+flyerFlipCheck::flipThrust
+                        0x2000'af28     0x2  Data  Lc  flip.o [13]
+flyerFlipCheck::flipThrustMax
+                        0x2000'af32     0x2  Data  Lc  flip.o [13]
+flyerFlipCheck::flipTimeout
+                        0x2000'af2e     0x2  Data  Lc  flip.o [13]
+flyerFlipCheck::pitchTemp
+                        0x2000'ad84     0x4  Data  Lc  flip.o [13]
+flyerFlipCheck::reverTime
+                        0x2000'af2c     0x2  Data  Lc  flip.o [13]
+flyerFlipCheck::rollTemp
+                        0x2000'ad88     0x4  Data  Lc  flip.o [13]
+flyerFlipCheck::tempThrust
+                        0x2000'af2a     0x2  Data  Lc  flip.o [13]
+flyerFlipCheck::yawTemp
+                        0x2000'ad8c     0x4  Data  Lc  flip.o [13]
+frexpf                   0x801'3855          Code  Gb  frexpf.o [19]
+fstate                  0x2000'af5e     0x1  Data  Gb  flip.o [13]
+fullMsg                  0x801'73d4     0x8  Data  Lc  console.o [17]
+fusedHeight             0x2000'ae4c     0x4  Data  Lc  state_estimator.o [13]
+fusedHeightLpf          0x2000'ae50     0x4  Data  Lc  state_estimator.o [13]
+getAltholdThrust         0x800'3baf     0x8  Code  Gb  position_pid.o [13]
+getAttitudeData          0x800'1db3    0x20  Code  Gb  stabilizer.o [13]
+getBaroData              0x800'1dd3     0x8  Code  Gb  stabilizer.o [13]
+getCommanderCtrlMode     0x800'7871     0xa  Code  Gb  commander.o [17]
+getCommanderKeyFlight    0x800'78a1     0xe  Code  Gb  commander.o [17]
+getCommanderKeyland      0x800'78bb     0xe  Code  Gb  commander.o [17]
+getFusedHeight           0x800'3065     0x8  Code  Gb  state_estimator.o [13]
+getIsBaroPresent         0x800'29f1     0x6  Code  Gb  sensors.o [13]
+getIsCalibrated          0x800'70b3     0x6  Code  Gb  sensfusion6.o [13]
+getIsLowpower            0x800'3287     0x6  Code  Gb  pm.o [17]
+getIsMPU9250Present      0x800'29e5     0x8  Code  Gb  sensors.o [13]
+getModuleDriverID        0x800'd37d    0xec  Code  Gb  module_detect.o [15]
+getModuleID              0x800'6675     0x6  Code  Gb  module_mgt.o [14]
+getMotorPWM              0x800'347f     0xc  Code  Gb  power_control.o [13]
+getOpDataState           0x800'8039     0x8  Code  Gb  optical_flow.o [14]
+getOpFlowData            0x800'7dc5   0x1aa  Code  Gb  optical_flow.o [14]
+getOpFlowData::cnt      0x2000'af72     0x1  Data  Lc  optical_flow.o [14]
+getPrio                  0x800'5b59    0x1e  Code  Lc  ledseq.o [17]
+getSensorData            0x800'1ddb     0xc  Code  Gb  stabilizer.o [13]
+getSensorRawData         0x800'29c1    0x24  Code  Gb  sensors.o [13]
+getStateData             0x800'1de7    0x2c  Code  Gb  stabilizer.o [13]
+getSysTickCnt            0x800'67a3    0x16  Code  Gb  nvic.o [15]
+getusbConnectState       0x800'1979     0x6  Code  Gb  usbd_usr.o [6]
+glowstep                0x2000'01d4     0x4  Data  Lc  ledring12.o [14]
+gyroBias                0x2000'acd0     0xc  Data  Lc  sensors.o [13]
+gyroBiasFound           0x2000'af7a     0x1  Data  Lc  sensors.o [13]
+gyroBiasRunning         0x2000'7c08  0x1814  Data  Gb  sensors.o [13]
+gyroDataQueue           0x2000'ae08     0x4  Data  Lc  sensors.o [13]
+gyroInduceEffect         0x800'a881   0x140  Code  Lc  ledring12.o [14]
+gyroInduceEffect::brightness
+                        0x2000'af66     0x1  Data  Lc  ledring12.o [14]
+gyroInduceEffect::sensorData
+                        0x2000'a3e0    0x4c  Data  Lc  ledring12.o [14]
+gyroLpf                 0x2000'a33c    0x54  Data  Lc  sensors.o [13]
+gyroRaw                 0x2000'ad14     0x8  Data  Lc  sensors.o [13]
+headlightEnable         0x2000'0400     0x1  Data  Lc  ledring12.o [14]
+headlight_test_counter  0x2000'af64     0x1  Data  Lc  ledring12.o [14]
+i2cNotifyClient          0x800'e14f    0x28  Code  Lc  i2c_drv.o [15]
+i2cTryNextMessage        0x800'e133    0x1c  Code  Lc  i2c_drv.o [15]
+i2cdevInit               0x800'8951     0xa  Code  Gb  i2cdev.o [15]
+i2cdevRead               0x800'89b7    0x2e  Code  Gb  i2cdev.o [15]
+i2cdevReadBits           0x800'896b    0x4c  Code  Gb  i2cdev.o [15]
+i2cdevReadByte           0x800'895b    0x10  Code  Gb  i2cdev.o [15]
+i2cdevWrite              0x800'8ac1    0x2e  Code  Gb  i2cdev.o [15]
+i2cdevWriteBit           0x800'89f7    0x60  Code  Gb  i2cdev.o [15]
+i2cdevWriteBits          0x800'8a57    0x6a  Code  Gb  i2cdev.o [15]
+i2cdevWriteByte          0x800'89e5    0x12  Code  Gb  i2cdev.o [15]
+i2cdrvClearDMA           0x800'e731    0x3c  Code  Lc  i2c_drv.o [15]
+i2cdrvCreateMessageIntAddr
+                         0x800'e445    0x20  Code  Gb  i2c_drv.o [15]
+i2cdrvDmaIsrHandler      0x800'e76d    0x54  Code  Lc  i2c_drv.o [15]
+i2cdrvDmaSetupBus        0x800'e17f    0x76  Code  Lc  i2c_drv.o [15]
+i2cdrvErrorIsrHandler    0x800'e69b    0x96  Code  Lc  i2c_drv.o [15]
+i2cdrvEventIsrHandler    0x800'e4c7   0x1d4  Code  Lc  i2c_drv.o [15]
+i2cdrvInit               0x800'e43d     0x8  Code  Gb  i2c_drv.o [15]
+i2cdrvInitBus            0x800'e1f5   0x158  Code  Lc  i2c_drv.o [15]
+i2cdrvMessageTransfer    0x800'e465    0x62  Code  Gb  i2c_drv.o [15]
+i2cdrvRoughLoopDelay     0x800'e0c1    0x22  Code  Lc  i2c_drv.o [15]
+i2cdrvStartTransfer      0x800'e0e3    0x50  Code  Lc  i2c_drv.o [15]
+i2cdrvTryToRestartBus    0x800'e177     0x8  Code  Lc  i2c_drv.o [15]
+i2cdrvdevUnlockBus       0x800'e34d    0xf0  Code  Lc  i2c_drv.o [15]
+imuComputeRotationMatrix
+                         0x800'6b5b   0x102  Code  Gb  sensfusion6.o [13]
+imuTransformVectorBodyToEarth
+                         0x800'6f2d    0xce  Code  Gb  sensfusion6.o [13]
+imuTransformVectorEarthToBody
+                         0x800'6ffb    0x88  Code  Gb  sensfusion6.o [13]
+imuUpdate                0x800'6c65   0x2c4  Code  Gb  sensfusion6.o [13]
+inValidCnt              0x2000'af98     0x1  Data  Lc  vl53lxx.o [14]
+inavFilterCorrectPos     0x800'2ac3    0x36  Code  Lc  state_estimator.o [13]
+inavFilterCorrectVel     0x800'2af9    0x1e  Code  Lc  state_estimator.o [13]
+inavFilterPredict        0x800'2a79    0x4a  Code  Lc  state_estimator.o [13]
+initHigh                0x2000'af56     0x1  Data  Lc  commander.o [17]
+initialDMACount         0x2000'aec0     0x4  Data  Lc  uart_syslink.o [15]
+invSqrt                  0x800'7083    0x30  Code  Lc  sensfusion6.o [13]
+io_timeout              0x2000'af40     0x2  Data  Lc  vl53l0x.o [15]
+isAdjustingPosXY        0x2000'03fe     0x1  Data  Lc  commander.o [17]
+isAdjustingPosZ         0x2000'af57     0x1  Data  Lc  commander.o [17]
+isBaroPresent           0x2000'af7e     0x1  Data  Lc  sensors.o [13]
+isConfigParamOK         0x2000'af5a     0x1  Data  Lc  config_param.o [16]
+isEnableVl53lxx         0x2000'0405     0x1  Data  Gb  vl53lxx.o [14]
+isExitFlip              0x2000'03ff     0x1  Data  Gb  flip.o [13]
+isGravityCalibrated     0x2000'af79     0x1  Data  Gb  sensfusion6.o [13]
+isInit                  0x2000'af4c     0x1  Data  Gb  atkp.o [17]
+isInit                  0x2000'af50     0x1  Data  Lc  bmp280.o [15]
+isInit                  0x2000'af51     0x1  Data  Lc  comm.o [17]
+isInit                  0x2000'af59     0x1  Data  Lc  config_param.o [16]
+isInit                  0x2000'af5b     0x1  Data  Lc  console.o [17]
+isInit                  0x2000'af5c     0x1  Data  Lc  exti.o [15]
+isInit                  0x2000'af60     0x1  Data  Lc  led.o [15]
+isInit                  0x2000'af61     0x1  Data  Lc  ledring12.o [14]
+isInit                  0x2000'af68     0x1  Data  Lc  ledseq.o [17]
+isInit                  0x2000'af6c     0x1  Data  Lc  motors.o [15]
+isInit                  0x2000'af6e     0x1  Data  Lc  mpu6500.o [15]
+isInit                  0x2000'af70     0x1  Data  Lc  optical_flow.o [14]
+isInit                  0x2000'af73     0x1  Data  Lc  pm.o [17]
+isInit                  0x2000'af78     0x1  Data  Lc  radiolink.o [17]
+isInit                  0x2000'af7b     0x1  Data  Lc  sensors.o [13]
+isInit                  0x2000'af81     0x1  Data  Lc  spi.o [15]
+isInit                  0x2000'af83     0x1  Data  Lc  spl06.o [15]
+isInit                  0x2000'af84     0x1  Data  Lc  stabilizer.o [13]
+isInit                  0x2000'af86     0x1  Data  Lc  uart1.o [15]
+isInit                  0x2000'af87     0x1  Data  Lc  uart_syslink.o [15]
+isInit                  0x2000'af90     0x1  Data  Lc  usblink.o [17]
+isInit                  0x2000'af99     0x1  Data  Lc  wifi_ctrl.o [14]
+isInit                  0x2000'af9a     0x1  Data  Lc  ws2812.o [15]
+isInitvl53l0x           0x2000'af92     0x1  Data  Lc  vl53lxx.o [14]
+isInitvl53l1x           0x2000'af93     0x1  Data  Lc  vl53lxx.o [14]
+isLowpower              0x2000'af74     0x1  Data  Lc  pm.o [17]
+isMPUPresent            0x2000'af7c     0x1  Data  Lc  sensors.o [13]
+isMagPresent            0x2000'af7d     0x1  Data  Lc  sensors.o [13]
+isRCLocked              0x2000'af52     0x1  Data  Lc  commander.o [17]
+isRstAll                0x2000'0404     0x1  Data  Lc  state_estimator.o [13]
+isRstHeight             0x2000'af85     0x1  Data  Lc  state_estimator.o [13]
+isUartDmaInitialized    0x2000'af8a     0x1  Data  Lc  uart_syslink.o [15]
+kp                      0x2000'ae34     0x4  Data  Gb  spl06.o [15]
+kt                      0x2000'ae38     0x4  Data  Gb  spl06.o [15]
+lastModuleID            0x2000'af6f     0x1  Data  Lc  nvic.o [15]
+ldexpf                   0x801'4d8d          Code  Gb  ldexpf.o [19]
+ledClearAll              0x800'b9db    0x1c  Code  Gb  led.o [15]
+ledFlashOne              0x800'b9f7    0x2a  Code  Gb  led.o [15]
+ledInit                  0x800'b915    0x66  Code  Gb  led.o [15]
+ledSet                   0x800'ba21    0x5a  Code  Gb  led.o [15]
+ledTest                  0x800'b97b    0x60  Code  Gb  led.o [15]
+ledring12Init            0x800'af73    0x3e  Code  Gb  ledring12.o [14]
+ledring12Timer           0x800'af03    0x70  Code  Lc  ledring12.o [14]
+ledring12Timer::buffer  0x2000'a9f0    0x24  Data  Lc  ledring12.o [14]
+ledring12Timer::current_effect
+                        0x2000'adb4     0x4  Data  Lc  ledring12.o [14]
+ledringPowerControl      0x800'afb1     0xa  Code  Gb  ledring12.o [14]
+leds                    0x2000'0178    0x3c  Data  Lc  led.o [15]
+ledseqEnable             0x800'5985     0x6  Code  Gb  ledseq.o [17]
+ledseqEnabled           0x2000'0402     0x1  Data  Lc  ledseq.o [17]
+ledseqInit               0x800'58e1    0x84  Code  Gb  ledseq.o [17]
+ledseqRun                0x800'598b    0x64  Code  Gb  ledseq.o [17]
+ledseqSem               0x2000'adb8     0x4  Data  Lc  ledseq.o [17]
+ledseqStop               0x800'59ef    0x58  Code  Gb  ledseq.o [17]
+ledseqTest               0x800'5965    0x20  Code  Gb  ledseq.o [17]
+lenth                   0x2000'ad68     0x4  Data  Lc  config_param.o [16]
+limitThrust              0x800'32eb    0x16  Code  Gb  power_control.o [13]
+linecoding              0x2000'0314     0x8  Data  Gb  usbd_cdc_vcp.o [6]
+lpf2pApply               0x800'8f71    0x5c  Code  Gb  filter.o [7]
+lpf2pInit                0x800'8eb5    0x18  Code  Gb  filter.o [7]
+lpf2pSetCutoffFreq       0x800'8ecd    0x9a  Code  Gb  filter.o [7]
+magRaw                  0x2000'ad24     0x8  Data  Lc  sensors.o [13]
+magnetometerDataQueue   0x2000'ae0c     0x4  Data  Lc  sensors.o [13]
+main                     0x800'b789    0x24  Code  Gb  main.o [3]
+maxAccZ                 0x2000'ad50     0x4  Data  Lc  commander.o [17]
+maxError                0x2000'adfc     0x4  Data  Lc  sensfusion6.o [13]
+maxRateCnt              0x2000'af26     0x2  Data  Lc  flip.o [13]
+measurement_timing_budget_ms
+                        0x2000'af44     0x2  Data  Gb  vl53l0x.o [15]
+measurement_timing_budget_us
+                        0x2000'aef8     0x4  Data  Lc  vl53l0x.o [15]
+memchr                   0x801'3521          Code  Gb  memchr.o [20]
+messageToPrint          0x2000'aa38    0x20  Data  Gb  console.o [17]
+minAccZ                 0x2000'ad4c     0x4  Data  Lc  commander.o [17]
+moduleID                0x2000'af69     0x1  Data  Lc  module_detect.o [15]
+moduleID                0x2000'af6a     0x1  Data  Lc  module_mgt.o [14]
+motorPWM                0x2000'ac58    0x10  Data  Lc  power_control.o [13]
+motorPWMSet             0x2000'ac68    0x10  Data  Lc  power_control.o [13]
+motorSetEnable          0x2000'af76     0x1  Data  Lc  power_control.o [13]
+motor_ratios            0x2000'ac38    0x10  Data  Gb  motors.o [15]
+motorsInit               0x800'9d6b   0x144  Code  Gb  motors.o [15]
+motorsSetRatio           0x800'9ee5    0xe0  Code  Gb  motors.o [15]
+motorsTest               0x800'9eaf    0x36  Code  Gb  motors.o [15]
+mpu6500GetDeviceID       0x800'8e5d    0x24  Code  Gb  mpu6500.o [15]
+mpu6500Init              0x800'8af1    0x1e  Code  Gb  mpu6500.o [15]
+mpu6500Reset             0x800'8ddd    0x1c  Code  Gb  mpu6500.o [15]
+mpu6500SetAccelDLPF      0x800'8b87    0x1c  Code  Gb  mpu6500.o [15]
+mpu6500SetClockSource    0x800'8e3d    0x20  Code  Gb  mpu6500.o [15]
+mpu6500SetDLPFMode       0x800'8b29    0x20  Code  Gb  mpu6500.o [15]
+mpu6500SetFullScaleAccelRange
+                         0x800'8b6b    0x1c  Code  Gb  mpu6500.o [15]
+mpu6500SetFullScaleGyroRange
+                         0x800'8b4b    0x20  Code  Gb  mpu6500.o [15]
+mpu6500SetI2CBypassEnabled
+                         0x800'8d4b    0x18  Code  Gb  mpu6500.o [15]
+mpu6500SetI2CMasterModeEnabled
+                         0x800'8dbd    0x1a  Code  Gb  mpu6500.o [15]
+mpu6500SetIntDataReadyEnabled
+                         0x800'8d81    0x1a  Code  Gb  mpu6500.o [15]
+mpu6500SetIntEnabled     0x800'8d69    0x18  Code  Gb  mpu6500.o [15]
+mpu6500SetInterruptDrive
+                         0x800'8cfd    0x1a  Code  Gb  mpu6500.o [15]
+mpu6500SetInterruptLatch
+                         0x800'8d17    0x1a  Code  Gb  mpu6500.o [15]
+mpu6500SetInterruptLatchClear
+                         0x800'8d31    0x1a  Code  Gb  mpu6500.o [15]
+mpu6500SetInterruptMode
+                         0x800'8ce3    0x1a  Code  Gb  mpu6500.o [15]
+mpu6500SetMasterClockSpeed
+                         0x800'8be9    0x20  Code  Gb  mpu6500.o [15]
+mpu6500SetRate           0x800'8b0f    0x1a  Code  Gb  mpu6500.o [15]
+mpu6500SetSlave4MasterDelay
+                         0x800'8cc3    0x20  Code  Gb  mpu6500.o [15]
+mpu6500SetSlaveAddress   0x800'8c09    0x2c  Code  Gb  mpu6500.o [15]
+mpu6500SetSlaveDataLength
+                         0x800'8c91    0x32  Code  Gb  mpu6500.o [15]
+mpu6500SetSlaveDelayEnabled
+                         0x800'8da1    0x1c  Code  Gb  mpu6500.o [15]
+mpu6500SetSlaveEnabled   0x800'8c63    0x2e  Code  Gb  mpu6500.o [15]
+mpu6500SetSlaveReadWriteTransitionEnabled
+                         0x800'8bcd    0x1c  Code  Gb  mpu6500.o [15]
+mpu6500SetSlaveRegister
+                         0x800'8c35    0x2c  Code  Gb  mpu6500.o [15]
+mpu6500SetSleepEnabled   0x800'8df9    0x1c  Code  Gb  mpu6500.o [15]
+mpu6500SetTempSensorEnabled
+                         0x800'8e15    0x28  Code  Gb  mpu6500.o [15]
+mpu6500SetWaitForExternalSensorEnabled
+                         0x800'8bb1    0x1c  Code  Gb  mpu6500.o [15]
+msg                     0x2000'ac78    0x10  Data  Lc  remoter_ctrl.o [17]
+my_abs                   0x800'd275     0x8  Code  Lc  module_detect.o [15]
+nowCache                0x2000'0000     0x4  Data  Lc  commander.o [17]
+nvicInit                 0x800'6775    0x14  Code  Gb  nvic.o [15]
+opFlow                  0x2000'a510    0x44  Data  Gb  optical_flow.o [14]
+opFlowTaskHandle        0x2000'add0     0x4  Data  Gb  optical_flow.o [14]
+opticalFlowInit          0x800'7f6f    0xca  Code  Gb  optical_flow.o [14]
+opticalFlowPowerControl
+                         0x800'7941    0x1a  Code  Gb  optical_flow.o [14]
+opticalFlowTask          0x800'7cf7    0xce  Code  Gb  optical_flow.o [14]
+opticalFlowTask::count  0x2000'af34     0x2  Data  Lc  optical_flow.o [14]
+outDataIsr              0x2000'aebc     0x4  Data  Lc  uart_syslink.o [15]
+outFlipCnt              0x2000'af1c     0x2  Data  Lc  anomal_detec.o [13]
+outlierCount            0x2000'af71     0x1  Data  Lc  optical_flow.o [14]
+pidAnglePitch           0x2000'a610    0x3c  Data  Gb  attitude_pid.o [13]
+pidAngleRoll            0x2000'a5d4    0x3c  Data  Gb  attitude_pid.o [13]
+pidAngleYaw             0x2000'a64c    0x3c  Data  Gb  attitude_pid.o [13]
+pidInit                  0x800'a201    0x2e  Code  Gb  pid.o [13]
+pidOutLimit              0x800'3659    0x32  Code  Lc  attitude_pid.o [13]
+pidRatePitch            0x2000'a6c4    0x3c  Data  Gb  attitude_pid.o [13]
+pidRateRoll             0x2000'a688    0x3c  Data  Gb  attitude_pid.o [13]
+pidRateYaw              0x2000'a700    0x3c  Data  Gb  attitude_pid.o [13]
+pidReset                 0x800'a335    0x12  Code  Gb  pid.o [13]
+pidSetIntegralLimit      0x800'a329     0x6  Code  Gb  pid.o [13]
+pidSetOutputLimit        0x800'a32f     0x6  Code  Gb  pid.o [13]
+pidUpdate                0x800'a235    0xf4  Code  Gb  pid.o [13]
+pidVX                   0x2000'a73c    0x3c  Data  Gb  position_pid.o [13]
+pidVY                   0x2000'a778    0x3c  Data  Gb  position_pid.o [13]
+pidVZ                   0x2000'a7b4    0x3c  Data  Gb  position_pid.o [13]
+pidX                    0x2000'a7f0    0x3c  Data  Gb  position_pid.o [13]
+pidY                    0x2000'a82c    0x3c  Data  Gb  position_pid.o [13]
+pidZ                    0x2000'a868    0x3c  Data  Gb  position_pid.o [13]
+pmGetBatteryVoltage      0x800'3133     0x8  Code  Gb  pm.o [17]
+pmInit                   0x800'30dd    0x20  Code  Gb  pm.o [17]
+pmSetBatteryVoltage      0x800'3103    0x30  Code  Lc  pm.o [17]
+pmState                 0x2000'af75     0x1  Data  Lc  pm.o [17]
+pmSyslinkInfo           0x2000'ad0c     0x8  Data  Lc  pm.o [17]
+pmSyslinkUpdate          0x800'313b    0x1e  Code  Gb  pm.o [17]
+pmTask                   0x800'31ad    0xda  Code  Gb  pm.o [17]
+pmTest                   0x800'30fd     0x6  Code  Gb  pm.o [17]
+pmUpdateState            0x800'3159    0x54  Code  Gb  pm.o [17]
+positionControlInit      0x800'3925    0xea  Code  Gb  position_pid.o [13]
+positionController       0x800'3b29    0x86  Code  Gb  position_pid.o [13]
+positionEstimate         0x800'2b19   0x54c  Code  Gb  state_estimator.o [13]
+positionEstimate::accLpf
+                        0x2000'acdc     0xc  Data  Lc  state_estimator.o [13]
+positionEstimate::rangeLpf
+                        0x2000'ae58     0x4  Data  Lc  state_estimator.o [13]
+positionPIDwriteToConfigParam
+                         0x800'3bed    0x62  Code  Gb  position_pid.o [13]
+positionResetAllPID      0x800'3bbd    0x28  Code  Gb  position_pid.o [13]
+powerControl             0x800'3301   0x17e  Code  Gb  power_control.o [13]
+powerControlInit         0x800'32cd     0x8  Code  Gb  power_control.o [13]
+powerControlTest         0x800'32d5    0x16  Code  Gb  power_control.o [13]
+powf                     0x800'f53d   0x2f0  Code  Gb  pow32.o [19]
+printAssertSnapshotData
+                         0x800'5415    0x20  Code  Gb  debug_assert.o [7]
+printHardFault           0x800'67bb    0xd2  Code  Gb  nvic.o [15]
+printf                   0x800'8e8d    0x28  Code  Gb  printf.o [18]
+processAccGyroMeasurements
+                         0x800'26b5   0x198  Code  Gb  sensors.o [13]
+processAccScale          0x800'245d    0x86  Code  Lc  sensors.o [13]
+processAccScale::accBiasFound
+                        0x2000'af80     0x1  Data  Lc  sensors.o [13]
+processAccScale::accScaleSumCount
+                        0x2000'ae18     0x4  Data  Lc  sensors.o [13]
+processBarometerMeasurements
+                         0x800'2521   0x110  Code  Gb  sensors.o [13]
+processBarometerMeasurements::pressure
+                        0x2000'ae20     0x4  Data  Lc  sensors.o [13]
+processBarometerMeasurements::temp
+                        0x2000'ae1c     0x4  Data  Lc  sensors.o [13]
+processGyroBias          0x800'24e3    0x36  Code  Lc  sensors.o [13]
+processMagnetometerMeasurements
+                         0x800'2631    0x7a  Code  Gb  sensors.o [13]
+prvAddCurrentTaskToDelayedList
+                         0x800'4bb1    0x6e  Code  Lc  tasks.o [5]
+prvAddNewTaskToReadyList
+                         0x800'428d    0x9e  Code  Lc  tasks.o [5]
+prvCheckForValidListAndQueue
+                         0x800'b705    0x46  Code  Lc  timers.o [5]
+prvCheckTasksWaitingTermination
+                         0x800'49a1    0x50  Code  Lc  tasks.o [5]
+prvCopyDataFromQueue     0x800'51fd    0x2a  Code  Lc  queue.o [5]
+prvCopyDataToQueue       0x800'5177    0x86  Code  Lc  queue.o [5]
+prvDeleteTCB             0x800'4a01    0x12  Code  Lc  tasks.o [5]
+prvGetNextExpireTime     0x800'b56d    0x26  Code  Lc  timers.o [5]
+prvHeapInit              0x800'b173    0x62  Code  Lc  heap_4.o [5]
+prvIdleTask              0x800'4941     0xc  Code  Lc  tasks.o [5]
+prvInitialiseMutex       0x800'4d33    0x1e  Code  Lc  queue.o [5]
+prvInitialiseNewQueue    0x800'4d0d    0x26  Code  Lc  queue.o [5]
+prvInitialiseNewTask     0x800'41e3    0xaa  Code  Lc  tasks.o [5]
+prvInitialiseNewTimer    0x800'b41f    0x32  Code  Lc  timers.o [5]
+prvInitialiseTaskLists   0x800'494d    0x4e  Code  Lc  tasks.o [5]
+prvInsertBlockIntoFreeList
+                         0x800'b1d5    0x5e  Code  Lc  heap_4.o [5]
+prvInsertTimerInActiveList
+                         0x800'b5b9    0x3e  Code  Lc  timers.o [5]
+prvIsQueueEmpty          0x800'52ad    0x1c  Code  Lc  queue.o [5]
+prvIsQueueFull           0x800'52c9    0x1e  Code  Lc  queue.o [5]
+prvNotifyQueueSetContainer
+                         0x800'535f    0x4e  Code  Lc  queue.o [5]
+prvProcessExpiredTimer   0x800'b4a1    0x44  Code  Lc  timers.o [5]
+prvProcessReceivedCommands
+                         0x800'b5f7    0xb0  Code  Lc  timers.o [5]
+prvProcessTimerOrBlockTask
+                         0x800'b4fd    0x70  Code  Lc  timers.o [5]
+prvResetNextTaskUnblockTime
+                         0x800'4a13    0x28  Code  Lc  tasks.o [5]
+prvSampleTimeNow         0x800'b593    0x26  Code  Lc  timers.o [5]
+prvSampleTimeNow::xLastTime
+                        0x2000'aea8     0x4  Data  Lc  timers.o [5]
+prvSwitchTimerLists      0x800'b6a7    0x5e  Code  Lc  timers.o [5]
+prvTaskExitError         0x800'b311    0x10  Code  Lc  port.o [5]
+prvTaskIsTaskSuspended   0x800'451f    0x22  Code  Lc  tasks.o [5]
+prvTimerTask             0x800'b4e9    0x14  Code  Lc  timers.o [5]
+prvUnlockQueue           0x800'5227    0x86  Code  Lc  queue.o [5]
+putchar                  0x801'6fe1    0x20  Code  Gb  putchar.o [18]
+pvPortMalloc             0x800'b041    0xe8  Code  Gb  heap_4.o [5]
+pvTaskIncrementMutexHeldCount
+                         0x800'4b79    0x16  Code  Gb  tasks.o [5]
+pvTimerGetTimerID        0x800'b775    0x12  Code  Gb  timers.o [5]
+pxCurrentTCB            0x2000'ae5c     0x4  Data  Gb  tasks.o [5]
+pxCurrentTimerList      0x2000'ae98     0x4  Data  Lc  timers.o [5]
+pxDelayedTaskList       0x2000'ae60     0x4  Data  Lc  tasks.o [5]
+pxEnd                   0x2000'ad94     0x4  Data  Lc  heap_4.o [5]
+pxOverflowDelayedTaskList
+                        0x2000'ae64     0x4  Data  Lc  tasks.o [5]
+pxOverflowTimerList     0x2000'ae9c     0x4  Data  Lc  timers.o [5]
+pxPortInitialiseStack    0x800'b2e9    0x28  Code  Gb  port.o [5]
+pxReadyTasksLists       0x2000'a0b0    0xc8  Data  Lc  tasks.o [5]
+q0                      0x2000'0230     0x4  Data  Lc  sensfusion6.o [13]
+q1                      0x2000'adf0     0x4  Data  Lc  sensfusion6.o [13]
+q2                      0x2000'adf4     0x4  Data  Lc  sensfusion6.o [13]
+q3                      0x2000'adf8     0x4  Data  Lc  sensfusion6.o [13]
+quality                 0x2000'03ec     0x4  Data  Gb  vl53lxx.o [14]
+rMat                    0x2000'aa14    0x24  Data  Lc  sensfusion6.o [13]
+radiolinkGetFreeTxQueuePackets
+                         0x800'18f7    0x10  Code  Gb  radiolink.o [17]
+radiolinkInit            0x800'1799    0x32  Code  Gb  radiolink.o [17]
+radiolinkSendPacket      0x800'1879    0x3e  Code  Gb  radiolink.o [17]
+radiolinkSendPacketBlocking
+                         0x800'18b7    0x40  Code  Gb  radiolink.o [17]
+radiolinkTask            0x800'169d    0xfc  Code  Gb  radiolink.o [17]
+range_last              0x2000'af48     0x2  Data  Lc  vl53lxx.o [14]
+rateDesired             0x2000'aca8    0x10  Data  Lc  state_control.o [13]
+ratioToCCRx              0x800'9d65     0x6  Code  Lc  motors.o [15]
+rawWifiData             0x2000'ad3c     0x8  Data  Lc  wifi_ctrl.o [14]
+rcdata                  0x2000'acf4     0x8  Data  Lc  atkp.o [17]
+reInitvl53l0x           0x2000'af94     0x1  Data  Lc  vl53lxx.o [14]
+reInitvl53l1x           0x2000'af95     0x1  Data  Lc  vl53lxx.o [14]
+reSendTimes             0x2000'0403     0x1  Data  Lc  remoter_ctrl.o [17]
+readMotion               0x800'7a09    0x5a  Code  Lc  optical_flow.o [14]
+redRing                  0x801'6e44    0x24  Data  Lc  ledring12.o [14]
+redSpinEffect            0x800'abed    0xbc  Code  Lc  ledring12.o [14]
+registerRead             0x800'79ab    0x5e  Code  Lc  optical_flow.o [14]
+registerWrite            0x800'795b    0x50  Code  Lc  optical_flow.o [14]
+remainingDMACount       0x2000'aec4     0x4  Data  Lc  uart_syslink.o [15]
+remoteCache             0x2000'a8e0    0x34  Data  Lc  commander.o [17]
+remoterCtrl             0x2000'ab28    0x18  Data  Lc  remoter_ctrl.o [17]
+remoterCtrlProcess       0x800'3e35    0xf4  Code  Gb  remoter_ctrl.o [17]
+resetConfigParamPID      0x800'3607    0x2e  Code  Gb  config_param.o [16]
+resetOpFlowData          0x800'7cb5    0x42  Code  Lc  optical_flow.o [14]
+rotateYawCarefree        0x800'72bd    0x90  Code  Lc  commander.o [17]
+runLedseq                0x800'5a49   0x110  Code  Lc  ledseq.o [17]
+rxComplete              0x2000'ae28     0x4  Data  Lc  spi.o [15]
+rxPacket                0x2000'aa78    0x20  Data  Lc  radiolink.o [17]
+rxPacket                0x2000'aab8    0x20  Data  Lc  usblink.o [17]
+rxQueue                 0x2000'ad44     0x4  Data  Lc  atkp.o [17]
+rxState                 0x2000'af77     0x1  Data  Lc  radiolink.o [17]
+rxState                 0x2000'af8f     0x1  Data  Lc  usblink.o [17]
+scalblnf                 0x801'4d8d          Code  Gb  ldexpf.o [19]
+scalbnf                  0x801'4d8d          Code  Gb  ldexpf.o [19]
+scale                    0x800'f445    0x46  Code  Lc  xprintflarge_nomb.o [18]
+scaleFactor              0x801'6fc0    0x20  Data  Gb  spl06.o [15]
+sec_hand                0x2000'af18     0x4  Data  Lc  xfail_s.o [18]
+sendCheck                0x800'096f    0x22  Code  Lc  atkp.o [17]
+sendMotorPWM             0x800'060d   0x11a  Code  Lc  atkp.o [17]
+sendMsgACK               0x800'3dbd    0x78  Code  Gb  remoter_ctrl.o [17]
+sendPid                  0x800'07a1   0x1ce  Code  Lc  atkp.o [17]
+sendPower                0x800'05b3    0x5a  Code  Lc  atkp.o [17]
+sendRCData               0x800'0459   0x15a  Code  Lc  atkp.o [17]
+sendSenser               0x800'02c1   0x198  Code  Lc  atkp.o [17]
+sendSenser2              0x800'0727    0x7a  Code  Lc  atkp.o [17]
+sendStatus               0x800'01b5   0x108  Code  Lc  atkp.o [17]
+sendUserData             0x800'0991   0x176  Code  Lc  atkp.o [17]
+sensorData              0x2000'a4c4    0x4c  Data  Lc  stabilizer.o [13]
+sensors                 0x2000'a42c    0x4c  Data  Lc  sensors.o [13]
+sensorsAcquire           0x800'2931    0x24  Code  Gb  sensors.o [13]
+sensorsAddBiasValue      0x800'242f    0x2e  Code  Lc  sensors.o [13]
+sensorsAreCalibrated     0x800'29bb     0x6  Code  Gb  sensors.o [13]
+sensorsBiasObjInit       0x800'20a3     0xc  Code  Lc  sensors.o [13]
+sensorsBus              0x2000'00b0    0x64  Data  Gb  i2c_drv.o [15]
+sensorsBusDef            0x801'6b10    0x50  Data  Lc  i2c_drv.o [15]
+sensorsCalculateVarianceAndMean
+                         0x800'20b1   0x1d4  Code  Lc  sensors.o [13]
+sensorsDataReady        0x2000'ae14     0x4  Data  Lc  sensors.o [13]
+sensorsDeviceInit        0x800'1f2d   0x176  Code  Gb  sensors.o [13]
+sensorsFindBiasValue     0x800'228d    0x66  Code  Lc  sensors.o [13]
+sensorsInit              0x800'22f3    0x32  Code  Gb  sensors.o [13]
+sensorsInterruptInit     0x800'1ecd    0x5e  Code  Lc  sensors.o [13]
+sensorsReadAcc           0x800'1e6d    0x20  Code  Gb  sensors.o [13]
+sensorsReadBaro          0x800'1ead    0x20  Code  Gb  sensors.o [13]
+sensorsReadGyro          0x800'1e4d    0x20  Code  Gb  sensors.o [13]
+sensorsReadMag           0x800'1e8d    0x20  Code  Gb  sensors.o [13]
+sensorsSetupSlaveRead    0x800'2325   0x10a  Code  Lc  sensors.o [13]
+sensorsTask              0x800'2855    0xd8  Code  Gb  sensors.o [13]
+seq_alive                0x801'7104    0x18  Data  Gb  ledseq.o [17]
+seq_calibrated           0x801'70ec    0x18  Data  Gb  ledseq.o [17]
+seq_charged              0x801'7234    0x10  Data  Gb  ledseq.o [17]
+seq_charging             0x801'7134    0x18  Data  Gb  ledseq.o [17]
+seq_linkup               0x801'711c    0x18  Data  Gb  ledseq.o [17]
+seq_lowbat               0x801'7224    0x10  Data  Gb  ledseq.o [17]
+sequences               0x2000'0204    0x18  Data  Lc  ledseq.o [17]
+setCommanderCtrlMode     0x800'785d     0xc  Code  Gb  commander.o [17]
+setCommanderEmerStop     0x800'78d5     0xc  Code  Gb  commander.o [17]
+setCommanderFlightmode   0x800'78c9     0xc  Code  Gb  commander.o [17]
+setCommanderKeyFlight    0x800'787b    0x1e  Code  Gb  commander.o [17]
+setCommanderKeyland      0x800'78af     0xc  Code  Gb  commander.o [17]
+setFastAdjustPosParam    0x800'1bdd    0x3e  Code  Gb  stabilizer.o [13]
+setFlipDir               0x800'852d     0x6  Code  Gb  flip.o [13]
+setHeadlightsOn          0x800'd649    0x1c  Code  Gb  ws2812.o [15]
+setHeight               0x2000'ae3c     0x4  Data  Gb  stabilizer.o [13]
+setLedringEffect         0x800'afbb     0x8  Code  Gb  ledring12.o [14]
+setMotorPWM              0x800'348b    0x16  Code  Gb  power_control.o [13]
+setVl53lxxState          0x800'9c95    0x16  Code  Gb  vl53lxx.o [14]
+setpoint                0x2000'a478    0x4c  Data  Lc  stabilizer.o [13]
+sinf                     0x800'de3d     0x4  Code  Gb  cos_sin32.o [19]
+snapshot                0x2000'03f0     0xc  Data  Gb  debug_assert.o [7]
+spi2Init                 0x800'd841   0x100  Code  Gb  spi.o [15]
+spiBeginTransaction      0x800'da8b    0x14  Code  Gb  spi.o [15]
+spiDMAInit               0x800'd941    0xa4  Code  Lc  spi.o [15]
+spiEndTransaction        0x800'da9f    0x12  Code  Gb  spi.o [15]
+spiExchange              0x800'd9e5    0xa6  Code  Gb  spi.o [15]
+spiMutex                0x2000'ae2c     0x4  Data  Lc  spi.o [15]
+spiTxDmaIsr              0x800'dab1    0x58  Code  Gb  spi.o [15]
+spinEffect2              0x800'ad69    0xe8  Code  Lc  ledring12.o [14]
+spl0601_get_calib_param
+                         0x800'9285   0x110  Code  Gb  spl06.o [15]
+spl0601_get_pressure     0x800'9511    0x9c  Code  Gb  spl06.o [15]
+spl0601_get_temperature
+                         0x800'94b1    0x60  Code  Gb  spl06.o [15]
+spl0601_rateset          0x800'9395    0xaa  Code  Gb  spl06.o [15]
+spl06Calib              0x2000'ab40    0x18  Data  Gb  spl06.o [15]
+sqrtf                    0x800'9955          Code  Gb  sqrtf.o [19]
+stabilizerInit           0x800'1ba1    0x18  Code  Gb  stabilizer.o [13]
+stabilizerTask           0x800'1cc9    0xea  Code  Gb  stabilizer.o [13]
+stabilizerTest           0x800'1bb9    0x24  Code  Gb  stabilizer.o [13]
+startBaroAsl            0x2000'ae54     0x4  Data  Lc  state_estimator.o [13]
+startTask                0x800'b7ad    0xee  Code  Lc  main.o [3]
+startTaskHandle         0x2000'adbc     0x4  Data  Gb  main.o [3]
+state                   0x2000'a218    0x78  Data  Lc  ledseq.o [17]
+state                   0x2000'a290    0x58  Data  Lc  stabilizer.o [13]
+stateControl             0x800'649d   0x1a2  Code  Gb  state_control.o [13]
+stateControl::cnt       0x2000'af3e     0x2  Data  Lc  state_control.o [13]
+stateControlInit         0x800'645d    0x28  Code  Gb  state_control.o [13]
+stateControlTest         0x800'6485    0x16  Code  Gb  state_control.o [13]
+stop_variable           0x2000'af91     0x1  Data  Lc  vl53l0x.o [15]
+storeAssertSnapshotData
+                         0x800'5409     0xc  Code  Gb  debug_assert.o [7]
+strchr                   0x801'3491          Code  Gb  strchr.o [20]
+strlen                   0x801'34e9          Code  Gb  strlen.o [20]
+strncpy                  0x801'3a49          Code  Gb  strncpy.o [20]
+synch                   0x2000'ad70     0x4  Data  Gb  console.o [17]
+sysTickCnt              0x2000'adcc     0x4  Data  Lc  nvic.o [15]
+systemInit               0x801'22d1    0x80  Code  Gb  system.o [15]
+systemTest               0x801'2355    0x5c  Code  Lc  system.o [15]
+takeoff_alt             0x2000'af22     0x2  Data  Gb  atkp.o [17]
+tanf                     0x800'df1d   0x1a4  Code  Gb  tan32.o [19]
+test_delay_counter      0x2000'af63     0x1  Data  Lc  ledring12.o [14]
+test_eff_nbr            0x2000'af62     0x1  Data  Lc  ledring12.o [14]
+test_front              0x2000'af65     0x1  Data  Lc  ledring12.o [14]
+test_pat                0x2000'01b8    0x1c  Data  Lc  ledring12.o [14]
+thrustLpf               0x2000'0224     0x4  Data  Lc  position_pid.o [13]
+timeout_start_ms        0x2000'af42     0x2  Data  Lc  vl53l0x.o [15]
+timer                   0x2000'ada4     0x4  Data  Lc  ledring12.o [14]
+timer                   0x2000'ab84    0x14  Data  Lc  ledseq.o [17]
+timer                   0x2000'adc4     0x4  Data  Lc  module_mgt.o [14]
+timestamp               0x2000'ad54     0x4  Data  Gb  commander.o [17]
+total_led               0x2000'af10     0x4  Data  Lc  ws2812.o [15]
+txComplete              0x2000'ae24     0x4  Data  Lc  spi.o [15]
+txPacket                0x2000'aa58    0x20  Data  Lc  radiolink.o [17]
+txQueue                 0x2000'ade0     0x4  Data  Lc  radiolink.o [17]
+txQueue                 0x2000'aef4     0x4  Data  Lc  usblink.o [17]
+uart1GetDataWithTimout   0x801'2eb1    0x24  Code  Gb  uart1.o [15]
+uart1Init                0x801'2df5    0xbc  Code  Gb  uart1.o [15]
+uart1queue              0x2000'aeac     0x4  Data  Lc  uart1.o [15]
+uartBusy                0x2000'aeb4     0x4  Data  Lc  uart_syslink.o [15]
+uartSendPacket           0x800'17cb    0x60  Code  Lc  radiolink.o [17]
+uartslkDataDelivery     0x2000'aeb8     0x4  Data  Lc  uart_syslink.o [15]
+uartslkDmaInit           0x800'545f    0x7e  Code  Gb  uart_syslink.o [15]
+uartslkDmaIsr            0x800'5797    0x3e  Code  Gb  uart_syslink.o [15]
+uartslkGetDataWithTimout
+                         0x800'5657    0x24  Code  Gb  uart_syslink.o [15]
+uartslkInit              0x800'54dd   0x17a  Code  Gb  uart_syslink.o [15]
+uartslkIsr               0x800'57d5    0x76  Code  Gb  uart_syslink.o [15]
+uartslkPauseDma          0x800'5709    0x44  Code  Lc  uart_syslink.o [15]
+uartslkResumeDma         0x800'574d    0x4a  Code  Lc  uart_syslink.o [15]
+uartslkSendDataDmaBlocking
+                         0x800'567b    0x8e  Code  Gb  uart_syslink.o [15]
+uartslkTxenFlowctrlIsr   0x800'584b    0x20  Code  Gb  uart_syslink.o [15]
+ucHeap                  0x2000'0408  0x7800  Data  Lc  heap_4.o [5]
+updateActive             0x800'5b77    0x46  Code  Lc  ledseq.o [17]
+usbDataDelivery         0x2000'aee0     0x4  Data  Lc  usbd_cdc_vcp.o [6]
+usbGetDataWithTimout     0x800'63fb    0x24  Code  Gb  usbd_cdc_vcp.o [6]
+usbd_cdc_AltSet         0x2000'aec8     0x4  Data  Lc  usbd_cdc_core.o [6]
+usbd_cdc_CfgDesc        0x2000'02d0    0x44  Data  Gb  usbd_cdc_core.o [6]
+usbd_cdc_DataIn          0x801'671b    0x7a  Code  Gb  usbd_cdc_core.o [6]
+usbd_cdc_DataOut         0x801'6795    0x2e  Code  Gb  usbd_cdc_core.o [6]
+usbd_cdc_DeInit          0x801'6621    0x26  Code  Gb  usbd_cdc_core.o [6]
+usbd_cdc_EP0_RxReady     0x801'66fb    0x20  Code  Gb  usbd_cdc_core.o [6]
+usbd_cdc_Init            0x801'65d9    0x48  Code  Gb  usbd_cdc_core.o [6]
+usbd_cdc_SOF             0x801'67c3    0x1a  Code  Gb  usbd_cdc_core.o [6]
+usbd_cdc_SOF::FrameCount
+                        0x2000'aedc     0x4  Data  Lc  usbd_cdc_core.o [6]
+usbd_cdc_Setup           0x801'6647    0xb4  Code  Gb  usbd_cdc_core.o [6]
+usbd_cdc_vcp_Init        0x800'63d9    0x22  Code  Gb  usbd_cdc_vcp.o [6]
+usblinkInit              0x800'1989    0x32  Code  Gb  usblink.o [17]
+usblinkRxTask            0x800'1a73   0x104  Code  Gb  usblink.o [17]
+usblinkSendPacket        0x800'19bb    0x3e  Code  Gb  usblink.o [17]
+usblinkTxTask            0x800'19f9    0x7a  Code  Gb  usblink.o [17]
+usbsendData              0x800'6441    0x1c  Code  Gb  usbd_cdc_vcp.o [6]
+uxCriticalNesting       0x2000'0220     0x4  Data  Lc  port.o [5]
+uxCurrentNumberOfTasks  0x2000'ae6c     0x4  Data  Lc  tasks.o [5]
+uxDeletedTasksWaitingCleanUp
+                        0x2000'ae68     0x4  Data  Lc  tasks.o [5]
+uxListRemove             0x800'b2c3    0x26  Code  Gb  list.o [5]
+uxPendedTicks           0x2000'ae7c     0x4  Data  Lc  tasks.o [5]
+uxQueueMessagesWaiting   0x800'5165    0x12  Code  Gb  queue.o [5]
+uxSchedulerSuspended    0x2000'ae94     0x4  Data  Lc  tasks.o [5]
+uxTaskNumber            0x2000'ae88     0x4  Data  Lc  tasks.o [5]
+uxTopReadyPriority      0x2000'ae74     0x4  Data  Lc  tasks.o [5]
+vApplicationIdleHook     0x800'b89b    0x1a  Code  Gb  main.o [3]
+vApplicationIdleHook::tickWatchdogReset
+                        0x2000'adc0     0x4  Data  Lc  main.o [3]
+vApplicationMallocFailedHook
+                         0x801'21e1    0x28  Code  Gb  freeRTOSdebug.o [7]
+vListInitialise          0x800'b251    0x1e  Code  Gb  list.o [5]
+vListInitialiseItem      0x800'b26f     0x6  Code  Gb  list.o [5]
+vListInsert              0x800'b28d    0x36  Code  Gb  list.o [5]
+vListInsertEnd           0x800'b275    0x18  Code  Gb  list.o [5]
+vPortEnableVFP           0x801'22b5          Code  Gb  portasm.o [4]
+vPortEnterCritical       0x800'b355    0x18  Code  Gb  port.o [5]
+vPortExitCritical        0x800'b36d    0x16  Code  Gb  port.o [5]
+vPortFree                0x800'b129    0x44  Code  Gb  heap_4.o [5]
+vPortSetupTimerInterrupt
+                         0x801'220d    0x1c  Code  Wk  port.o [5]
+vPortStartFirstTask      0x801'229d          Code  Gb  portasm.o [4]
+vQueueAddToRegistry      0x800'52e7    0x24  Code  Gb  queue.o [5]
+vQueueWaitForMessageRestricted
+                         0x800'5315    0x4a  Code  Gb  queue.o [5]
+vTaskDelay               0x800'443f    0x32  Code  Gb  tasks.o [5]
+vTaskDelayUntil          0x800'43dd    0x62  Code  Gb  tasks.o [5]
+vTaskDelete              0x800'432b    0xb2  Code  Gb  tasks.o [5]
+vTaskMissedYield         0x800'4921     0xa  Code  Gb  tasks.o [5]
+vTaskPlaceOnEventList    0x800'4811    0x1a  Code  Gb  tasks.o [5]
+vTaskPlaceOnEventListRestricted
+                         0x800'482b    0x24  Code  Gb  tasks.o [5]
+vTaskPriorityInherit     0x800'4a69    0x8c  Code  Gb  tasks.o [5]
+vTaskResume              0x800'4541    0x6c  Code  Gb  tasks.o [5]
+vTaskSetTimeOutState     0x800'48b7    0x12  Code  Gb  tasks.o [5]
+vTaskStartScheduler      0x800'45ad    0x56  Code  Gb  tasks.o [5]
+vTaskSuspend             0x800'4471    0xae  Code  Gb  tasks.o [5]
+vTaskSuspendAll          0x800'4603     0xc  Code  Gb  tasks.o [5]
+vTaskSwitchContext       0x800'47bf    0x52  Code  Gb  tasks.o [5]
+validCnt                0x2000'af97     0x1  Data  Lc  vl53lxx.o [14]
+velModeTimes            0x2000'af3a     0x2  Data  Lc  stabilizer.o [13]
+velocityController       0x800'3a11   0x118  Code  Lc  position_pid.o [13]
+velocityController::altholdCount
+                        0x2000'af36     0x2  Data  Lc  position_pid.o [13]
+vl53IICAck               0x800'fbc7    0x36  Code  Lc  vl53lxx_i2c.o [15]
+vl53IICInit              0x800'facd    0x42  Code  Gb  vl53lxx_i2c.o [15]
+vl53IICNAck              0x800'fbfd    0x36  Code  Lc  vl53lxx_i2c.o [15]
+vl53IICRead              0x800'fd3f    0x6c  Code  Gb  vl53lxx_i2c.o [15]
+vl53IICReadByte          0x800'fcf1    0x4e  Code  Gb  vl53lxx_i2c.o [15]
+vl53IICReceiveByte       0x800'fc87    0x5a  Code  Lc  vl53lxx_i2c.o [15]
+vl53IICSendByte          0x800'fc33    0x54  Code  Lc  vl53lxx_i2c.o [15]
+vl53IICStart             0x800'fb0f    0x36  Code  Lc  vl53lxx_i2c.o [15]
+vl53IICStop              0x800'fb45    0x36  Code  Lc  vl53lxx_i2c.o [15]
+vl53IICWaitAck           0x800'fb7b    0x4c  Code  Lc  vl53lxx_i2c.o [15]
+vl53IICWrite             0x800'fe5d    0x46  Code  Gb  vl53lxx_i2c.o [15]
+vl53IICWriteBit          0x800'fef9    0x56  Code  Gb  vl53lxx_i2c.o [15]
+vl53IICWriteByte         0x800'fe27    0x36  Code  Gb  vl53lxx_i2c.o [15]
+vl53l0xDecodeTimeout     0x801'0cc1    0x16  Code  Lc  vl53l0x.o [15]
+vl53l0xEncodeTimeout     0x801'0cd7    0x2e  Code  Lc  vl53l0x.o [15]
+vl53l0xGetMeasurementTimingBudget
+                         0x801'064d    0xb4  Code  Gb  vl53l0x.o [15]
+vl53l0xGetModelID        0x800'ffb9     0xa  Code  Gb  vl53l0x.o [15]
+vl53l0xGetRevisionID     0x800'ffc3    0x18  Code  Gb  vl53l0x.o [15]
+vl53l0xGetSequenceStepEnables
+                         0x801'0beb    0x58  Code  Lc  vl53l0x.o [15]
+vl53l0xGetSequenceStepTimeouts
+                         0x801'0c43    0x7e  Code  Lc  vl53l0x.o [15]
+vl53l0xGetSpadInfo       0x801'0acd   0x11e  Code  Lc  vl53l0x.o [15]
+vl53l0xGetVcselPulsePeriod
+                         0x801'098d    0x4e  Code  Gb  vl53l0x.o [15]
+vl53l0xInitSensor        0x800'ffdd   0x54a  Code  Gb  vl53l0x.o [15]
+vl53l0xPerformSingleRefCalibration
+                         0x801'0d55    0x68  Code  Lc  vl53l0x.o [15]
+vl53l0xReadRangeContinuousMillimeters
+                         0x801'0a5f    0x6e  Code  Gb  vl53l0x.o [15]
+vl53l0xReadReg16Bit      0x801'0dd9    0x2c  Code  Lc  vl53l0x.o [15]
+vl53l0xSetMeasurementTimingBudget
+                         0x801'0559    0xf4  Code  Gb  vl53l0x.o [15]
+vl53l0xSetParam          0x800'ff6d    0x1e  Code  Gb  vl53l0x.o [15]
+vl53l0xSetSignalRateLimit
+                         0x801'0529    0x30  Code  Gb  vl53l0x.o [15]
+vl53l0xSetVcselPulsePeriod
+                         0x801'0709   0x284  Code  Gb  vl53l0x.o [15]
+vl53l0xStartContinuous   0x801'09db    0x84  Code  Gb  vl53l0x.o [15]
+vl53l0xTask              0x800'9a25    0xe0  Code  Gb  vl53lxx.o [14]
+vl53l0xTaskHandle       0x2000'aefc     0x4  Data  Gb  vl53lxx.o [14]
+vl53l0xTest              0x800'ff51    0x1c  Code  Gb  vl53l0x.o [15]
+vl53l0xTestConnection    0x800'ff8b    0x2e  Code  Gb  vl53l0x.o [15]
+vl53l0xTimeoutMclksToMicroseconds
+                         0x801'0d05    0x26  Code  Lc  vl53l0x.o [15]
+vl53l0xTimeoutMicrosecondsToMclks
+                         0x801'0d31    0x24  Code  Lc  vl53l0x.o [15]
+vl53l0xWriteReg16Bit     0x801'0e05    0x30  Code  Lc  vl53l0x.o [15]
+vl53l0xWriteReg32Bit     0x801'0e35    0x3e  Code  Lc  vl53l0x.o [15]
+vl53l1Read               0x800'fdab    0x7c  Code  Gb  vl53lxx_i2c.o [15]
+vl53l1Write              0x800'fea3    0x56  Code  Gb  vl53lxx_i2c.o [15]
+vl53l1xSetParam          0x801'0e75    0x3e  Code  Gb  vl53l1x.o [15]
+vl53l1xTask              0x800'9b05   0x110  Code  Gb  vl53lxx.o [14]
+vl53l1xTask::rangingData
+                        0x2000'aaf4    0x1c  Data  Lc  vl53lxx.o [14]
+vl53l1xTaskHandle       0x2000'af00     0x4  Data  Gb  vl53lxx.o [14]
+vl53lxx                 0x2000'ace8     0xc  Data  Gb  vl53lxx.o [14]
+vl53lxxId               0x2000'af46     0x2  Data  Gb  vl53lxx.o [14]
+vl53lxxInit              0x800'9975    0xae  Code  Gb  vl53lxx.o [14]
+vl53lxxReadRange         0x800'9c15    0x7c  Code  Gb  vl53lxx.o [14]
+wAccBias                0x2000'0258     0x4  Data  Lc  state_estimator.o [13]
+wBaro                   0x2000'024c     0x4  Data  Lc  state_estimator.o [13]
+wOpflowP                0x2000'0250     0x4  Data  Lc  state_estimator.o [13]
+wOpflowV                0x2000'0254     0x4  Data  Lc  state_estimator.o [13]
+waitUntilSendDone       0x2000'aeb0     0x4  Data  Lc  uart_syslink.o [15]
+watchdogInit             0x800'a1bd    0x36  Code  Gb  watchdog.o [15]
+watchdogTest             0x800'a199    0x24  Code  Gb  watchdog.o [15]
+wifCtrlTaskHandle       0x2000'af04     0x4  Data  Gb  wifi_ctrl.o [14]
+wifiCache               0x2000'a914    0x34  Data  Lc  commander.o [17]
+wifiCmdProcess           0x800'd03f    0x92  Code  Lc  wifi_ctrl.o [14]
+wifiCtrl                0x2000'ab58    0x18  Data  Lc  wifi_ctrl.o [14]
+wifiDataCrc              0x800'd01d    0x22  Code  Lc  wifi_ctrl.o [14]
+wifiDataHandle           0x800'd0d1    0xc8  Code  Lc  wifi_ctrl.o [14]
+wifiDataHandle::lastThrust
+                        0x2000'af4a     0x2  Data  Lc  wifi_ctrl.o [14]
+wifiLinkTask             0x800'd199    0xac  Code  Gb  wifi_ctrl.o [14]
+wifiModuleInit           0x800'cf9f    0x7e  Code  Gb  wifi_ctrl.o [14]
+wifiPowerControl         0x800'cf89    0x16  Code  Gb  wifi_ctrl.o [14]
+ws2812DmaIsr             0x800'd74b    0xc6  Code  Gb  ws2812.o [15]
+ws2812Init               0x800'd485   0x1c4  Code  Gb  ws2812.o [15]
+ws2812PowerControl       0x800'd665    0x1c  Code  Gb  ws2812.o [15]
+ws2812Send               0x800'd6df    0x6c  Code  Gb  ws2812.o [15]
+xActiveTimerList1       0x2000'ac10    0x14  Data  Lc  timers.o [5]
+xActiveTimerList2       0x2000'ac24    0x14  Data  Lc  timers.o [5]
+xBlockAllocatedBit      0x2000'ada0     0x4  Data  Lc  heap_4.o [5]
+xDelayedTaskList1       0x2000'abac    0x14  Data  Lc  tasks.o [5]
+xDelayedTaskList2       0x2000'abc0    0x14  Data  Lc  tasks.o [5]
+xFreeBytesRemaining     0x2000'ad98     0x4  Data  Lc  heap_4.o [5]
+xHeapStructSize          0x801'742c     0x4  Data  Lc  heap_4.o [5]
+xIdleTaskHandle         0x2000'ae90     0x4  Data  Lc  tasks.o [5]
+xMinimumEverFreeBytesRemaining
+                        0x2000'ad9c     0x4  Data  Lc  heap_4.o [5]
+xNextTaskUnblockTime    0x2000'ae8c     0x4  Data  Lc  tasks.o [5]
+xNumOfOverflows         0x2000'ae84     0x4  Data  Lc  tasks.o [5]
+xPendingReadyList       0x2000'abd4    0x14  Data  Lc  tasks.o [5]
+xPortGetFreeHeapSize     0x800'b16d     0x6  Code  Gb  heap_4.o [5]
+xPortStartScheduler      0x800'b321    0x34  Code  Gb  port.o [5]
+xPortSysTickHandler      0x800'b383    0x28  Code  Gb  port.o [5]
+xQueueCreateMutex        0x800'4d51    0x1a  Code  Gb  queue.o [5]
+xQueueGenericCreate      0x800'4cd7    0x36  Code  Gb  queue.o [5]
+xQueueGenericReceive     0x800'4fa5   0x154  Code  Gb  queue.o [5]
+xQueueGenericReset       0x800'4c59    0x7e  Code  Gb  queue.o [5]
+xQueueGenericSend        0x800'4d6b   0x134  Code  Gb  queue.o [5]
+xQueueGenericSendFromISR
+                         0x800'4e9f    0x8e  Code  Gb  queue.o [5]
+xQueueGiveFromISR        0x800'4f2d    0x78  Code  Gb  queue.o [5]
+xQueueReceiveFromISR     0x800'50f9    0x6c  Code  Gb  queue.o [5]
+xQueueRegistry          0x2000'a390    0x50  Data  Gb  queue.o [5]
+xSchedulerRunning       0x2000'ae78     0x4  Data  Lc  tasks.o [5]
+xSemaphore              0x2000'ad6c     0x4  Data  Lc  config_param.o [16]
+xStart                  0x2000'acfc     0x8  Data  Lc  heap_4.o [5]
+xSuspendedTaskList      0x2000'abfc    0x14  Data  Lc  tasks.o [5]
+xTaskCheckForTimeOut     0x800'48c9    0x58  Code  Gb  tasks.o [5]
+xTaskCreate              0x800'4175    0x6e  Code  Gb  tasks.o [5]
+xTaskGetSchedulerState   0x800'4a49    0x20  Code  Gb  tasks.o [5]
+xTaskGetTickCount        0x800'46dd     0x8  Code  Gb  tasks.o [5]
+xTaskIncrementTick       0x800'46e5    0xda  Code  Gb  tasks.o [5]
+xTaskPriorityDisinherit
+                         0x800'4af5    0x7e  Code  Gb  tasks.o [5]
+xTaskRemoveFromEventList
+                         0x800'484f    0x68  Code  Gb  tasks.o [5]
+xTaskResumeAll           0x800'460f    0xce  Code  Gb  tasks.o [5]
+xTasksWaitingTermination
+                        0x2000'abe8    0x14  Data  Lc  tasks.o [5]
+xTickCount              0x2000'ae70     0x4  Data  Lc  tasks.o [5]
+xTimerCreate             0x800'b3ef    0x30  Code  Gb  timers.o [5]
+xTimerCreateTimerTask    0x800'b3bd    0x32  Code  Gb  timers.o [5]
+xTimerGenericCommand     0x800'b451    0x50  Code  Gb  timers.o [5]
+xTimerQueue             0x2000'aea0     0x4  Data  Lc  timers.o [5]
+xTimerTaskHandle        0x2000'aea4     0x4  Data  Lc  timers.o [5]
+xYieldPending           0x2000'ae80     0x4  Data  Lc  tasks.o [5]
+yawMode                 0x2000'af53     0x1  Data  Lc  commander.o [17]
+
+
+[1] = D:\IAR Project\minifly_20261206\Debug\Obj\CORE_2984514808138980210.dir
+[2] = D:\IAR Project\minifly_20261206\Debug\Obj\DSP_LIB_13172550454202587608.dir
+[3] = D:\IAR Project\minifly_20261206\Debug\Obj\USER_1466375079010882808.dir
+[4] = D:\IAR Project\minifly_20261206\Debug\Obj\include_17040376141442104285.dir
+[5] = D:\IAR Project\minifly_20261206\Debug\Obj\src_10488290142935679675.dir
+[6] = D:\IAR Project\minifly_20261206\Debug\Obj\src_13648996069775160655.dir
+[7] = D:\IAR Project\minifly_20261206\Debug\Obj\src_14447216224200568023.dir
+[8] = D:\IAR Project\minifly_20261206\Debug\Obj\src_14991233416761895549.dir
+[9] = D:\IAR Project\minifly_20261206\Debug\Obj\src_15206005325947821075.dir
+[10] = D:\IAR Project\minifly_20261206\Debug\Obj\src_18141108340504999944.dir
+[11] = D:\IAR Project\minifly_20261206\Debug\Obj\src_18426080868570372743.dir
+[12] = D:\IAR Project\minifly_20261206\Debug\Obj\src_3216431745613586804.dir
+[13] = D:\IAR Project\minifly_20261206\Debug\Obj\src_4497976246389066422.dir
+[14] = D:\IAR Project\minifly_20261206\Debug\Obj\src_6579845283198695957.dir
+[15] = D:\IAR Project\minifly_20261206\Debug\Obj\src_8302914781713327852.dir
+[16] = D:\IAR Project\minifly_20261206\Debug\Obj\src_8310632598184224578.dir
+[17] = D:\IAR Project\minifly_20261206\Debug\Obj\src_9674526098155236540.dir
+[18] = dl7M_tln.a
+[19] = m7M_tls.a
+[20] = rt7M_tl.a
+[21] = shb_l.a
+
+  93'439 bytes of readonly  code memory
+   2'560 bytes of readonly  data memory
+  53'145 bytes of readwrite data memory
+
+Errors: none
+Warnings: none
