@@ -18,3 +18,5 @@
 - 20261210：修复IAR编译错误问题，修复VS  Code阅读时，无法正确识别IAR宏问题
   - 修复vs code阅读问题，由codex解决，修复keil迁移到IAR汇编问题，由Gemini解决
   - keil 汇编迁移到 IAR 同功能函数由 codex 和 Gemini 完成
+- 20261214:修改 icf 文件和 system_stm32f4xx.c 文件，完成从 keil 到 IAR 的工程迁移
+  - 本次修改在 ChatGPT 和 Gemini 的指导与讲解下完成。
