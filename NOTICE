@@ -1,0 +1,21 @@
+Micro-Quadrotor-Flight-Control — 版权与授权说明
+
+仓库级许可证：MITNC-1.1（MIT + No Capture License）
+SPDX 标识：LicenseRef-MITNC-1.1
+Copyright (c) 2026 jiang (xingwangj327-boop)
+
+授权范围
+根目录 LICENSE 适用于本仓库中维护者拥有相应版权或有权授权的内容。
+第三方材料及其派生部分仍受其原有授权条款约束；本仓库的 MITNC-1.1
+声明不取代第三方许可，不扩大已有授权，不撤销此前合法取得的授权。
+
+第三方来源与许可证（非穷尽清单）
+- MiniFly 原始飞控工程：https://github.com/pilotliuhx/minifly
+  保留正点原子（ALIENTEK）及原始权利人的版权声明和使用限制。
+- FreeRTOS：仓库所含 V9.0.0 源码保留 GPL v2 及 FreeRTOS 特殊例外。
+- STM32 固件库和 USB 组件：保留相关 STMicroelectronics 授权和声明。
+- CMSIS-DSP：保留 ARM 原有授权和声明。
+- VL53L1X：保留相关 STMicroelectronics 双重授权和声明。
+- 其他第三方文件、工具链生成或提供的材料：遵循各自原有授权条款。
+
+具体授权以相关文件内的版权声明、许可证及权利人的有效授权为准。

@@ -1,10 +1,16 @@
 # Micro-Quadrotor-Flight-Control
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 ## 原始项目
 
 本项目基于 MiniFly 原始飞控工程开展 IAR 工程迁移及嵌入式飞控技术学习。
 
 原始仓库：[pilotliuhx/minifly](https://github.com/pilotliuhx/minifly)
+
+## 许可证
+
+本仓库采用 [MITNC-1.1（MIT + No Capture License）](LICENSE) 作为仓库级许可证，适用于本仓库维护者有权授权的内容。第三方代码、文档及其他材料仍遵循其各自的原有授权条款，详见 [NOTICE](NOTICE)。
 
 ## 更新记录
 
